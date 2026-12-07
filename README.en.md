@@ -1,0 +1,68 @@
+<div align="center">
+  <img src="docs/images/paimon.png" width="112" alt="Paimon, the Genshin Lab mascot">
+  <h1>Genshin Lab</h1>
+  <p><strong>Characters, artifacts and teams. Your Genshin workspace.</strong></p>
+  <p>A desktop app in English and Italian: explore character details, follow beta changes<br>and experiment with builds, with your work saved on your own computer.</p>
+  <p><a href="README.md">Italiano</a> · <strong>English</strong></p>
+  <p><a href="#download">Download</a> · <a href="#four-sections-one-app">Explore</a> · <a href="docs/GUIDE.en.md">Quick start</a> · <a href="#updates">Updates</a></p>
+</div>
+
+![Genshin Lab home with its four sections](docs/images/home.jpg)
+
+## Download
+
+**Choose just one file for your operating system.** The app’s private runtimes and interface components are included.
+
+| Linux x86_64 | Windows 10 / 11 x64 |
+| :---: | :---: |
+| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.0/Genshin-Lab-2.9.0-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.0/Genshin-Lab-2.9.0-x64-Setup.exe)** |
+| Make the file executable, then open it. | Open the file and follow the per-user installation. |
+
+[What’s new in 2.9.0](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.0) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
+
+<details>
+<summary>Do I also need update.json and update.json.sig?</summary>
+
+No. The app reads these files to check for updates and verify the signature. You only need the Linux or Windows application file. No extra scripts, source archives or manual downloads are required for installation.
+
+</details>
+
+## Four sections, one app
+
+| | |
+| :--- | :--- |
+| **Character archive**<br>Talents, constellations, stats and materials. Continuous character pages with original artwork, individual backgrounds, elemental colors and values you can inspect at different levels.<br><br>[![Furina’s character archive](docs/images/archive.jpg)](docs/images/archive.jpg) | **Beta changes**<br>Compare revisions and open the affected character pages. Beta data is provisional; original comparisons may remain in English.<br><br>[![Beta revision comparisons](docs/images/beta.jpg)](docs/images/beta.jpg) |
+| **Team testing**<br>Choose a lineup and compare equipment, constellations and artifacts. Preset teams remain available as starting points.<br><br>[![Team testing workspace](docs/images/teams.jpg)](docs/images/teams.jpg) | **Acquire artifacts**<br>Read artifact cards from the game in English or Italian. Read-only mode is the default; automatic mode is optional, and saved readings let you resume later.<br><br>[![Artifact acquisition page](docs/images/scanner.jpg)](docs/images/scanner.jpg) |
+
+I started this project to bring together the tools I use to understand characters and experiment with teams, while keeping my configurations between sessions. **Genshin Lab is a personal project by PsyMus.**
+
+## Get started in three steps
+
+1. **Install the app** using the file for your system.
+2. **Download the data you need.** For calculations: Settings → Installation and advanced information → Install / update components, then activate and reload. For character pages: Character archive → Refresh archive.
+3. **Choose a section from the home screen.** Browse characters, read changes, configure a team or acquire your artifacts.
+
+Downloaded data is available offline. Initial downloads and updates require Internet access.
+
+**[Read the complete quick-start guide →](docs/GUIDE.en.md)**
+
+## Updates
+
+Open **Settings → Check for app updates** when you want to look for a new version. The app chooses your platform’s package and verifies its signature before installation.
+
+- No automatic online check at startup.
+- Builds, teams, inventory and settings are preserved.
+- App updates, game data and the character archive have separate update controls.
+
+## Things to know
+
+- **Calculations:** DPS requires a compatible team model. A character appearing in the catalog or beta archive does not automatically add calculation formulas. The optimizer uses recognized, supported artifacts; large-inventory searches are heuristic and do not guarantee a global optimum.
+- **Scanner:** read-only mode sends no clicks; automatic mode sends clicks and scrolling. It is not approved by HoYoverse, and freedom from account penalties cannot be guaranteed. Linux capture currently requires X11/XWayland; native Wayland windows are not supported by this mode.
+- **Windows:** the installer is cross-built and structurally checked; testing on native Windows remains pending. App update signatures are separate from Authenticode, which the installer does not have.
+- **Materials:** the archive calculator totals cached ascension and talent costs; it excludes character-level EXP and Mora when the source curve is unavailable.
+
+## Data and credits
+
+Inventory and configurations are processed locally. This repository distributes the application packages and documentation; **it does not contain personal inventories, saved games or the third-party calculation engine**. Original calculation components are downloaded from their source through Settings.
+
+Sources: [Computing Studio / Gensri](https://cs.gensri.wiki/) for calculation models, [Gachabase](https://gi.gachabase.net/) for the archive and revisions, and [Yatta](https://gi.yatta.moe/) for the catalog. Genshin Impact artwork and content belong to their respective owners; the home illustrations were generated for this app. Genshin Lab is not affiliated with HoYoverse or these projects.

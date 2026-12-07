@@ -1,0 +1,93 @@
+# Primi passi con Genshin Lab
+
+[← Torna alla presentazione](../README.md) · [English](GUIDE.en.md)
+
+## 1. Scegli il file giusto
+
+Apri la [release più recente](https://github.com/PsyMus607/genshin-lab-releases/releases/latest).
+
+- **Linux:** il file che termina in `.AppImage`, per processori x86_64.
+- **Windows:** il file che termina in `x64-Setup.exe`, per Windows 10/11 a 64 bit.
+
+Basta uno dei due. I file `update.json` e `update.json.sig` sono per l’app; gli archivi “Source code” sono generati da GitHub e non servono per installarla.
+
+### Linux
+
+Metti l’AppImage in una cartella scrivibile che vuoi conservare. Dalle proprietà del file consenti l’esecuzione, poi aprilo. In alternativa, dalla cartella del file:
+
+```bash
+chmod +x Genshin-Lab-2.9.0-x86_64.AppImage
+./Genshin-Lab-2.9.0-x86_64.AppImage
+```
+
+Se manca FUSE, puoi avviare lo stesso file senza scaricare un altro programma:
+
+```bash
+./Genshin-Lab-2.9.0-x86_64.AppImage --appimage-extract-and-run
+```
+
+Accanto all’AppImage viene creata **GenshinLab-dati**. Conserva questa cartella: contiene i dati personali. Se sposti l’app, sposta anche la cartella dati.
+
+### Windows
+
+Apri l’installer e segui la procedura. L’installazione è per il tuo utente e non richiede privilegi amministrativi. I dati sono in `%APPDATA%\GenshinLab`; la disinstallazione li conserva.
+
+L’installer non ha firma Authenticode. La verifica su Windows reale è ancora da completare; i controlli finora eseguiti riguardano compilazione e struttura del pacchetto.
+
+## 2. Attiva le parti che vuoi usare
+
+La home presenta quattro scelte:
+
+![Home](images/home.jpg)
+
+**Archivio e beta:** entra nell’Archivio personaggi e premi **Aggiorna archivio** per scaricare schede e immagini. Le modifiche beta si aprono dalla sezione dedicata. I testi di confronto originali possono restare in inglese.
+
+**Test squadre:** apri **Impostazioni → Installazione e informazioni avanzate → Installa / aggiorna componenti**. Al termine premi **Attiva e ricarica**. I componenti si scaricano dal sito sorgente: non vengono distribuiti nel repository. L’aggiornamento del catalogo Yatta è un comando distinto.
+
+Puoi cambiare lingua dalla testata e tema dalle Impostazioni. I dati già scaricati sono disponibili anche offline.
+
+## 3. Esplora un personaggio
+
+Cerca un nome nell’Archivio, scegli stabile o beta e apri la scheda. La navigazione laterale scorre alla sezione scelta; non chiude le altre sezioni.
+
+![Archivio](images/archive.jpg)
+
+- Il cursore delle statistiche mostra i valori al livello scelto.
+- Il cursore di ogni talento cambia gli attributi visualizzati.
+- Il calcolatore materiali somma i costi salvati di ascensione e dei talenti nell’intervallo selezionato. La nota sotto i risultati indica i costi esclusi, come EXP e Mora dei livelli del personaggio quando manca la curva della fonte.
+- Lo sfondo e i colori seguono il personaggio selezionato.
+
+## 4. Porta i tuoi manufatti nell’app
+
+Apri Genshin su **Inventario → Manufatti** e seleziona il pezzo da cui vuoi partire. Poi entra in **Acquisisci artefatti**.
+
+![Acquisizione](images/scanner.jpg)
+
+1. Scegli **Livello massimo** (5★ +20 e 4★ +16), **Non livellati** (+0) oppure **Tutti i livelli**. Per la prima opzione, attiva anche il filtro del gioco “Livello massimo”.
+2. Scegli la modalità. **Solo lettura** è predefinita: selezioni tu i pezzi. **Automatica** seleziona e scorre per te.
+3. Seleziona la finestra Genshin, controlla l’anteprima e imposta il conto alla rovescia.
+4. Premi **Avvia scansione**, passa al gioco e, in modalità automatica, lascia liberi mouse e tastiera.
+5. Usa **Ferma** o **Ctrl+Maiusc+X** per interrompere. Le letture già salvate restano disponibili.
+6. Controlla i risultati e conferma l’importazione: sostituisce l’inventario dell’app, mantenendo una copia del precedente.
+
+La scansione parte dalla selezione corrente: non include pezzi precedenti o nascosti dai filtri. Se intervieni col mouse, l’automatica si mette in pausa; per riprendere non cambiare ordine o filtri. Non importare letture dubbie come se fossero certe.
+
+La modalità automatica non è approvata da HoYoverse e non può garantire assenza di sanzioni. Su Linux la cattura attuale usa X11/XWayland, non finestre Wayland native. Un UID/Enka non fornisce l’inventario completo. Puoi anche usare un file GOOD già disponibile: lo scanner non è obbligatorio.
+
+## 5. Prova e confronta le build
+
+In **Test squadre** apri un laboratorio o una configurazione salvata. Seleziona un personaggio per cambiare equipaggiamento e statistiche. Le composizioni sono personalizzabili, ma il DPS richiede un modello di calcolo compatibile.
+
+![Test squadre](images/teams.jpg)
+
+Nell’inventario puoi cercare combinazioni per il personaggio selezionato. Le modifiche si applicano solo dopo la tua conferma. La ricerca su inventari grandi è euristica; non garantisce la migliore combinazione in assoluto. Confronta anche i vincoli di ricarica e le ipotesi della rotazione.
+
+## 6. Aggiorna senza perdere il lavoro
+
+Apri **Impostazioni → Controlla aggiornamenti dell’app**. Segui la proposta di aggiornamento e lascia completare la sostituzione del programma. Per dati e archivio usa i rispettivi comandi: sono aggiornamenti distinti.
+
+Non cancellare la cartella dati e non condividere la tua cartella inventario/configurazioni quando invii l’app a un amico: basta il collegamento alla release.
+
+## Se qualcosa non funziona
+
+Quando segnali un problema, indica versione, sistema operativo, lingua, sezione e passaggi per riprodurlo. Per lo scanner specifica anche X11/XWayland o Windows e se il problema riguarda cattura, scorrimento o lettura. Non allegare password o inventari personali senza volerli condividere.

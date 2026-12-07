@@ -1,2 +1,68 @@
-# genshin-lab-releases
-Genshin Lab — signed Linux AppImage releases. No user data or third-party calculation engine included.
+<div align="center">
+  <img src="docs/images/paimon.png" width="112" alt="Paimon, la mascotte di Genshin Lab">
+  <h1>Genshin Lab</h1>
+  <p><strong>Personaggi, manufatti e squadre. Il tuo laboratorio per Genshin.</strong></p>
+  <p>Un’app desktop in italiano e inglese: esplora i personaggi, segui le modifiche beta<br>e prova le tue build, con i dati salvati sul tuo computer.</p>
+  <p><strong>Italiano</strong> · <a href="README.en.md">English</a></p>
+  <p><a href="#scarica">Scarica</a> · <a href="#quattro-spazi-ununica-app">Scopri l’app</a> · <a href="docs/GUIDA.it.md">Guida rapida</a> · <a href="#aggiornamenti">Aggiornamenti</a></p>
+</div>
+
+![La home di Genshin Lab con le quattro sezioni](docs/images/home.jpg)
+
+## Scarica
+
+**Scegli un solo file, quello per il tuo sistema.** Runtime e componenti dell’interfaccia sono già inclusi.
+
+| Linux x86_64 | Windows 10 / 11 x64 |
+| :---: | :---: |
+| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.0/Genshin-Lab-2.9.0-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.0/Genshin-Lab-2.9.0-x64-Setup.exe)** |
+| Rendi il file eseguibile e aprilo. | Apri il file e segui l’installazione per il tuo utente. |
+
+[Novità della versione 2.9.0](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.0) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
+
+<details>
+<summary>Vedo anche update.json e update.json.sig: devo scaricarli?</summary>
+
+No. Servono al controllo degli aggiornamenti e alla verifica della firma: li legge direttamente l’app. Per installare Genshin Lab basta il file Linux oppure Windows. Non occorrono script, archivi del codice sorgente o altri download manuali.
+
+</details>
+
+## Quattro spazi, un’unica app
+
+| | |
+| :--- | :--- |
+| **Archivio personaggi**<br>Talenti, costellazioni, statistiche e materiali. Una scheda continua con l’illustrazione e lo sfondo del personaggio, colori legati all’elemento e valori consultabili per livello.<br><br>[![Archivio e sfondo di Furina](docs/images/archive.jpg)](docs/images/archive.jpg) | **Modifiche beta**<br>Confronta le revisioni e apri le schede dei personaggi interessati. I dati beta sono provvisori; i confronti originali possono essere in inglese.<br><br>[![Confronto delle modifiche beta](docs/images/beta.jpg)](docs/images/beta.jpg) |
+| **Test squadre**<br>Scegli una composizione, modifica armi, costellazioni e manufatti e confronta i risultati. Le squadre preimpostate restano disponibili come punto di partenza.<br><br>[![Il laboratorio delle squadre](docs/images/teams.jpg)](docs/images/teams.jpg) | **Acquisisci artefatti**<br>Leggi le schede dall’inventario del gioco in italiano o inglese. Sola lettura predefinita, modalità automatica selezionabile e letture salvate per riprendere il lavoro.<br><br>[![La pagina di acquisizione dei manufatti](docs/images/scanner.jpg)](docs/images/scanner.jpg) |
+
+Il progetto nasce per riunire strumenti che uso per conoscere i personaggi e provare le squadre, senza perdere le configurazioni tra una sessione e l’altra. **Genshin Lab è un progetto personale di PsyMus.**
+
+## Inizia in tre passi
+
+1. **Installa l’app** con il file del tuo sistema.
+2. **Scarica i dati che ti servono.** Per il calcolatore: Impostazioni → Installazione e informazioni avanzate → Installa / aggiorna componenti, poi Attiva e ricarica. Per le schede: Archivio personaggi → Aggiorna archivio.
+3. **Scegli una sezione dalla home.** Puoi esplorare l’archivio, leggere le novità, configurare un team oppure acquisire i tuoi manufatti.
+
+Una volta scaricati, i dati locali sono consultabili offline. I download iniziali e gli aggiornamenti richiedono Internet.
+
+**[Apri la guida con i passaggi completi →](docs/GUIDA.it.md)**
+
+## Aggiornamenti
+
+Apri **Impostazioni → Controlla aggiornamenti dell’app** quando vuoi cercare una nuova versione. Il programma seleziona il pacchetto del tuo sistema e ne verifica la firma prima dell’installazione.
+
+- Nessun controllo online automatico all’avvio.
+- Build, squadre, inventario e impostazioni vengono conservati.
+- Dati del gioco, archivio e programma hanno controlli di aggiornamento distinti.
+
+## Da sapere
+
+- **Calcoli:** il DPS è disponibile per le composizioni con un modello compatibile. Aggiungere un personaggio al catalogo o all’archivio beta non crea automaticamente le sue formule. L’ottimizzazione usa i pezzi riconosciuti e supportati; su inventari grandi la ricerca è euristica, senza garanzia di ottimo globale.
+- **Scanner:** la sola lettura non invia clic; l’automatica invia clic e scorrimento. Non è uno strumento approvato da HoYoverse e non è possibile garantire assenza di sanzioni. Su Linux la cattura attuale richiede X11/XWayland; le finestre Wayland native non sono supportate da questa modalità.
+- **Windows:** installer compilato e controllato strutturalmente; la verifica su Windows reale è ancora da completare. La firma degli aggiornamenti dell’app è distinta dalla firma Authenticode, che l’installer non possiede.
+- **Materiali:** il calcolatore dell’archivio usa i costi salvati di ascensione e dei talenti; non include EXP e Mora per i livelli del personaggio quando manca la curva della fonte.
+
+## Dati e fonti
+
+L’inventario e le configurazioni sono elaborati localmente. Questo repository distribuisce i pacchetti dell’app e la documentazione: **non contiene inventari personali, salvataggi o il motore di calcolo di terzi**. I componenti originali si scaricano dalla fonte tramite le Impostazioni.
+
+Fonti: [Computing Studio / Gensri](https://cs.gensri.wiki/) per i modelli di calcolo, [Gachabase](https://gi.gachabase.net/) per l’archivio e le revisioni, [Yatta](https://gi.yatta.moe/) per il catalogo. Immagini e contenuti di Genshin Impact appartengono ai rispettivi titolari; le illustrazioni della home sono state generate per l’app. Genshin Lab non è affiliato a HoYoverse né ai progetti citati.
