@@ -16,14 +16,14 @@ Basta uno dei due. I file `update.json` e `update.json.sig` sono per l’app; gl
 Metti l’AppImage in una cartella scrivibile che vuoi conservare. Dalle proprietà del file consenti l’esecuzione, poi aprilo. In alternativa, dalla cartella del file:
 
 ```bash
-chmod +x Genshin-Lab-2.9.1-x86_64.AppImage
-./Genshin-Lab-2.9.1-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.2-x86_64.AppImage
+./Genshin-Lab-2.9.2-x86_64.AppImage
 ```
 
 Se manca FUSE, puoi avviare lo stesso file senza scaricare un altro programma:
 
 ```bash
-./Genshin-Lab-2.9.1-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.2-x86_64.AppImage --appimage-extract-and-run
 ```
 
 Accanto all’AppImage viene creata **GenshinLab-dati**. Conserva questa cartella: contiene i dati personali. Se sposti l’app, sposta anche la cartella dati.
@@ -42,7 +42,7 @@ La home presenta quattro scelte:
 
 **Archivio e beta:** entra nell’Archivio personaggi e premi **Aggiorna archivio** per scaricare schede e immagini. La barra mostra la fase e il conteggio: le schede diventano consultabili prima che finiscano tutte le immagini. Il download iniziale può richiedere alcuni minuti. Il contenuto resta salvato anche chiudendo l’app; non viene riscaricato a ogni avvio. Il comando di aggiornamento riutilizza le immagini valide già presenti e permette di riprovare eventuali errori. Le modifiche beta si aprono dalla sezione dedicata. I testi di confronto originali possono restare in inglese.
 
-**Test squadre:** apri **Impostazioni → Installazione e informazioni avanzate → Installa / aggiorna componenti**. Al termine premi **Attiva e ricarica**. I componenti si scaricano dal sito sorgente: non vengono distribuiti nel repository. L’aggiornamento del catalogo Yatta è un comando distinto.
+**Test squadre:** apri **Test squadre → Scarica componenti di calcolo**. Al termine premi **Attiva e ricarica**. I componenti si scaricano dal sito sorgente: non vengono distribuiti nel repository. L’aggiornamento del catalogo Yatta è un comando distinto.
 
 Puoi cambiare lingua dalla testata e tema dalle Impostazioni. I dati già scaricati sono disponibili anche offline.
 
