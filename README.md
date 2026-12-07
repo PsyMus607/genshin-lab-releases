@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.0/Genshin-Lab-2.9.0-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.0/Genshin-Lab-2.9.0-x64-Setup.exe)** |
+| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.1/Genshin-Lab-2.9.1-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.1/Genshin-Lab-2.9.1-x64-Setup.exe)** |
 | Rendi il file eseguibile e aprilo. | Apri il file e segui l’installazione per il tuo utente. |
 
-[Novità della versione 2.9.0](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.0) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[Novità della versione 2.9.1](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.1) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Vedo anche update.json e update.json.sig: devo scaricarli?</summary>
@@ -41,6 +41,8 @@ Il progetto nasce per riunire strumenti che uso per conoscere i personaggi e pro
 1. **Installa l’app** con il file del tuo sistema.
 2. **Scarica i dati che ti servono.** Per il calcolatore: Impostazioni → Installazione e informazioni avanzate → Installa / aggiorna componenti, poi Attiva e ricarica. Per le schede: Archivio personaggi → Aggiorna archivio.
 3. **Scegli una sezione dalla home.** Puoi esplorare l’archivio, leggere le novità, configurare un team oppure acquisire i tuoi manufatti.
+
+Il primo download dell’archivio mostra una barra con fase e conteggio. I personaggi compaiono appena le schede sono pronte, mentre le immagini continuano a scaricarsi. Alla riapertura vengono usati i dati salvati: non si riscarica tutto.
 
 Una volta scaricati, i dati locali sono consultabili offline. I download iniziali e gli aggiornamenti richiedono Internet.
 
