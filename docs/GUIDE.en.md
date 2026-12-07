@@ -38,7 +38,7 @@ The installer has no Authenticode signature. Testing on native Windows remains p
 
 The home screen has four destinations:
 
-![Home](images/home.jpg)
+![Home](images/en/home.jpg)
 
 **Archive and beta:** open the Character archive and choose **Refresh archive** to download pages and artwork. Beta revisions have their own section. Original comparison text may remain in English.
 
@@ -50,7 +50,7 @@ Change language from the header and theme from Settings. Downloaded data remains
 
 Search for a name, select release or beta data, and open the page. The sidebar scrolls to the chosen section without hiding the others.
 
-![Character archive](images/archive.jpg)
+![Character archive](images/en/archive.jpg)
 
 - The character slider changes the displayed stats at the selected level.
 - Each talent slider changes its displayed attributes.
@@ -61,7 +61,7 @@ Search for a name, select release or beta data, and open the page. The sidebar s
 
 Open Genshin’s **Inventory → Artifacts** and select the item where you want to start. Then open **Acquire artifacts** in Genshin Lab.
 
-![Artifact acquisition](images/scanner.jpg)
+![Artifact acquisition](images/en/scanner.jpg)
 
 1. Choose **Maximum level** (5★ +20 and 4★ +16), **Unleveled** (+0), or **All levels**. For maximum-level scanning, also enable the game’s “Max Level” filter.
 2. Choose a mode. **Read only** is the default: you select each item. **Automatic** selects and scrolls for you.
@@ -78,7 +78,7 @@ Automatic mode is not approved by HoYoverse and cannot guarantee freedom from ac
 
 Open a laboratory or saved configuration from **Team testing**. Select a character to change equipment and stats. Lineups are customizable, but DPS requires a compatible calculation model.
 
-![Team testing](images/teams.jpg)
+![Team testing](images/en/teams.jpg)
 
 The inventory can search for equipment combinations for the selected character. Changes are applied only after you confirm. Searches over large inventories are heuristic and do not guarantee the global optimum; consider Energy Recharge requirements and the model’s rotation assumptions too.
 

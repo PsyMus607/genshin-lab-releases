@@ -7,7 +7,7 @@
   <p><a href="#download">Download</a> · <a href="#four-sections-one-app">Explore</a> · <a href="docs/GUIDE.en.md">Quick start</a> · <a href="#updates">Updates</a></p>
 </div>
 
-![Genshin Lab home with its four sections](docs/images/home.jpg)
+![Genshin Lab home with its four sections](docs/images/en/home.jpg)
 
 ## Download
 
@@ -31,8 +31,8 @@ No. The app reads these files to check for updates and verify the signature. You
 
 | | |
 | :--- | :--- |
-| **Character archive**<br>Talents, constellations, stats and materials. Continuous character pages with original artwork, individual backgrounds, elemental colors and values you can inspect at different levels.<br><br>[![Furina’s character archive](docs/images/archive.jpg)](docs/images/archive.jpg) | **Beta changes**<br>Compare revisions and open the affected character pages. Beta data is provisional; original comparisons may remain in English.<br><br>[![Beta revision comparisons](docs/images/beta.jpg)](docs/images/beta.jpg) |
-| **Team testing**<br>Choose a lineup and compare equipment, constellations and artifacts. Preset teams remain available as starting points.<br><br>[![Team testing workspace](docs/images/teams.jpg)](docs/images/teams.jpg) | **Acquire artifacts**<br>Read artifact cards from the game in English or Italian. Read-only mode is the default; automatic mode is optional, and saved readings let you resume later.<br><br>[![Artifact acquisition page](docs/images/scanner.jpg)](docs/images/scanner.jpg) |
+| **Character archive**<br>Talents, constellations, stats and materials. Continuous character pages with original artwork, individual backgrounds, elemental colors and values you can inspect at different levels.<br><br>[![Furina’s character archive](docs/images/en/archive.jpg)](docs/images/en/archive.jpg) | **Beta changes**<br>Compare revisions and open the affected character pages. Beta data is provisional; original comparisons may remain in English.<br><br>[![Beta revision comparisons](docs/images/en/beta.jpg)](docs/images/en/beta.jpg) |
+| **Team testing**<br>Choose a lineup and compare equipment, constellations and artifacts. Preset teams remain available as starting points.<br><br>[![Team testing workspace](docs/images/en/teams.jpg)](docs/images/en/teams.jpg) | **Acquire artifacts**<br>Read artifact cards from the game in English or Italian. Read-only mode is the default; automatic mode is optional, and saved readings let you resume later.<br><br>[![Artifact acquisition page](docs/images/en/scanner.jpg)](docs/images/en/scanner.jpg) |
 
 I started this project to bring together the tools I use to understand characters and experiment with teams, while keeping my configurations between sessions. **Genshin Lab is a personal project by PsyMus.**
 
