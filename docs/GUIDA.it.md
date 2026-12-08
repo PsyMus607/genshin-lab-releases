@@ -16,14 +16,14 @@ Basta uno dei due. I file `update.json` e `update.json.sig` sono per l’app; gl
 Metti l’AppImage in una cartella scrivibile che vuoi conservare. Dalle proprietà del file consenti l’esecuzione, poi aprilo. In alternativa, dalla cartella del file:
 
 ```bash
-chmod +x Genshin-Lab-2.9.17-x86_64.AppImage
-./Genshin-Lab-2.9.17-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.18-x86_64.AppImage
+./Genshin-Lab-2.9.18-x86_64.AppImage
 ```
 
 Se manca FUSE, puoi avviare lo stesso file senza scaricare un altro programma:
 
 ```bash
-./Genshin-Lab-2.9.17-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.18-x86_64.AppImage --appimage-extract-and-run
 ```
 
 Accanto all’AppImage viene creata **GenshinLab-dati**. Conserva questa cartella: contiene i dati personali. Se sposti l’app, sposta anche la cartella dati.
@@ -95,17 +95,15 @@ Non cancellare la cartella dati e non condividere la tua cartella inventario/con
 <!-- CURRENT-GUIDANCE:START -->
 ## Consigli per la versione attuale
 
-### Obiettivi realistici per i cinque manufatti
+### Confronta la build
 
-In **Test squadre → Valuta la build**, scegli il personaggio. Il confronto Akasha rimane nella stessa pagina, con categoria, fonte, data e condizioni. Il grafico confronta tutte le statistiche con la media del top 1%; ogni asse usa il proprio riferimento come 100%. Una statistica più alta non è sempre migliore. Quando il riferimento è zero l’asse è N/A, senza un rapporto inventato.
+In **Test squadre → Valuta la build**, scegli il personaggio. Vedi le statistiche attuali, la media top 1% della categoria Akasha e le differenze. Il grafico confronta PS, ATT, DEF, maestria elementale, ricarica e critici; ogni asse usa il proprio riferimento come 100%. Con riferimento zero, l’asse è N/A. Fonte, data, categoria e condizioni restano consultabili nella stessa pagina.
 
-**Come avvicinare il riferimento** affianca valori attuali, media top 1% e pannello con gli esempi. Sotto, ogni carta mostra quali secondarie cercare, il loro valore **attuale → esempio** e il contributo alle statistiche del personaggio. I pezzi da mantenere sono indicati. Tutti gli esempi vanno letti insieme: alcuni spostano i roll da un pezzo a un altro, mantenendo i valori complessivi pertinenti e la ricarica attuale. Le statistiche inutili per lo scaling non diventano obiettivi solo perché presenti nella media.
+Le cinque carte mostrano icone, set, principali e secondarie dei manufatti attuali. Non ci sono consigli su quali pezzi cambiare, priorità di sostituzione o esempi di pezzi futuri. L’analisi non avvia una ricerca di manufatti teorici. **Ottimizza con i miei manufatti** rimane disponibile nella sezione della squadra.
 
-Gli esempi sono manufatti futuri da cercare: quattro secondarie distinte, nessuna identica alla principale, stesso set e principale. Usano roll intermedi consentiti dal gioco: 8–9 roll per 5★ +20, 7 per 4★ +16. Nove roll richiedono un 5★ nato con quattro secondarie. Apri **Verifica dei roll** per leggere la composizione. La ricerca è limitata e non prova l’ottimo globale; segnala le carenze che rimangono. Il risultato è ricontrollato nel motore attivo e scartato se riduce il danno atteso della squadra o statistiche pertinenti attuali. Il recupero energia non è simulato.
+Una statistica sopra la media non è automaticamente migliore. Raggiungere le medie non garantisce il top 1%; squadra, costellazioni e rotazione possono differire. La ricarica media non dimostra l’energia necessaria a ogni rotazione. Nessuna modifica viene applicata ai dati salvati. Il riferimento si carica quando apri l’analisi, non all’avvio dell’app, e resta in cache per 24 ore.
 
-**Raggiungere le medie non garantisce il top 1%.** Il ranking dipende dal calcolo della categoria, non da una soglia universale di statistiche. Squadra, costellazioni e rotazione possono differire. Il confronto non assegna un ranking personale, non carica la tua build su Akasha e non modifica i manufatti salvati. Le medie Akasha si caricano quando apri l’analisi; niente controllo all’avvio. Dati in cache per 24 ore.
-
-Senza riferimento compatibile, con statistiche manuali, pezzi non massimi o errori di verifica, il piano numerico non viene inventato. Rimangono le indicazioni locali quando disponibili. **Torna alla squadra** conserva configurazione e rotazione.
+Con statistiche manuali i manufatti memorizzati non vengono presentati come origine di quei valori. Senza categoria compatibile, le statistiche attuali restano visibili. **Torna alla squadra** conserva configurazione e rotazione.
 
 ### Trova il manufatto nel gioco
 

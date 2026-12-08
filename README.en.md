@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.17/Genshin-Lab-2.9.17-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.17/Genshin-Lab-2.9.17-x64-Setup.exe)** |
+| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.18/Genshin-Lab-2.9.18-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.18/Genshin-Lab-2.9.18-x64-Setup.exe)** |
 | Make the file executable, then open it. | Open the file and follow the per-user installation. |
 
-[What’s new in 2.9.17](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.17) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[What’s new in 2.9.18](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.18) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Do I also need update.json and update.json.sig?</summary>
@@ -27,13 +27,13 @@ No. The app reads these files to check for updates and verify the signature. You
 
 </details>
 
-## New in 2.9.17
+## New in 2.9.18
 
-**Five pieces, attainable stat examples and a radar comparison with the top 1%.**
+**Radar, stats and Akasha comparison, without artifact replacement advice.**
 
-- Each artifact shows which substats to seek and current → example values, respecting rarity, rolls, main stat and set.
-- A radar compares HP, ATK, DEF, Mastery, ER and CRIT against the Akasha top 1% mean.
-- Examples are rechecked with the active engine; search runs without freezing the page.
+- Removed first-piece recommendations, replacement priorities and future farming examples.
+- The top 1% radar, stat differences and five equipped artifact cards remain.
+- Review no longer starts the theoretical artifact search; inventory and optimizer remain available.
 
 ## Four sections, one app
 
@@ -85,15 +85,12 @@ Open **Settings → Check for app updates** when you want to look for a new vers
 - App updates, game data and the character archive have separate update controls. In Settings, expand **Manage components and catalog** for advanced controls and sources.
 
 <!-- BUILD-TOOLS:START -->
-## Understand what to look for in your artifacts
+## Compare your build stats
+**Review build** combines your stats, differences and an Akasha top 1% radar on one page. Five cards show current artifacts without replacement advice.
 
-**Review build** combines your stats, Akasha averages and differences on one page. **The first piece to look for** identifies slot, set and useful secondaries without confusing stat differences with a DPS increase. Each of the five cards shows its own priority.
+![Build comparison](docs/images/comparison-en.jpg)
 
-![Artifact goals and top 1% radar](docs/images/targets-en.jpg)
-
-Example build stats are illustrative. Akasha averages are not mandatory targets; piece priority is a model estimate. Source and conditions remain available.
-
-**Find in game** retains icon, set, main stat, substats and owner to help locate pieces.
+Source and conditions remain available. **Find in game** helps locate pieces using artwork, set and stats.
 
 ![Artifact lookup en](docs/images/locator-en.jpg)
 <!-- BUILD-TOOLS:END -->
@@ -108,7 +105,7 @@ Example build stats are illustrative. Akasha averages are not mandatory targets;
 - **Teams and artifacts:** each team keeps its own build. **Optimize with my artifacts** compares sets, scaling and useful 2+2 alternatives without assigning one piece twice inside a team. **Recalculate from scratch** removes preference for the previous proposal; review protection filters and Energy Recharge before applying.
 - **Compatibility:** use **Borderless window** on Windows. Linux capture currently uses **X11/XWayland**. The scanner reads English and Italian. Adding catalog data or a character does not automatically add a DPS model.
 - **Locate an artifact:** click **Find in game** beside a proposed item or an inventory card. Filter the game by set and slot, then match the main stat and substats. Owner and lock state help distinguish identical copies.
-- **Build review:** use **Review build**. The radar uses the Akasha category top 1% mean; five cards show **Current → example** values made of legal rolls. These are theoretical farming examples, not owned items or a top 1% promise. Review remaining gaps and reference conditions.
+- **Build review:** use **Review build** for stats, differences and a radar comparison with the Akasha top 1% mean. Five cards show your current artifacts without replacement advice. The separate optimizer remains available.
 <!-- USAGE-TIPS:END -->
 
 ## Things to know

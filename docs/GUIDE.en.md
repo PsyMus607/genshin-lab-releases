@@ -16,14 +16,14 @@ You only need one. `update.json` and `update.json.sig` are read by the app. GitH
 Place the AppImage in a writable folder you intend to keep. Allow it to run as a program through its file properties, then open it. Alternatively, in that folder:
 
 ```bash
-chmod +x Genshin-Lab-2.9.17-x86_64.AppImage
-./Genshin-Lab-2.9.17-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.18-x86_64.AppImage
+./Genshin-Lab-2.9.18-x86_64.AppImage
 ```
 
 If FUSE is unavailable, run the same file without downloading another tool:
 
 ```bash
-./Genshin-Lab-2.9.17-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.18-x86_64.AppImage --appimage-extract-and-run
 ```
 
 The app creates **GenshinLab-dati** next to the AppImage. Keep this folder: it contains your personal data. Move it along with the app if you change folders.
@@ -95,17 +95,15 @@ Keep your data folder. When sharing the app, send a release link rather than you
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
 
-### Attainable goals for all five artifacts
+### Compare your build
 
-In **Team testing → Review build**, select a character. The Akasha comparison stays on the same page, including category, source, date and conditions. The radar compares all stats with the top 1% mean; each axis uses its own reference as 100%. Higher does not always mean better. A zero reference is N/A, without an invented ratio.
+In **Team testing → Review build**, select a character. See current stats, the Akasha category top 1% mean and the differences. The radar compares HP, ATK, DEF, Mastery, ER and CRIT; each axis uses its own reference as 100%. A zero reference is N/A. Source, date, category and conditions remain on the same page.
 
-**How to approach the reference** shows your current stats, top 1% mean and the panel with examples. Each artifact card shows which substats to seek, **current → example** values and its contribution to character stats. Pieces to keep are marked. Read the five examples together: some redistribute rolls between pieces while retaining current relevant totals and ER. Irrelevant scaling stats do not become goals simply because they appear in the reference.
+Five cards show icons, sets, main stats and substats of your current artifacts. There are no recommendations on which pieces to change, replacement priorities or future farming examples. Review does not start a theoretical artifact search. **Optimize with my artifacts** remains available in the team section.
 
-Examples are future farming targets: four distinct substats, none identical to the main stat, same set and main. They use legal middle-tier rolls: 8–9 rolls for 5★ +20, 7 for 4★ +16. Nine rolls require a 5★ starting with four substats. Open **Roll details** to inspect composition. Search is bounded and does not prove a global optimum; remaining gaps are shown. Results are rechecked with the active engine and rejected if expected team damage or current relevant stats decrease. Energy recovery is not simulated.
+Higher stats are not automatically better. Matching the means does not guarantee top 1%; team, constellations and rotation may differ. Average ER does not establish the energy required for each rotation. No saved data is changed. Reference data loads when you open review, not at app startup, and is cached for 24 hours.
 
-**Matching the means does not guarantee top 1%.** Rank depends on the category calculation, not universal stat thresholds. Team, constellations and rotation may differ. Comparison does not assign a personal rank, upload your build to Akasha or change saved artifacts. Reference data loads when you open review, not at app startup. It is cached for 24 hours.
-
-No numerical plan is fabricated without a compatible reference, with manual totals, non-maxed pieces or failed verification. Local guidance remains where available. **Back to team** preserves configuration and rotation.
+With manual totals, stored pieces are not presented as the source of those stats. Without a matching category, your current stats remain visible. **Back to team** preserves configuration and rotation.
 
 ### Find an artifact in game
 
