@@ -16,14 +16,14 @@ You only need one. `update.json` and `update.json.sig` are read by the app. GitH
 Place the AppImage in a writable folder you intend to keep. Allow it to run as a program through its file properties, then open it. Alternatively, in that folder:
 
 ```bash
-chmod +x Genshin-Lab-2.9.16-x86_64.AppImage
-./Genshin-Lab-2.9.16-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.17-x86_64.AppImage
+./Genshin-Lab-2.9.17-x86_64.AppImage
 ```
 
 If FUSE is unavailable, run the same file without downloading another tool:
 
 ```bash
-./Genshin-Lab-2.9.16-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.17-x86_64.AppImage --appimage-extract-and-run
 ```
 
 The app creates **GenshinLab-dati** next to the AppImage. Keep this folder: it contains your personal data. Move it along with the app if you change folders.
@@ -95,15 +95,17 @@ Keep your data folder. When sharing the app, send a release link rather than you
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
 
-### Understand what to improve
+### Attainable goals for all five artifacts
 
-**Team testing → Review build** puts everything on one page. Select a character: the app finds an Akasha category with the same character, weapon and refinement and shows **You / Ref. / Difference**. A reference is requested when you open review, not at app startup. Data is cached for 24 hours; source, date and conditions are visible. Team, constellations and rotation may differ: an average is not a mandatory target. **Reference category and conditions** lets you select another compatible comparison.
+In **Team testing → Review build**, select a character. The Akasha comparison stays on the same page, including category, source, date and conditions. The radar compares all stats with the top 1% mean; each axis uses its own reference as 100%. Higher does not always mean better. A zero reference is N/A, without an invented ratio.
 
-**The first piece to look for** connects the analysis to your equipment: it shows slot, set, substats to seek and their current values. Each of the five cards has its own priority and guidance. A secondary identical to the main stat is never requested. Priorities estimate improvement opportunities from relevant substats, weighted by the model and normalized against the legal options for each main stat and rarity. They are not a personal Akasha rank or a global optimum proof. When no compatible category exists, character-profile guidance remains available without fabricated averages.
+**How to approach the reference** shows your current stats, top 1% mean and the panel with examples. Each artifact card shows which substats to seek, **current → example** values and its contribution to character stats. Pieces to keep are marked. Read the five examples together: some redistribute rolls between pieces while retaining current relevant totals and ER. Irrelevant scaling stats do not become goals simply because they appear in the reference.
 
-An above-average stat is not automatically better, nor is a below-average stat automatically insufficient. Average ER does not establish energy needed each rotation. Preserve set bonuses: any off-set freedom assumes the other four pieces stay unchanged. Review one piece at a time. Nothing is equipped in game or applied to your build without confirmation.
+Examples are future farming targets: four distinct substats, none identical to the main stat, same set and main. They use legal middle-tier rolls: 8–9 rolls for 5★ +20, 7 for 4★ +16. Nine rolls require a 5★ starting with four substats. Open **Roll details** to inspect composition. Search is bounded and does not prove a global optimum; remaining gaps are shown. Results are rechecked with the active engine and rejected if expected team damage or current relevant stats decrease. Energy recovery is not simulated.
 
-With manually entered totals, stored pieces are not presented as the source of those stats. Without actual pieces, the app asks you to apply or import a build before identifying which artifact to improve. **Back to team** preserves configuration and rotation.
+**Matching the means does not guarantee top 1%.** Rank depends on the category calculation, not universal stat thresholds. Team, constellations and rotation may differ. Comparison does not assign a personal rank, upload your build to Akasha or change saved artifacts. Reference data loads when you open review, not at app startup. It is cached for 24 hours.
+
+No numerical plan is fabricated without a compatible reference, with manual totals, non-maxed pieces or failed verification. Local guidance remains where available. **Back to team** preserves configuration and rotation.
 
 ### Find an artifact in game
 

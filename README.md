@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.16/Genshin-Lab-2.9.16-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.16/Genshin-Lab-2.9.16-x64-Setup.exe)** |
+| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.17/Genshin-Lab-2.9.17-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.17/Genshin-Lab-2.9.17-x64-Setup.exe)** |
 | Rendi il file eseguibile e aprilo. | Apri il file e segui l’installazione per il tuo utente. |
 
-[Novità della versione 2.9.16](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.16) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[Novità della versione 2.9.17](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.17) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Vedo anche update.json e update.json.sig: devo scaricarli?</summary>
@@ -27,13 +27,13 @@ No. Servono al controllo degli aggiornamenti e alla verifica della firma: li leg
 
 </details>
 
-## Novità della 2.9.16
+## Novità della 2.9.17
 
-**Confronto Akasha e consigli sui pezzi, nella stessa pagina della build.**
+**Cinque pezzi, obiettivi ottenibili e grafico della tua build contro il top 1%.**
 
-- Vedi valori tuoi, media di riferimento e differenza senza aprire una seconda scheda.
-- Individua il primo pezzo da cercare: secondarie precise, principale da conservare e bonus del set.
-- Il riferimento si carica quando apri l’analisi; niente percentuali astratte di DPS come consiglio principale.
+- Ogni manufatto mostra quali secondarie cercare e un confronto attuale → esempio, rispettando rarità, roll, principale e set.
+- Il grafico confronta PS, ATT, DEF, maestria, ricarica e critici con la media top 1% Akasha.
+- Gli esempi sono ricontrollati nel motore attivo; la ricerca avviene senza bloccare la pagina.
 
 ## Quattro spazi, un’unica app
 
@@ -89,7 +89,7 @@ Apri **Impostazioni → Controlla aggiornamenti dell’app** quando vuoi cercare
 
 **Valuta la build** riunisce valori tuoi, media Akasha e differenze nella stessa pagina. **Il primo pezzo da cercare** indica slot, set e secondarie utili, senza confondere le differenze di statistiche con un aumento del DPS. Le cinque carte mostrano le priorità dei pezzi.
 
-![Actionable build guidance it](docs/images/guidance-it.jpg)
+![Obiettivi dei manufatti e grafico top 1%](docs/images/targets-it.jpg)
 
 I valori dell’esempio sono dimostrativi. Le medie Akasha non sono requisiti obbligatori; la priorità dei pezzi è una stima del modello. Fonte e condizioni restano consultabili.
 
@@ -108,7 +108,7 @@ I valori dell’esempio sono dimostrativi. Le medie Akasha non sono requisiti ob
 - **Squadre e manufatti:** ogni squadra mantiene la propria build. **Ottimizza con i miei manufatti** confronta set, scaling e alternative 2+2, senza duplicare un pezzo dentro la squadra. **Ricalcola da zero** toglie la preferenza per la precedente proposta; controlla filtri di protezione e ricarica prima di applicare.
 - **Compatibilità:** su Windows usa **Finestra senza bordi**; su Linux la cattura attuale usa **X11/XWayland**. Lo scanner legge italiano e inglese. Aggiungere dati o un personaggio al catalogo non aggiunge automaticamente un modello DPS.
 - **Ritrova il pezzo:** premi **Trovalo nel gioco** accanto a un manufatto proposto o nell’inventario. Restringi il set e lo slot nel gioco, poi confronta principale e secondarie. Proprietario e lucchetto aiutano a distinguere copie identiche.
-- **Analisi build:** premi **Valuta la build**. Confronto Akasha, differenze e primo pezzo da cercare sono nella stessa pagina. Le priorità rispettano scaling, principali e bonus del set; la media di ricarica non è un requisito per ultare.
+- **Analisi build:** premi **Valuta la build**. Il grafico usa la media top 1% della categoria Akasha; le cinque carte mostrano **Attuale → esempio** con roll possibili. Sono obiettivi teorici di farming, non oggetti già posseduti o una promessa di top 1%. Controlla le differenze ancora aperte e le condizioni del riferimento.
 <!-- USAGE-TIPS:END -->
 
 ## Da sapere
