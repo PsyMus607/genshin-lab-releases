@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.11/Genshin-Lab-2.9.11-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.11/Genshin-Lab-2.9.11-x64-Setup.exe)** |
+| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.12/Genshin-Lab-2.9.12-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.12/Genshin-Lab-2.9.12-x64-Setup.exe)** |
 | Rendi il file eseguibile e aprilo. | Apri il file e segui l’installazione per il tuo utente. |
 
-[Novità della versione 2.9.11](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.11) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[Novità della versione 2.9.12](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.12) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Vedo anche update.json e update.json.sig: devo scaricarli?</summary>
@@ -27,13 +27,13 @@ No. Servono al controllo degli aggiornamenti e alla verifica della firma: li leg
 
 </details>
 
-## Novità della 2.9.11
+## Novità della 2.9.12
 
-**Una sola installazione, senza perdere il tuo lavoro.**
+**Consigli basati sul personaggio, manufatti più facili da trovare.**
 
-- Rimuove le vecchie copie riconosciute di AppImageLauncher.
-- Sistema i collegamenti duplicati e mantiene l’installazione attiva.
-- Conserva dati salvati, file sconosciuti e versioni più nuove.
+- Analizza le priorità della build con scaling, set e formule del modello attivo.
+- Distingue la build attuale dalla proposta; la ricarica non simulata resta da verificare.
+- Trovalo nel gioco: icona, set, slot, valori completi, proprietario e scheda copiabile.
 
 ## Quattro spazi, un’unica app
 
@@ -84,6 +84,18 @@ Apri **Impostazioni → Controlla aggiornamenti dell’app** quando vuoi cercare
 - Build, squadre, inventario e impostazioni vengono conservati.
 - Dati del gioco, archivio e programma hanno controlli di aggiornamento distinti. Nelle Impostazioni, espandi **Gestisci componenti e catalogo** per i comandi e le fonti avanzate.
 
+<!-- BUILD-TOOLS:START -->
+## Capisci la build e ritrova i manufatti
+
+**Controlla la build attuale** mostra le priorità misurate con le formule della squadra. Dopo la ricerca, l’analisi è etichettata come **proposta non applicata**. La ricarica necessaria non viene inventata: il recupero energia non è simulato completamente.
+
+![Build analysis](docs/images/advice-it.jpg)
+
+**Trovalo nel gioco** apre la scheda del pezzo: icona, set, slot, principale, secondarie e proprietario. I valori nell’esempio sono sintetici.
+
+![Artifact lookup](docs/images/locator-it.jpg)
+<!-- BUILD-TOOLS:END -->
+
 <!-- USAGE-TIPS:START -->
 ## Impostazioni e consigli utili
 
@@ -93,6 +105,8 @@ Apri **Impostazioni → Controlla aggiornamenti dell’app** quando vuoi cercare
 - **Prove e pause:** **Solo lettura** lascia a te la selezione; **Automatica** invia clic e scorrimento. **Ctrl+Maiusc+X** interrompe; **Scarta letture correnti** cancella soltanto la prova. Una pausa per scorrimento o lettura non confermata non significa che l’inventario sia finito.
 - **Squadre e manufatti:** ogni squadra mantiene la propria build. **Ottimizza con i miei manufatti** confronta set, scaling e alternative 2+2, senza duplicare un pezzo dentro la squadra. **Ricalcola da zero** toglie la preferenza per la precedente proposta; controlla filtri di protezione e ricarica prima di applicare.
 - **Compatibilità:** su Windows usa **Finestra senza bordi**; su Linux la cattura attuale usa **X11/XWayland**. Lo scanner legge italiano e inglese. Aggiungere dati o un personaggio al catalogo non aggiunge automaticamente un modello DPS.
+- **Analisi build:** in Test squadre → Ottimizza con i miei manufatti premi **Controlla la build attuale**; dopo la ricerca trovi anche l’analisi della proposta non applicata. Il guadagno per statistica è teorico e dipende dalla rotazione. La ricarica sufficiente non è certificata: il motore non simula interamente il recupero energia.
+- **Ritrova il pezzo:** premi **Trovalo nel gioco** accanto a un manufatto proposto o nell’inventario. Restringi il set e lo slot nel gioco, poi confronta principale e secondarie. Proprietario e lucchetto aiutano a distinguere copie identiche.
 <!-- USAGE-TIPS:END -->
 
 ## Da sapere

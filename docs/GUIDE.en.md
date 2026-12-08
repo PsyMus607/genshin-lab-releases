@@ -16,14 +16,14 @@ You only need one. `update.json` and `update.json.sig` are read by the app. GitH
 Place the AppImage in a writable folder you intend to keep. Allow it to run as a program through its file properties, then open it. Alternatively, in that folder:
 
 ```bash
-chmod +x Genshin-Lab-2.9.11-x86_64.AppImage
-./Genshin-Lab-2.9.11-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.12-x86_64.AppImage
+./Genshin-Lab-2.9.12-x86_64.AppImage
 ```
 
 If FUSE is unavailable, run the same file without downloading another tool:
 
 ```bash
-./Genshin-Lab-2.9.11-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.12-x86_64.AppImage --appimage-extract-and-run
 ```
 
 The app creates **GenshinLab-dati** next to the AppImage. Keep this folder: it contains your personal data. Move it along with the app if you change folders.
@@ -94,6 +94,16 @@ Keep your data folder. When sharing the app, send a release link rather than you
 
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
+
+### Review build priorities
+
+**Review current build** analyzes the open configuration. After search, **Proposal analysis · not applied** refers to the proposed artifacts, not the current build. Recommendations check scaling, main stats and sets from the active model and measure expected team damage gains for a theoretical stat increment. They do not invent ATK requirements for an EM- or HP-scaling role. These are not universal thresholds and do not prove that the inventory contains such an upgrade. Roll comparisons are unavailable with manually entered total stats.
+
+**Energy Recharge: requirement unverified** reflects an actual calculation limit: burst cost and panel ER alone cannot establish burst availability every rotation. Verify it in game; particles and energy recovery are not fully simulated.
+
+### Find an artifact in game
+
+Use **Find in game** beside a proposed item or inventory card. The card includes artwork, name, set, slot, rarity, level, main stat and substats, plus owner and lock state when present in the file. **Copy item details** copies them to the clipboard. Filter the game by set and slot first, then match the values. Identical-stat copies are flagged: imported files provide no unique item identifier visible in game. The app does not click or equip items.
 
 ### Choose the right scan
 

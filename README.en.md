@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.11/Genshin-Lab-2.9.11-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.11/Genshin-Lab-2.9.11-x64-Setup.exe)** |
+| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.12/Genshin-Lab-2.9.12-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.12/Genshin-Lab-2.9.12-x64-Setup.exe)** |
 | Make the file executable, then open it. | Open the file and follow the per-user installation. |
 
-[What’s new in 2.9.11](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.11) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[What’s new in 2.9.12](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.12) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Do I also need update.json and update.json.sig?</summary>
@@ -27,13 +27,13 @@ No. The app reads these files to check for updates and verify the signature. You
 
 </details>
 
-## New in 2.9.11
+## New in 2.9.12
 
-**One installation, your work preserved.**
+**Character-aware build advice and easier artifact identification.**
 
-- Removes recognized old AppImageLauncher copies.
-- Repairs duplicate shortcuts and retains the active installation.
-- Preserves saved work, unknown files and newer releases.
+- Reviews build priorities using the active character profile, sets and damage formulas.
+- Separates current build from proposals; unmodeled energy requirements remain unverified.
+- Find in game: icon, set, slot, full stats, owner and copyable item details.
 
 ## Four sections, one app
 
@@ -84,6 +84,18 @@ Open **Settings → Check for app updates** when you want to look for a new vers
 - Builds, teams, inventory and settings are preserved.
 - App updates, game data and the character archive have separate update controls. In Settings, expand **Manage components and catalog** for advanced controls and sources.
 
+<!-- BUILD-TOOLS:START -->
+## Understand builds and find artifacts
+
+**Review current build** shows priorities measured through the team’s formulas. After search, the analysis is labeled as an **unapplied proposal**. ER requirements are not invented: energy recovery is not fully simulated.
+
+![Build analysis](docs/images/advice-en.jpg)
+
+**Find in game** opens an item card with artwork, set, slot, main stat, substats and owner. The examples use synthetic data.
+
+![Artifact lookup](docs/images/locator-en.jpg)
+<!-- BUILD-TOOLS:END -->
+
 <!-- USAGE-TIPS:START -->
 ## Useful settings and tips
 
@@ -93,6 +105,8 @@ Open **Settings → Check for app updates** when you want to look for a new vers
 - **Trials and pauses:** **Read only** leaves item selection to you; **Automatic** sends clicks and scrolling. **Ctrl+Shift+X** stops scanning; **Discard current readings** clears only the trial. A pause caused by unconfirmed movement or recognition does not mean the inventory is finished.
 - **Teams and artifacts:** each team keeps its own build. **Optimize with my artifacts** compares sets, scaling and useful 2+2 alternatives without assigning one piece twice inside a team. **Recalculate from scratch** removes preference for the previous proposal; review protection filters and Energy Recharge before applying.
 - **Compatibility:** use **Borderless window** on Windows. Linux capture currently uses **X11/XWayland**. The scanner reads English and Italian. Adding catalog data or a character does not automatically add a DPS model.
+- **Build review:** in Team testing → Optimize with my artifacts, use **Review current build**. Search also shows an analysis of the unapplied proposal. Stat gains are theoretical and rotation-dependent. Sufficient Energy Recharge is not certified: energy recovery is not fully simulated.
+- **Locate an artifact:** click **Find in game** beside a proposed item or an inventory card. Filter the game by set and slot, then match the main stat and substats. Owner and lock state help distinguish identical copies.
 <!-- USAGE-TIPS:END -->
 
 ## Things to know

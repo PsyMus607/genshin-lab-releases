@@ -16,14 +16,14 @@ Basta uno dei due. I file `update.json` e `update.json.sig` sono per l’app; gl
 Metti l’AppImage in una cartella scrivibile che vuoi conservare. Dalle proprietà del file consenti l’esecuzione, poi aprilo. In alternativa, dalla cartella del file:
 
 ```bash
-chmod +x Genshin-Lab-2.9.11-x86_64.AppImage
-./Genshin-Lab-2.9.11-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.12-x86_64.AppImage
+./Genshin-Lab-2.9.12-x86_64.AppImage
 ```
 
 Se manca FUSE, puoi avviare lo stesso file senza scaricare un altro programma:
 
 ```bash
-./Genshin-Lab-2.9.11-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.12-x86_64.AppImage --appimage-extract-and-run
 ```
 
 Accanto all’AppImage viene creata **GenshinLab-dati**. Conserva questa cartella: contiene i dati personali. Se sposti l’app, sposta anche la cartella dati.
@@ -94,6 +94,16 @@ Non cancellare la cartella dati e non condividere la tua cartella inventario/con
 
 <!-- CURRENT-GUIDANCE:START -->
 ## Consigli per la versione attuale
+
+### Leggi i punti da migliorare
+
+**Controlla la build attuale** analizza la configurazione aperta. Dopo la ricerca compare **Analisi della proposta · non applicata**: non confonderla con i pezzi che stai usando. I consigli verificano scaling, principali e set del modello attivo e misurano il guadagno sui danni medi della squadra per un incremento teorico di statistica. Non inventano requisiti di ATK per un ruolo basato sulla maestria o sui PS. Non sono soglie universali e non dimostrano che nell’inventario esista quel miglioramento. I confronti sui roll non sono disponibili con statistiche totali inserite manualmente.
+
+**Ricarica: requisito non verificato** indica un limite reale del calcolo: costo dell’ulti e ricarica del pannello non bastano a dimostrare che l’energia sia sufficiente a ogni rotazione. Controllala nel gioco; il programma non simula completamente particelle e recupero.
+
+### Trova il manufatto nel gioco
+
+Premi **Trovalo nel gioco** nella proposta o nel browser dell’inventario. La scheda mostra immagine, nome, set, slot, rarità, livello, principale e secondarie, oltre a proprietario e blocco se presenti nel file. **Copia la scheda** conserva questi dettagli negli appunti. Filtra prima per set e slot nel gioco, poi confronta i valori. Le copie con statistiche identiche sono segnalate: il file importato non fornisce un identificatore unico visibile nel gioco. L’app non invia clic e non equipaggia oggetti.
 
 ### Scegli la scansione giusta
 
