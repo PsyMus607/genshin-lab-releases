@@ -2,7 +2,7 @@
 <img src="docs/images/paimon.png" width="80" alt="Paimon · Genshin Lab">
 <h1>Genshin Lab</h1>
 <p><strong>Your personal Genshin laboratory</strong></p>
-<p>[Italiano](README.md) · [English](README.en.md)</p>
+<p><a href="README.md">Italiano</a> · <a href="README.en.md">English</a></p>
 </div>
 
 Explore characters, follow beta changes, compare teams and make your artifact inventory useful — in one local app.

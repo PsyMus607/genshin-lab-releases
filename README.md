@@ -2,7 +2,7 @@
 <img src="docs/images/paimon.png" width="80" alt="Paimon · Genshin Lab">
 <h1>Genshin Lab</h1>
 <p><strong>Il tuo laboratorio per Genshin</strong></p>
-<p>[Italiano](README.md) · [English](README.en.md)</p>
+<p><a href="README.md">Italiano</a> · <a href="README.en.md">English</a></p>
 </div>
 
 Esplora i personaggi, segui le novità beta, confronta squadre e usa i tuoi manufatti: tutto in un’app locale.
