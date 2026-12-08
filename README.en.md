@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.6/Genshin-Lab-2.9.6-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.6/Genshin-Lab-2.9.6-x64-Setup.exe)** |
+| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.7/Genshin-Lab-2.9.7-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.7/Genshin-Lab-2.9.7-x64-Setup.exe)** |
 | Make the file executable, then open it. | Open the file and follow the per-user installation. |
 
-[What’s new in 2.9.6](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.6) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[What’s new in 2.9.7](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.7) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Do I also need update.json and update.json.sig?</summary>
@@ -27,7 +27,7 @@ No. The app reads these files to check for updates and verify the signature. You
 
 </details>
 
-## New in 2.9.6
+## New in 2.9.7
 
 The top navigation connects characters, beta updates, team testing, acquisition and **Inventory**. The archive’s name search is immediately visible; inventory search and filters help you find saved artifacts. Four team slots show which member you are editing, with separate save and use actions. Settings groups appearance, manual updates and data, with technical details in expandable sections.
 
@@ -66,9 +66,11 @@ The orange 🍊 in the selector marks a character found only in beta data. It di
 
 If a card cannot be verified, the scanner preserves the checkpoint without skipping that item. **Save diagnostic** exports that card’s crop, recognized text and calibration so the error can be investigated. You do not need a complete scan to report a problem.
 
+Search now respects **complete sets and character scaling**: suitable main stats are filtered before comparing team DPS. Suitable four-piece and 2+2 builds are compared automatically, accounting for artifacts shared across the team. Missing suitable pieces produce an explanation. Every physical artifact remains unique across the team.
+
 ## Updates
 
-Open **Settings → Check for app updates** when you want to look for a new version. Choose **Download and restart**: once verified, the update installs and the app reopens automatically. If an older version leaves the app closed during updating, install the 2.9.6 package once over your existing installation; saved data is preserved. The app chooses your platform’s package and verifies its signature before installation.
+Open **Settings → Check for app updates** when you want to look for a new version. Choose **Download and restart**: once verified, the update installs and the app reopens automatically. If an older version leaves the app closed during updating, install the 2.9.7 package once over your existing installation; saved data is preserved. The app chooses your platform’s package and verifies its signature before installation.
 
 - No automatic online check at startup.
 - Builds, teams, inventory and settings are preserved.

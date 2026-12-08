@@ -16,14 +16,14 @@ You only need one. `update.json` and `update.json.sig` are read by the app. GitH
 Place the AppImage in a writable folder you intend to keep. Allow it to run as a program through its file properties, then open it. Alternatively, in that folder:
 
 ```bash
-chmod +x Genshin-Lab-2.9.6-x86_64.AppImage
-./Genshin-Lab-2.9.6-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.7-x86_64.AppImage
+./Genshin-Lab-2.9.7-x86_64.AppImage
 ```
 
 If FUSE is unavailable, run the same file without downloading another tool:
 
 ```bash
-./Genshin-Lab-2.9.6-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.7-x86_64.AppImage --appimage-extract-and-run
 ```
 
 The app creates **GenshinLab-dati** next to the AppImage. Keep this folder: it contains your personal data. Move it along with the app if you change folders.

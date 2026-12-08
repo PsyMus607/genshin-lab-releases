@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.6/Genshin-Lab-2.9.6-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.6/Genshin-Lab-2.9.6-x64-Setup.exe)** |
+| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.7/Genshin-Lab-2.9.7-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.7/Genshin-Lab-2.9.7-x64-Setup.exe)** |
 | Rendi il file eseguibile e aprilo. | Apri il file e segui l’installazione per il tuo utente. |
 
-[Novità della versione 2.9.6](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.6) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[Novità della versione 2.9.7](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.7) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Vedo anche update.json e update.json.sig: devo scaricarli?</summary>
@@ -27,7 +27,7 @@ No. Servono al controllo degli aggiornamenti e alla verifica della firma: li leg
 
 </details>
 
-## Novità della 2.9.6
+## Novità della 2.9.7
 
 La navigazione in alto collega personaggi, novità beta, test squadre, acquisizione e **Inventario**. Nell’archivio la ricerca per nome è subito visibile; nell’inventario ricerca e filtri aiutano a trovare i pezzi salvati. I quattro slot della squadra indicano quale stai modificando, con salvataggio e utilizzo separati. Le Impostazioni raccolgono aspetto, aggiornamenti manuali e dati, lasciando i dettagli tecnici nelle sezioni espandibili.
 
@@ -65,6 +65,8 @@ Da **Test squadre → Ottimizza con i miei manufatti** puoi cercare un’assegna
 L’arancia 🍊 nel selettore segnala un personaggio presente soltanto nei dati beta. Il contrassegno sparisce quando l’archivio aggiornato lo include nella versione pubblicata.
 
 Se una lettura non viene verificata, lo scanner conserva il punto di pausa senza saltare il pezzo. **Salva diagnosi** esporta il ritaglio di quella scheda, il testo riconosciuto e la calibrazione per analizzare l’errore. Nessuna scansione completa è necessaria per segnalare un problema.
+
+La ricerca rispetta ora i **set completi e lo scaling del personaggio**: le principali vengono filtrate prima del confronto DPS. Confronta automaticamente build da quattro pezzi e combinazioni 2+2 utili al personaggio, tenendo conto dei pezzi condivisi dalla squadra. Se mancano pezzi adatti, compare una spiegazione. Le assegnazioni restano uniche per tutta la squadra.
 
 ## Aggiornamenti
 
