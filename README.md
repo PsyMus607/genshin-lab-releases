@@ -29,9 +29,11 @@ No. Servono al controllo degli aggiornamenti e alla verifica della firma: li leg
 
 ## Novità della 2.9.11
 
-**Una sola installazione, il tuo lavoro al sicuro.** Dopo l’avvio verificato, l’app elimina le vecchie copie riconosciute di AppImageLauncher e i collegamenti duplicati. Conserva la versione attiva, build, squadre, inventario e scansioni. I file sconosciuti e le versioni più nuove non vengono eliminati.
+**Una sola installazione, senza perdere il tuo lavoro.**
 
-Hai già Genshin Lab? **Impostazioni → Controlla aggiornamenti dell’app → Scarica e riavvia.**
+- Rimuove le vecchie copie riconosciute di AppImageLauncher.
+- Sistema i collegamenti duplicati e mantiene l’installazione attiva.
+- Conserva dati salvati, file sconosciuti e versioni più nuove.
 
 ## Quattro spazi, un’unica app
 
@@ -81,6 +83,17 @@ Apri **Impostazioni → Controlla aggiornamenti dell’app** quando vuoi cercare
 - Nessun controllo online automatico all’avvio.
 - Build, squadre, inventario e impostazioni vengono conservati.
 - Dati del gioco, archivio e programma hanno controlli di aggiornamento distinti. Nelle Impostazioni, espandi **Gestisci componenti e catalogo** per i comandi e le fonti avanzate.
+
+<!-- USAGE-TIPS:START -->
+## Impostazioni e consigli utili
+
+- **Aggiornamenti:** cerca nuove versioni da **Impostazioni → Controlla aggiornamenti dell’app**. Dopo l’avvio verificato vengono rimossi download, backup e vecchie copie riconosciute. Archivio e catalogo hanno comandi di aggiornamento separati.
+- **Archivio e beta:** il download iniziale resta salvato; non serve rifarlo a ogni avvio. Se mancano ritratti, premi **Aggiorna archivio**: riutilizza le immagini presenti. L’arancia 🍊 distingue i personaggi presenti solo nei dati beta; si aggiorna con l’archivio.
+- **Prima della scansione:** seleziona l’artefatto da cui iniziare, scegli **Livello massimo**, **Non livellati** o **Tutti i livelli**, verifica l’anteprima e imposta il conto alla rovescia. Per i massimi attiva anche il filtro del gioco: **5★ +20 e 4★ +16**.
+- **Prove e pause:** **Solo lettura** lascia a te la selezione; **Automatica** invia clic e scorrimento. **Ctrl+Maiusc+X** interrompe; **Scarta letture correnti** cancella soltanto la prova. Una pausa per scorrimento o lettura non confermata non significa che l’inventario sia finito.
+- **Squadre e manufatti:** ogni squadra mantiene la propria build. **Ottimizza con i miei manufatti** confronta set, scaling e alternative 2+2, senza duplicare un pezzo dentro la squadra. **Ricalcola da zero** toglie la preferenza per la precedente proposta; controlla filtri di protezione e ricarica prima di applicare.
+- **Compatibilità:** su Windows usa **Finestra senza bordi**; su Linux la cattura attuale usa **X11/XWayland**. Lo scanner legge italiano e inglese. Aggiungere dati o un personaggio al catalogo non aggiunge automaticamente un modello DPS.
+<!-- USAGE-TIPS:END -->
 
 ## Da sapere
 
