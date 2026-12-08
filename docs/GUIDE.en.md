@@ -16,14 +16,14 @@ You only need one. `update.json` and `update.json.sig` are read by the app. GitH
 Place the AppImage in a writable folder you intend to keep. Allow it to run as a program through its file properties, then open it. Alternatively, in that folder:
 
 ```bash
-chmod +x Genshin-Lab-2.9.7-x86_64.AppImage
-./Genshin-Lab-2.9.7-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.11-x86_64.AppImage
+./Genshin-Lab-2.9.11-x86_64.AppImage
 ```
 
 If FUSE is unavailable, run the same file without downloading another tool:
 
 ```bash
-./Genshin-Lab-2.9.7-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.11-x86_64.AppImage --appimage-extract-and-run
 ```
 
 The app creates **GenshinLab-dati** next to the AppImage. Keep this folder: it contains your personal data. Move it along with the app if you change folders.
@@ -91,6 +91,40 @@ The inventory can search for equipment combinations for the selected character. 
 Open **Settings → Check for app updates** and follow the update flow. Let the app finish replacing the program. For data, use **Data and components → Check for data updates**. Expand **Manage components and catalog** to install calculation formulas or update Yatta. The archive has its own refresh control: these are separate, manual operations.
 
 Keep your data folder. When sharing the app, send a release link rather than your personal inventory or configuration folders.
+
+<!-- CURRENT-GUIDANCE:START -->
+## Current usage tips
+
+### Choose the right scan
+
+| Goal | Setting |
+| --- | --- |
+| Only calculation-ready items | **Maximum level**, with the game’s Max Level filter enabled: 5★ +20 and 4★ +16 |
+| New, unenhanced pieces | **Unleveled**: +0 |
+| Capture every level | **All levels**, starting at the selected item |
+
+Earlier items and pieces hidden by filters are excluded. Non-maxed pieces remain visible in the inventory, but current calculations use only 5★ +20 and 4★ +16 items with supported sets.
+
+**Read only** is the default. For automatic scanning, check the preview, set the countdown and switch to the game before it ends. Leave mouse, keyboard and RustDesk alone while automatic scanning runs. When pausing, retain ordering and filters to resume a verified checkpoint. If the position cannot be verified, readings remain usable but automatic resume is not offered.
+
+**Started a trial by mistake?** Use **Discard current readings**. It preserves imported inventory and previously saved scans. **Save diagnostic** exports the card and OCR text to investigate interruptions; a pause does not mean a complete scan. Review what you are sharing before sending a diagnostic.
+
+### Optimize one team without losing the others
+
+Open the intended team and choose **Optimize with my artifacts**. Search considers sets, scaling and useful 2+2 alternatives. Each physical artifact appears once inside a team; it may be reused across alternative teams, each with its own build.
+
+**Recalculate from scratch** searches without favoring the previous assignment. Review **Exclude locked pieces**, **Exclude all equipped pieces** and Energy Recharge constraints: restrictive filters may leave few candidates. Removing a protection permits a theoretical comparison; check in-game equipment before applying. A proposal only changes the local build after confirmation; it does not equip items in the game.
+
+### Keep the program and data current
+
+- **Program:** Settings → Check for app updates → Download and restart.
+- **Archive and portraits:** Character archive → Refresh archive. Existing downloads are reused.
+- **Formulas and catalog:** Settings → Manage components and catalog. These are separate from program updates.
+
+After verified startup, recognized old copies and duplicate shortcuts are removed. Unknown files and newer versions are retained. Keep **GenshinLab-dati** and saved data when replacing the AppImage.
+
+**Windows:** use Borderless window and verify the preview. **Linux:** use X11/XWayland for this capture mode. The game can stay in Italian: recognition supports both English and Italian.
+<!-- CURRENT-GUIDANCE:END -->
 
 ## Reporting a problem
 
