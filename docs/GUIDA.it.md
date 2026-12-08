@@ -16,14 +16,14 @@ Basta uno dei due. I file `update.json` e `update.json.sig` sono per l’app; gl
 Metti l’AppImage in una cartella scrivibile che vuoi conservare. Dalle proprietà del file consenti l’esecuzione, poi aprilo. In alternativa, dalla cartella del file:
 
 ```bash
-chmod +x Genshin-Lab-2.9.7-x86_64.AppImage
-./Genshin-Lab-2.9.7-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.11-x86_64.AppImage
+./Genshin-Lab-2.9.11-x86_64.AppImage
 ```
 
 Se manca FUSE, puoi avviare lo stesso file senza scaricare un altro programma:
 
 ```bash
-./Genshin-Lab-2.9.7-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.11-x86_64.AppImage --appimage-extract-and-run
 ```
 
 Accanto all’AppImage viene creata **GenshinLab-dati**. Conserva questa cartella: contiene i dati personali. Se sposti l’app, sposta anche la cartella dati.
@@ -91,6 +91,40 @@ Nell’inventario puoi cercare combinazioni per il personaggio selezionato. Le m
 Apri **Impostazioni → Controlla aggiornamenti dell’app**. Segui la proposta di aggiornamento e lascia completare la sostituzione del programma. Per i dati, usa **Dati e componenti → Controlla novità dei dati**. Espandi **Gestisci componenti e catalogo** per installare le formule o aggiornare Yatta. L’archivio conserva il proprio comando di aggiornamento: sono operazioni distinte e manuali.
 
 Non cancellare la cartella dati e non condividere la tua cartella inventario/configurazioni quando invii l’app a un amico: basta il collegamento alla release.
+
+<!-- CURRENT-GUIDANCE:START -->
+## Consigli per la versione attuale
+
+### Scegli la scansione giusta
+
+| Obiettivo | Impostazione |
+| --- | --- |
+| Solo pezzi pronti per il calcolo | **Livello massimo**, con filtro del gioco attivo: 5★ +20 e 4★ +16 |
+| Pezzi nuovi non potenziati | **Non livellati**: +0 |
+| Acquisizione di tutti i livelli | **Tutti i livelli**, partendo dal pezzo selezionato |
+
+I pezzi precedenti o nascosti dai filtri non vengono acquisiti. I pezzi non massimizzati restano consultabili nell’inventario, ma il calcolo attuale usa soltanto 5★ +20 e 4★ +16 con set supportati.
+
+La modalità predefinita è **Solo lettura**. Per l’automatica, controlla l’anteprima, imposta il conto alla rovescia e passa al gioco prima che finisca. Non usare mouse, tastiera o RustDesk durante la scansione automatica. Se interrompi, conserva ordinamento e filtri per riprendere da un checkpoint verificato. Se la posizione non è verificabile, le letture restano utilizzabili ma la ripresa automatica non viene proposta.
+
+**Prova iniziata per errore?** Premi **Scarta letture correnti**: non elimina l’inventario importato né le scansioni già salvate. **Salva diagnosi** esporta la scheda e il testo OCR per capire un’interruzione; una pausa non va confusa con una scansione completa. Controlla cosa stai condividendo prima di inviare la diagnosi.
+
+### Ottimizza una squadra senza perdere le altre
+
+Apri la squadra desiderata e scegli **Ottimizza con i miei manufatti**. La ricerca considera set, scaling e alternative 2+2; ogni artefatto fisico può comparire una sola volta nella stessa squadra. Può essere riutilizzato in squadre alternative, ciascuna con la propria build.
+
+**Ricalcola da zero** cerca una proposta senza favorire la precedente assegnazione. Controlla **Escludi pezzi bloccati**, **Escludi tutti i pezzi equipaggiati** e i vincoli di ricarica: filtri molto restrittivi possono lasciare pochi candidati. Togliere una protezione permette un confronto teorico; verifica gli equipaggiamenti nel gioco prima di applicare. La proposta cambia la build locale solo dopo la tua conferma; non equipaggia oggetti nel gioco.
+
+### Mantieni aggiornati programma e dati
+
+- **Programma:** Impostazioni → Controlla aggiornamenti dell’app → Scarica e riavvia.
+- **Archivio e ritratti:** Archivio personaggi → Aggiorna archivio. Il contenuto già scaricato viene riutilizzato.
+- **Formule e catalogo:** Impostazioni → Gestisci componenti e catalogo. Sono distinti dall’aggiornamento del programma.
+
+Dopo un avvio verificato vengono eliminate soltanto le vecchie copie riconosciute e i collegamenti duplicati. I file sconosciuti o più nuovi vengono conservati. **GenshinLab-dati** e i dati salvati non vanno cancellati quando si sostituisce l’AppImage.
+
+**Windows:** usa Finestra senza bordi e verifica l’anteprima. **Linux:** mantieni X11/XWayland per questa modalità di cattura. Non è necessario cambiare l’italiano del gioco: la lettura supporta italiano e inglese.
+<!-- CURRENT-GUIDANCE:END -->
 
 ## Se qualcosa non funziona
 
