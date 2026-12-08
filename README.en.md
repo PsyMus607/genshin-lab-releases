@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.12/Genshin-Lab-2.9.12-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.12/Genshin-Lab-2.9.12-x64-Setup.exe)** |
+| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.13/Genshin-Lab-2.9.13-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.13/Genshin-Lab-2.9.13-x64-Setup.exe)** |
 | Make the file executable, then open it. | Open the file and follow the per-user installation. |
 
-[What’s new in 2.9.12](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.12) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[What’s new in 2.9.13](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.13) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Do I also need update.json and update.json.sig?</summary>
@@ -27,13 +27,13 @@ No. The app reads these files to check for updates and verify the signature. You
 
 </details>
 
-## New in 2.9.12
+## New in 2.9.13
 
-**Character-aware build advice and easier artifact identification.**
+**Akasha references and substat contributions, with your rotation preserved.**
 
-- Reviews build priorities using the active character profile, sets and damage formulas.
-- Separates current build from proposals; unmodeled energy requirements remain unverified.
-- Find in game: icon, set, slot, full stats, owner and copyable item details.
+- Compare stats with top 1% averages using compatible categories, weapons and conditions.
+- See source and date: manual requests, local cache and no personal build upload.
+- Review each piece’s substat contribution to damage, separately from energy and healing.
 
 ## Four sections, one app
 
@@ -94,6 +94,9 @@ Open **Settings → Check for app updates** when you want to look for a new vers
 **Find in game** opens an item card with artwork, set, slot, main stat, substats and owner. The examples use synthetic data.
 
 ![Artifact lookup](docs/images/locator-en.jpg)
+**Compare with Akasha** shows top 1% averages for matching character, weapon and refinement categories. Check the conditions: this is not a personal rank or an Energy Recharge requirement. Requests are manual and your build stays local.
+
+![Akasha en](docs/images/akasha-en.jpg)
 <!-- BUILD-TOOLS:END -->
 
 <!-- USAGE-TIPS:START -->
@@ -107,6 +110,7 @@ Open **Settings → Check for app updates** when you want to look for a new vers
 - **Compatibility:** use **Borderless window** on Windows. Linux capture currently uses **X11/XWayland**. The scanner reads English and Italian. Adding catalog data or a character does not automatically add a DPS model.
 - **Build review:** in Team testing → Optimize with my artifacts, use **Review current build**. Search also shows an analysis of the unapplied proposal. Stat gains are theoretical and rotation-dependent. Sufficient Energy Recharge is not certified: energy recovery is not fully simulated.
 - **Locate an artifact:** click **Find in game** beside a proposed item or an inventory card. Filter the game by set and slot, then match the main stat and substats. Owner and lock state help distinguish identical copies.
+- **Akasha:** use **Compare with Akasha** for a real average matched to character, weapon and refinement. Check category conditions: it is not a personal rank, and average ER is not an energy requirement.
 <!-- USAGE-TIPS:END -->
 
 ## Things to know

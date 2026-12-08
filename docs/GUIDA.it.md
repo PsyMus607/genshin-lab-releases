@@ -16,14 +16,14 @@ Basta uno dei due. I file `update.json` e `update.json.sig` sono per l’app; gl
 Metti l’AppImage in una cartella scrivibile che vuoi conservare. Dalle proprietà del file consenti l’esecuzione, poi aprilo. In alternativa, dalla cartella del file:
 
 ```bash
-chmod +x Genshin-Lab-2.9.12-x86_64.AppImage
-./Genshin-Lab-2.9.12-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.13-x86_64.AppImage
+./Genshin-Lab-2.9.13-x86_64.AppImage
 ```
 
 Se manca FUSE, puoi avviare lo stesso file senza scaricare un altro programma:
 
 ```bash
-./Genshin-Lab-2.9.12-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.13-x86_64.AppImage --appimage-extract-and-run
 ```
 
 Accanto all’AppImage viene creata **GenshinLab-dati**. Conserva questa cartella: contiene i dati personali. Se sposti l’app, sposta anche la cartella dati.
@@ -94,6 +94,12 @@ Non cancellare la cartella dati e non condividere la tua cartella inventario/con
 
 <!-- CURRENT-GUIDANCE:START -->
 ## Consigli per la versione attuale
+
+### Confronta la build con Akasha
+
+In **Test squadre → Ottimizza con i miei manufatti → Confronta con Akasha**, scegli il personaggio, la categoria e le condizioni, poi premi **Carica il riferimento**. Vengono mostrate soltanto categorie con lo stesso personaggio, arma e raffinamento. Apri le condizioni per leggere squadra, costellazioni e rotazione usate da Akasha: possono differire dalle tue. Il confronto non assegna una posizione alla tua build e non modifica il DPS o la rotazione. La media del top 1% è un riferimento statistico, non un requisito obbligatorio. Anche la ricarica media non dimostra l’energia necessaria a ogni rotazione. I dati sono richiesti solo aprendo il confronto e caricando il riferimento; la copia locale dura 24 ore. Se la fonte non risponde, l’ultima copia viene identificata con la sua data originale. Nessun UID, inventario o statistica personale viene inviato ad Akasha.
+
+Nell’analisi della build, **Valuta le secondarie dei cinque pezzi** misura la differenza di danno della squadra togliendo virtualmente le secondarie di un pezzo alla volta, senza cambiare principale e set. Una percentuale bassa invita a controllare il pezzo: non prova che sia inutile, perché energia e cure non sono valutate da questa misura.
 
 ### Leggi i punti da migliorare
 
