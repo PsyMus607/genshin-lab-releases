@@ -70,6 +70,8 @@ If a card cannot be verified, the scanner preserves the checkpoint without skipp
 
 Search now respects **complete sets and character scaling**: suitable main stats are filtered before comparing team DPS. Suitable four-piece and 2+2 builds are compared automatically, accounting for artifacts shared across the team. Missing suitable pieces produce an explanation. Every physical artifact remains unique across the team.
 
+Each alternative team keeps its own build. Artifacts may be reused across different teams, with no duplicates inside a single team. **Recalculate from scratch** searches without favoring the previous assignment; applying the proposal remains explicit. **Discard current readings** clears the scanner trial while preserving imported inventory and saved scans.
+
 ## Updates
 
 Open **Settings → Check for app updates** when you want to look for a new version. Choose **Download and restart**: once verified, the update installs and the app reopens automatically. If an older version leaves the app closed during updating, install the latest package once over your existing installation; saved data is preserved. The app chooses your platform’s package and verifies its signature before installation.
