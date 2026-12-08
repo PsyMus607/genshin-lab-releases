@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.19/Genshin-Lab-2.9.19-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.19/Genshin-Lab-2.9.19-x64-Setup.exe)** |
+| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.20/Genshin-Lab-2.9.20-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.20/Genshin-Lab-2.9.20-x64-Setup.exe)** |
 | Rendi il file eseguibile e aprilo. | Apri il file e segui l’installazione per il tuo utente. |
 
-[Novità della versione 2.9.19](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.19) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[Novità della versione 2.9.20](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.20) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Vedo anche update.json e update.json.sig: devo scaricarli?</summary>
@@ -27,13 +27,13 @@ No. Servono al controllo degli aggiornamenti e alla verifica della firma: li leg
 
 </details>
 
-## Novità della 2.9.19
+## Novità della 2.9.20
 
-**Un grafico a tema del personaggio, con i valori esatti al passaggio del mouse.**
+**Caricamenti in italiano o inglese e dettagli del grafico sempre fuori dagli assi.**
 
-- Colori dell’elemento, ritratto e richiamo alla splash art del personaggio selezionato.
-- Passa su uno dei sette assi: leggi valore della build, media top 1% Akasha e differenza.
-- Dettagli accessibili anche con tastiera e selezione degli assi; restano assenti i consigli di sostituzione.
+- Traduzione dei caricamenti già all’apertura e dei messaggi creati durante l’uso, compresi lettura e calcoli.
+- I dettagli PS, ATT e delle altre statistiche hanno uno spazio riservato sotto il grafico.
+- Passa direttamente da PS ad ATT: il dato cambia senza essere bloccato dal riquadro precedente.
 
 ## Quattro spazi, un’unica app
 
@@ -86,9 +86,9 @@ Apri **Impostazioni → Controlla aggiornamenti dell’app** quando vuoi cercare
 
 <!-- BUILD-TOOLS:START -->
 ## Confronta le statistiche della tua build
-**Valuta la build** mostra statistiche, differenze e grafico della media top 1% Akasha nella stessa pagina. Il grafico segue colori e artwork del personaggio. Passa su un asse per leggere i valori esatti e la differenza dal riferimento. Le cinque carte descrivono i manufatti attuali, senza consigli di sostituzione.
+**Valuta la build** mostra statistiche, differenze e grafico della media top 1% Akasha nella stessa pagina. Il grafico segue colori e artwork del personaggio. Passa da un asse all’altro: i valori esatti e la differenza dal riferimento appaiono sotto il grafico, senza coprirlo. Le cinque carte descrivono i manufatti attuali, senza consigli di sostituzione.
 
-![Confronto della build](docs/images/radar-it.jpg)
+![Confronto della build](docs/images/radar-details-it.jpg)
 
 Fonte e condizioni rimangono disponibili. **Trovalo nel gioco** aiuta a ritrovare i pezzi con icona, set e statistiche.
 
@@ -105,7 +105,7 @@ Fonte e condizioni rimangono disponibili. **Trovalo nel gioco** aiuta a ritrovar
 - **Squadre e manufatti:** ogni squadra mantiene la propria build. **Ottimizza con i miei manufatti** confronta set, scaling e alternative 2+2, senza duplicare un pezzo dentro la squadra. **Ricalcola da zero** toglie la preferenza per la precedente proposta; controlla filtri di protezione e ricarica prima di applicare.
 - **Compatibilità:** su Windows usa **Finestra senza bordi**; su Linux la cattura attuale usa **X11/XWayland**. Lo scanner legge italiano e inglese. Aggiungere dati o un personaggio al catalogo non aggiunge automaticamente un modello DPS.
 - **Ritrova il pezzo:** premi **Trovalo nel gioco** accanto a un manufatto proposto o nell’inventario. Restringi il set e lo slot nel gioco, poi confronta principale e secondarie. Proprietario e lucchetto aiutano a distinguere copie identiche.
-- **Grafico della build:** apri **Valuta la build** e passa con il mouse su un asse o sulla sua etichetta. Vedi valori tuoi, media top 1% e differenza. Puoi usare Tab, Invio o toccare l’asse; Esc chiude il dettaglio. Il tema segue il personaggio selezionato.
+- **Grafico della build:** passa su un asse o raggiungilo con Tab. I valori compaiono sotto il grafico, senza coprire PS, ATT o gli altri assi. Esc chiude il dettaglio. Le medie Akasha non sono requisiti obbligatori.
 <!-- USAGE-TIPS:END -->
 
 ## Da sapere

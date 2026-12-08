@@ -16,14 +16,14 @@ Basta uno dei due. I file `update.json` e `update.json.sig` sono per l’app; gl
 Metti l’AppImage in una cartella scrivibile che vuoi conservare. Dalle proprietà del file consenti l’esecuzione, poi aprilo. In alternativa, dalla cartella del file:
 
 ```bash
-chmod +x Genshin-Lab-2.9.19-x86_64.AppImage
-./Genshin-Lab-2.9.19-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.20-x86_64.AppImage
+./Genshin-Lab-2.9.20-x86_64.AppImage
 ```
 
 Se manca FUSE, puoi avviare lo stesso file senza scaricare un altro programma:
 
 ```bash
-./Genshin-Lab-2.9.19-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.20-x86_64.AppImage --appimage-extract-and-run
 ```
 
 Accanto all’AppImage viene creata **GenshinLab-dati**. Conserva questa cartella: contiene i dati personali. Se sposti l’app, sposta anche la cartella dati.
@@ -94,6 +94,12 @@ Non cancellare la cartella dati e non condividere la tua cartella inventario/con
 
 <!-- CURRENT-GUIDANCE:START -->
 ## Consigli per la versione attuale
+
+### Caricamenti e dettagli del grafico
+
+I messaggi di caricamento vengono tradotti prima della visualizzazione e quando vengono creati durante l’uso. Anche i progressi già aperti seguono il cambio italiano/inglese. La traduzione riguarda etichette note: formule, identificatori e campi modificabili non vengono riscritti.
+
+Il dettaglio del grafico ha uno spazio riservato **sotto gli assi**. Passa da PS ad ATT senza spostare prima il mouse fuori dal grafico: valori tuoi, media top 1% Akasha e differenza si aggiornano subito. Restano disponibili selezione dell’asse, Tab, Invio ed Esc.
 
 ### Un grafico a tema del personaggio
 

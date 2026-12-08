@@ -16,14 +16,14 @@ You only need one. `update.json` and `update.json.sig` are read by the app. GitH
 Place the AppImage in a writable folder you intend to keep. Allow it to run as a program through its file properties, then open it. Alternatively, in that folder:
 
 ```bash
-chmod +x Genshin-Lab-2.9.19-x86_64.AppImage
-./Genshin-Lab-2.9.19-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.20-x86_64.AppImage
+./Genshin-Lab-2.9.20-x86_64.AppImage
 ```
 
 If FUSE is unavailable, run the same file without downloading another tool:
 
 ```bash
-./Genshin-Lab-2.9.19-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.20-x86_64.AppImage --appimage-extract-and-run
 ```
 
 The app creates **GenshinLab-dati** next to the AppImage. Keep this folder: it contains your personal data. Move it along with the app if you change folders.
@@ -94,6 +94,12 @@ Keep your data folder. When sharing the app, send a release link rather than you
 
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
+
+### Loading states and radar details
+
+Loading labels are localized before display and when created dynamically. Pending progress also follows Italian/English language changes. Only known presentation labels are translated; formulas, identifiers and editable fields are not rewritten.
+
+Radar details have a dedicated space **below the axes**. Move from HP directly to ATK without first moving outside the chart: your values, the Akasha top 1% mean and the difference update immediately. Axis selection, Tab, Enter and Escape remain available.
 
 ### A character-themed radar
 
