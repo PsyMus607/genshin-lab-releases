@@ -70,6 +70,8 @@ Se una lettura non viene verificata, lo scanner conserva il punto di pausa senza
 
 La ricerca rispetta ora i **set completi e lo scaling del personaggio**: le principali vengono filtrate prima del confronto DPS. Confronta automaticamente build da quattro pezzi e combinazioni 2+2 utili al personaggio, tenendo conto dei pezzi condivisi dalla squadra. Se mancano pezzi adatti, compare una spiegazione. Le assegnazioni restano uniche per tutta la squadra.
 
+Ogni squadra alternativa conserva la propria build. Puoi riutilizzare gli stessi manufatti in squadre diverse: restano vietati i duplicati dentro la stessa squadra. **Ricalcola da zero** ripete la ricerca senza favorire la precedente assegnazione; la proposta va applicata esplicitamente. **Scarta letture correnti** svuota la prova dello scanner conservando inventario importato e scansioni salvate.
+
 ## Aggiornamenti
 
 Apri **Impostazioni → Controlla aggiornamenti dell’app** quando vuoi cercare una nuova versione. Premi **Scarica e riavvia**: dopo la verifica l’app installa e si riapre automaticamente. Se usi una versione precedente alla 2.9.3 e l’aggiornamento lascia l’app chiusa, installa una volta il nuovo pacchetto sopra quello esistente; i dati vengono conservati. Il programma seleziona il pacchetto del tuo sistema e ne verifica la firma prima dell’installazione.
