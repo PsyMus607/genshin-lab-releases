@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.20/Genshin-Lab-2.9.20-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.20/Genshin-Lab-2.9.20-x64-Setup.exe)** |
+| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.21/Genshin-Lab-2.9.21-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.21/Genshin-Lab-2.9.21-x64-Setup.exe)** |
 | Rendi il file eseguibile e aprilo. | Apri il file e segui l’installazione per il tuo utente. |
 
-[Novità della versione 2.9.20](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.20) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[Novità della versione 2.9.21](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.21) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Vedo anche update.json e update.json.sig: devo scaricarli?</summary>
@@ -27,13 +27,13 @@ No. Servono al controllo degli aggiornamenti e alla verifica della firma: li leg
 
 </details>
 
-## Novità della 2.9.20
+## Novità della 2.9.21
 
-**Caricamenti in italiano o inglese e dettagli del grafico sempre fuori dagli assi.**
+**Barre dei danni comprensibili, in italiano e inglese.**
 
-- Traduzione dei caricamenti già all’apertura e dei messaggi creati durante l’uso, compresi lettura e calcoli.
-- I dettagli PS, ATT e delle altre statistiche hanno uno spazio riservato sotto il grafico.
-- Passa direttamente da PS ad ATT: il dato cambia senza essere bloccato dal riquadro precedente.
+- Tradotti i nomi dei danni mostrati passando sulle barre del risultato.
+- Percentuali chiare: quota sul totale della squadra e del personaggio.
+- Numeri, formule e risultati del calcolo restano invariati.
 
 ## Quattro spazi, un’unica app
 

@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.20/Genshin-Lab-2.9.20-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.20/Genshin-Lab-2.9.20-x64-Setup.exe)** |
+| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.21/Genshin-Lab-2.9.21-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.21/Genshin-Lab-2.9.21-x64-Setup.exe)** |
 | Make the file executable, then open it. | Open the file and follow the per-user installation. |
 
-[What’s new in 2.9.20](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.20) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[What’s new in 2.9.21](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.21) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Do I also need update.json and update.json.sig?</summary>
@@ -27,13 +27,13 @@ No. The app reads these files to check for updates and verify the signature. You
 
 </details>
 
-## New in 2.9.20
+## New in 2.9.21
 
-**Localized loading states and radar details that never cover the axes.**
+**Readable damage-bar details in Italian and English.**
 
-- Loading labels are localized at first display and when created dynamically, including reading and calculation states.
-- HP, ATK and other stat details have a dedicated space below the radar.
-- Move directly from HP to ATK: values update without the previous detail panel blocking the axis.
+- Localized damage labels when hovering the result bars.
+- Clear percentages: share of team damage and character damage.
+- Numbers, formulas and calculation results are unchanged.
 
 ## Four sections, one app
 
