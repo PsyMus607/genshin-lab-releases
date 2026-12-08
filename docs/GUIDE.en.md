@@ -16,14 +16,14 @@ You only need one. `update.json` and `update.json.sig` are read by the app. GitH
 Place the AppImage in a writable folder you intend to keep. Allow it to run as a program through its file properties, then open it. Alternatively, in that folder:
 
 ```bash
-chmod +x Genshin-Lab-2.9.14-x86_64.AppImage
-./Genshin-Lab-2.9.14-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.15-x86_64.AppImage
+./Genshin-Lab-2.9.15-x86_64.AppImage
 ```
 
 If FUSE is unavailable, run the same file without downloading another tool:
 
 ```bash
-./Genshin-Lab-2.9.14-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.15-x86_64.AppImage --appimage-extract-and-run
 ```
 
 The app creates **GenshinLab-dati** next to the AppImage. Keep this folder: it contains your personal data. Move it along with the app if you change folders.
@@ -95,15 +95,17 @@ Keep your data folder. When sharing the app, send a release link rather than you
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
 
-### Open build review directly
+### The new build review page
 
-In **Team testing**, click **Review build** next to **Optimize with my artifacts**. This opens the current build analysis for all four characters. For real reference stats, use **Compare with Akasha** in the same window, choose a character and load a compatible category.
+In **Team testing**, click **Review build**. It opens a dedicated local page rather than the optimizer dialog. Select one of the four portraits to see that character, weapon, standing stats and five actual artifacts. **What to improve** bars show theoretical team DPS gained from one roll, not a build score. The artifact suggested for comparison first has the lowest measured substat contribution; this does not prove it is useless, because unmodeled healing and energy recovery are excluded.
+
+The **Akasha comparison** tab keeps the same character and loads compatible reference data on request. **Back to team** closes the review without applying anything. With manual stats, stored artifacts are not presented as the source of those stats; unavailable comparisons are explicitly excluded. The page adapts to the window and has a single scrolling surface.
 
 ### Compare your build with Akasha
 
-Open **Team testing → Optimize with my artifacts → Compare with Akasha**, select a character, category and conditions, then click **Load reference**. Only categories with the same character, weapon and refinement are offered. Expand the conditions to read Akasha’s reference team, constellations and rotation, which may differ from yours. This comparison does not assign a personal rank or change DPS or rotation. The top 1% average is a statistical reference, not a mandatory target. Average ER does not establish the energy required for every rotation. Requests happen only when opening the comparison and loading a reference; local copies last 24 hours. If the source is unavailable, the previous copy is labeled with its original date. No UID, inventory or personal stats are uploaded to Akasha.
+Open **Review build → Akasha comparison**, select a character, category and conditions, then click **Load reference**. Only categories with the same character, weapon and refinement are offered. Expand the conditions to read Akasha’s reference team, constellations and rotation, which may differ from yours. This comparison does not assign a personal rank or change DPS or rotation. The top 1% average is a statistical reference, not a mandatory target. Average ER does not establish the energy required for every rotation. Requests happen only when opening the comparison and loading a reference; local copies last 24 hours. If the source is unavailable, the previous copy is labeled with its original date. No UID, inventory or personal stats are uploaded to Akasha.
 
-In build analysis, **Review the five pieces’ substats** measures team damage with each piece’s substats virtually removed, keeping its main stat and set. A low contribution invites inspection; it does not prove a piece is useless, because this measure does not assess energy or healing.
+In build analysis, **Your five artifacts** measures team damage with each piece’s substats virtually removed, keeping its main stat and set. A low contribution invites inspection; it does not prove a piece is useless, because this measure does not assess energy or healing.
 
 ### Review build priorities
 

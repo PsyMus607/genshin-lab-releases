@@ -16,14 +16,14 @@ Basta uno dei due. I file `update.json` e `update.json.sig` sono per l’app; gl
 Metti l’AppImage in una cartella scrivibile che vuoi conservare. Dalle proprietà del file consenti l’esecuzione, poi aprilo. In alternativa, dalla cartella del file:
 
 ```bash
-chmod +x Genshin-Lab-2.9.14-x86_64.AppImage
-./Genshin-Lab-2.9.14-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.15-x86_64.AppImage
+./Genshin-Lab-2.9.15-x86_64.AppImage
 ```
 
 Se manca FUSE, puoi avviare lo stesso file senza scaricare un altro programma:
 
 ```bash
-./Genshin-Lab-2.9.14-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.15-x86_64.AppImage --appimage-extract-and-run
 ```
 
 Accanto all’AppImage viene creata **GenshinLab-dati**. Conserva questa cartella: contiene i dati personali. Se sposti l’app, sposta anche la cartella dati.
@@ -95,19 +95,21 @@ Non cancellare la cartella dati e non condividere la tua cartella inventario/con
 <!-- CURRENT-GUIDANCE:START -->
 ## Consigli per la versione attuale
 
-### Apri subito l’analisi
+### La nuova pagina di analisi
 
-In **Test squadre**, premi **Valuta la build**, accanto a **Ottimizza con i miei manufatti**. Si apre direttamente l’analisi della build attuale dei quattro personaggi. Per confrontare valori di riferimento reali premi **Confronta con Akasha** nella stessa finestra, scegli il personaggio e carica una categoria compatibile.
+In **Test squadre**, premi **Valuta la build**. Si apre una pagina locale dedicata, senza la finestra dell’ottimizzatore. Scegli uno dei quattro ritratti: la pagina mostra quel personaggio, la sua arma, le statistiche fuori combattimento e i cinque manufatti effettivi. Le barre **Su cosa puntare** indicano il guadagno teorico di DPS della squadra con un roll, non un voto della build. Il pezzo da confrontare per primo è quello col contributo misurato più basso delle secondarie: non è una prova che sia inutile, perché cure ed energia non simulate sono escluse.
+
+La scheda **Confronto Akasha** mantiene lo stesso personaggio e carica soltanto dati compatibili su richiesta. **Torna alla squadra** chiude l’analisi senza applicare nulla. Con statistiche manuali, i pezzi memorizzati non sono presentati come origine delle statistiche: i confronti non disponibili sono esplicitamente esclusi. La pagina si adatta alla finestra e usa un solo scorrimento.
 
 ### Confronta la build con Akasha
 
-In **Test squadre → Ottimizza con i miei manufatti → Confronta con Akasha**, scegli il personaggio, la categoria e le condizioni, poi premi **Carica il riferimento**. Vengono mostrate soltanto categorie con lo stesso personaggio, arma e raffinamento. Apri le condizioni per leggere squadra, costellazioni e rotazione usate da Akasha: possono differire dalle tue. Il confronto non assegna una posizione alla tua build e non modifica il DPS o la rotazione. La media del top 1% è un riferimento statistico, non un requisito obbligatorio. Anche la ricarica media non dimostra l’energia necessaria a ogni rotazione. I dati sono richiesti solo aprendo il confronto e caricando il riferimento; la copia locale dura 24 ore. Se la fonte non risponde, l’ultima copia viene identificata con la sua data originale. Nessun UID, inventario o statistica personale viene inviato ad Akasha.
+In **Valuta la build → Confronto Akasha**, scegli il personaggio, la categoria e le condizioni, poi premi **Carica il riferimento**. Vengono mostrate soltanto categorie con lo stesso personaggio, arma e raffinamento. Apri le condizioni per leggere squadra, costellazioni e rotazione usate da Akasha: possono differire dalle tue. Il confronto non assegna una posizione alla tua build e non modifica il DPS o la rotazione. La media del top 1% è un riferimento statistico, non un requisito obbligatorio. Anche la ricarica media non dimostra l’energia necessaria a ogni rotazione. I dati sono richiesti solo aprendo il confronto e caricando il riferimento; la copia locale dura 24 ore. Se la fonte non risponde, l’ultima copia viene identificata con la sua data originale. Nessun UID, inventario o statistica personale viene inviato ad Akasha.
 
-Nell’analisi della build, **Valuta le secondarie dei cinque pezzi** misura la differenza di danno della squadra togliendo virtualmente le secondarie di un pezzo alla volta, senza cambiare principale e set. Una percentuale bassa invita a controllare il pezzo: non prova che sia inutile, perché energia e cure non sono valutate da questa misura.
+Nell’analisi della build, **I cinque manufatti** misura la differenza di danno della squadra togliendo virtualmente le secondarie di un pezzo alla volta, senza cambiare principale e set. Una percentuale bassa invita a controllare il pezzo: non prova che sia inutile, perché energia e cure non sono valutate da questa misura.
 
 ### Leggi i punti da migliorare
 
-**Controlla la build attuale** analizza la configurazione aperta. Dopo la ricerca compare **Analisi della proposta · non applicata**: non confonderla con i pezzi che stai usando. I consigli verificano scaling, principali e set del modello attivo e misurano il guadagno sui danni medi della squadra per un incremento teorico di statistica. Non inventano requisiti di ATK per un ruolo basato sulla maestria o sui PS. Non sono soglie universali e non dimostrano che nell’inventario esista quel miglioramento. I confronti sui roll non sono disponibili con statistiche totali inserite manualmente.
+**Valuta la build** analizza la configurazione aperta. Dopo la ricerca compare **Analisi della proposta · non applicata**: non confonderla con i pezzi che stai usando. I consigli verificano scaling, principali e set del modello attivo e misurano il guadagno sui danni medi della squadra per un incremento teorico di statistica. Non inventano requisiti di ATK per un ruolo basato sulla maestria o sui PS. Non sono soglie universali e non dimostrano che nell’inventario esista quel miglioramento. I confronti sui roll non sono disponibili con statistiche totali inserite manualmente.
 
 **Ricarica: requisito non verificato** indica un limite reale del calcolo: costo dell’ulti e ricarica del pannello non bastano a dimostrare che l’energia sia sufficiente a ogni rotazione. Controllala nel gioco; il programma non simula completamente particelle e recupero.
 

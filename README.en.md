@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.14/Genshin-Lab-2.9.14-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.14/Genshin-Lab-2.9.14-x64-Setup.exe)** |
+| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.15/Genshin-Lab-2.9.15-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.15/Genshin-Lab-2.9.15-x64-Setup.exe)** |
 | Make the file executable, then open it. | Open the file and follow the per-user installation. |
 
-[What’s new in 2.9.14](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.14) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[What’s new in 2.9.15](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.15) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Do I also need update.json and update.json.sig?</summary>
@@ -27,13 +27,13 @@ No. The app reads these files to check for updates and verify the signature. You
 
 </details>
 
-## New in 2.9.14
+## New in 2.9.15
 
-**Review your build directly from the team page.**
+**A dedicated build page with splash artwork, artifacts and clear priorities.**
 
-- New Review build button beside the optimizer opens all four character analyses directly.
-- Imported artifact details heading is now translated into English and Italian.
-- Akasha comparison remains accessible in the same window without changing your build.
+- Review one character at a time: centered splash art, weapon, stats and five illustrated artifacts.
+- Read priorities as bars and view Akasha references in a separate tab on the same page.
+- Italian and English interface, with clear manual-stat and calculation-error notices.
 
 ## Four sections, one app
 
@@ -85,21 +85,17 @@ Open **Settings → Check for app updates** when you want to look for a new vers
 - App updates, game data and the character archive have separate update controls. In Settings, expand **Manage components and catalog** for advanced controls and sources.
 
 <!-- BUILD-TOOLS:START -->
-## Understand builds and find artifacts
+## Your build, one character at a time
 
-**Review current build** shows priorities measured through the team’s formulas. After search, the analysis is labeled as an **unapplied proposal**. ER requirements are not invented: energy recovery is not fully simulated.
+Click **Review build** on the team page: splash art, weapon, stats and five artifacts share one dedicated page. Read priorities through **What to improve** bars or open **Akasha comparison**. Return to your team without changing the build.
 
-![Build analysis](docs/images/advice-en.jpg)
+![Build review en](docs/images/review-en.jpg)
 
-**Find in game** opens an item card with artwork, set, slot, main stat, substats and owner. The examples use synthetic data.
+Bars are theoretical model gains, not personal ratings or rankings. Required Energy Recharge is not certified.
 
-![Artifact lookup](docs/images/locator-en.jpg)
-**Compare with Akasha** shows top 1% averages for matching character, weapon and refinement categories. Check the conditions: this is not a personal rank or an Energy Recharge requirement. Requests are manual and your build stays local.
+**Find in game** retains icon, set, main stat, substats and owner to help locate pieces.
 
-![Akasha en](docs/images/akasha-en.jpg)
-**Review build** is directly on the team page beside the optimizer. It opens current build advice without starting a search or applying artifacts.
-
-![Build review entry en](docs/images/build-entry-en.jpg)
+![Artifact lookup en](docs/images/locator-en.jpg)
 <!-- BUILD-TOOLS:END -->
 
 <!-- USAGE-TIPS:START -->
@@ -113,7 +109,7 @@ Open **Settings → Check for app updates** when you want to look for a new vers
 - **Compatibility:** use **Borderless window** on Windows. Linux capture currently uses **X11/XWayland**. The scanner reads English and Italian. Adding catalog data or a character does not automatically add a DPS model.
 - **Build review:** in Team testing, use **Review build**. Search also shows an analysis of the unapplied proposal. Stat gains are theoretical and rotation-dependent. Sufficient Energy Recharge is not certified: energy recovery is not fully simulated.
 - **Locate an artifact:** click **Find in game** beside a proposed item or an inventory card. Filter the game by set and slot, then match the main stat and substats. Owner and lock state help distinguish identical copies.
-- **Akasha:** use **Compare with Akasha** for a real average matched to character, weapon and refinement. Check category conditions: it is not a personal rank, and average ER is not an energy requirement.
+- **Akasha:** use **Akasha comparison** for a real average matched to character, weapon and refinement. Check category conditions: it is not a personal rank, and average ER is not an energy requirement.
 <!-- USAGE-TIPS:END -->
 
 ## Things to know

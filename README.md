@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.14/Genshin-Lab-2.9.14-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.14/Genshin-Lab-2.9.14-x64-Setup.exe)** |
+| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.15/Genshin-Lab-2.9.15-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.15/Genshin-Lab-2.9.15-x64-Setup.exe)** |
 | Rendi il file eseguibile e aprilo. | Apri il file e segui l’installazione per il tuo utente. |
 
-[Novità della versione 2.9.14](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.14) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[Novità della versione 2.9.15](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.15) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Vedo anche update.json e update.json.sig: devo scaricarli?</summary>
@@ -27,13 +27,13 @@ No. Servono al controllo degli aggiornamenti e alla verifica della firma: li leg
 
 </details>
 
-## Novità della 2.9.14
+## Novità della 2.9.15
 
-**Valuta la build direttamente dalla pagina della squadra.**
+**Una pagina dedicata alla build, con splash art, manufatti e priorità chiare.**
 
-- Nuovo tasto Valuta la build accanto all’ottimizzatore: apre subito l’analisi dei quattro personaggi.
-- Corretto il titolo dei manufatti importati in italiano e inglese.
-- Confronto Akasha accessibile nella stessa finestra, senza modificare la build.
+- Analizza un personaggio alla volta: splash centrata, arma, statistiche e cinque manufatti illustrati.
+- Leggi le priorità con barre e confronta i riferimenti Akasha in una scheda separata della stessa pagina.
+- Interfaccia italiana e inglese, avvisi chiari per statistiche manuali ed errori di calcolo.
 
 ## Quattro spazi, un’unica app
 
@@ -85,21 +85,17 @@ Apri **Impostazioni → Controlla aggiornamenti dell’app** quando vuoi cercare
 - Dati del gioco, archivio e programma hanno controlli di aggiornamento distinti. Nelle Impostazioni, espandi **Gestisci componenti e catalogo** per i comandi e le fonti avanzate.
 
 <!-- BUILD-TOOLS:START -->
-## Capisci la build e ritrova i manufatti
+## La tua build, un personaggio alla volta
 
-**Controlla la build attuale** mostra le priorità misurate con le formule della squadra. Dopo la ricerca, l’analisi è etichettata come **proposta non applicata**. La ricarica necessaria non viene inventata: il recupero energia non è simulato completamente.
+Premi **Valuta la build** nella pagina della squadra: splash art, arma, statistiche e cinque manufatti sono riuniti in una pagina dedicata. Leggi le priorità con le barre **Su cosa puntare**, oppure apri **Confronto Akasha**. Torna alla squadra senza cambiare la build.
 
-![Build analysis](docs/images/advice-it.jpg)
+![Build review it](docs/images/review-it.jpg)
 
-**Trovalo nel gioco** apre la scheda del pezzo: icona, set, slot, principale, secondarie e proprietario. I valori nell’esempio sono sintetici.
+Le barre sono guadagni teorici del modello, non voti o classifiche personali. La ricarica necessaria non è certificata.
 
-![Artifact lookup](docs/images/locator-it.jpg)
-**Confronta con Akasha** mostra la media del top 1% per categorie con personaggio, arma e raffinamento compatibili. Controlla le condizioni: non è una posizione personale né un requisito di ricarica. Le richieste sono manuali e la tua build resta locale.
+**Trovalo nel gioco** conserva icona, set, principale, secondarie e proprietario per ritrovare i pezzi.
 
-![Akasha it](docs/images/akasha-it.jpg)
-**Valuta la build** è direttamente nella pagina della squadra, accanto all’ottimizzatore. Apre l’analisi della build attuale senza avviare una ricerca o applicare pezzi.
-
-![Build review entry it](docs/images/build-entry-it.jpg)
+![Artifact lookup it](docs/images/locator-it.jpg)
 <!-- BUILD-TOOLS:END -->
 
 <!-- USAGE-TIPS:START -->
@@ -113,7 +109,7 @@ Apri **Impostazioni → Controlla aggiornamenti dell’app** quando vuoi cercare
 - **Compatibilità:** su Windows usa **Finestra senza bordi**; su Linux la cattura attuale usa **X11/XWayland**. Lo scanner legge italiano e inglese. Aggiungere dati o un personaggio al catalogo non aggiunge automaticamente un modello DPS.
 - **Analisi build:** in Test squadre premi **Valuta la build**; dopo la ricerca trovi anche l’analisi della proposta non applicata. Il guadagno per statistica è teorico e dipende dalla rotazione. La ricarica sufficiente non è certificata: il motore non simula interamente il recupero energia.
 - **Ritrova il pezzo:** premi **Trovalo nel gioco** accanto a un manufatto proposto o nell’inventario. Restringi il set e lo slot nel gioco, poi confronta principale e secondarie. Proprietario e lucchetto aiutano a distinguere copie identiche.
-- **Akasha:** usa **Confronta con Akasha** per una media reale compatibile con personaggio, arma e raffinamento. Verifica le condizioni: non è un ranking personale e la ricarica media non è un requisito energetico.
+- **Akasha:** usa **Confronto Akasha** per una media reale compatibile con personaggio, arma e raffinamento. Verifica le condizioni: non è un ranking personale e la ricarica media non è un requisito energetico.
 <!-- USAGE-TIPS:END -->
 
 ## Da sapere
