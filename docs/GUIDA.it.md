@@ -16,14 +16,14 @@ Basta uno dei due. I file `update.json` e `update.json.sig` sono per l’app; gl
 Metti l’AppImage in una cartella scrivibile che vuoi conservare. Dalle proprietà del file consenti l’esecuzione, poi aprilo. In alternativa, dalla cartella del file:
 
 ```bash
-chmod +x Genshin-Lab-2.9.4-x86_64.AppImage
-./Genshin-Lab-2.9.4-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.5-x86_64.AppImage
+./Genshin-Lab-2.9.5-x86_64.AppImage
 ```
 
 Se manca FUSE, puoi avviare lo stesso file senza scaricare un altro programma:
 
 ```bash
-./Genshin-Lab-2.9.4-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.5-x86_64.AppImage --appimage-extract-and-run
 ```
 
 Accanto all’AppImage viene creata **GenshinLab-dati**. Conserva questa cartella: contiene i dati personali. Se sposti l’app, sposta anche la cartella dati.

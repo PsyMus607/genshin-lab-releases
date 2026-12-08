@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.4/Genshin-Lab-2.9.4-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.4/Genshin-Lab-2.9.4-x64-Setup.exe)** |
+| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.5/Genshin-Lab-2.9.5-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.5/Genshin-Lab-2.9.5-x64-Setup.exe)** |
 | Rendi il file eseguibile e aprilo. | Apri il file e segui l’installazione per il tuo utente. |
 
-[Novità della versione 2.9.4](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.4) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[Novità della versione 2.9.5](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.5) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Vedo anche update.json e update.json.sig: devo scaricarli?</summary>
@@ -49,6 +49,18 @@ I ritratti scaricati nell’archivio sono condivisi anche con il selettore delle
 Una volta scaricati, i dati locali sono consultabili offline. I download iniziali e gli aggiornamenti richiedono Internet.
 
 **[Apri la guida con i passaggi completi →](docs/GUIDA.it.md)**
+
+## Il tuo inventario, per tutta la squadra
+
+Sfoglia i manufatti importati con icone, statistiche, livello e proprietario. Anche i pezzi +0 o esclusi dal calcolo restano visibili, con il motivo dell’esclusione.
+
+Da **Test squadre → Ottimizza con i miei manufatti** puoi cercare un’assegnazione congiunta per i quattro personaggi: ogni pezzo fisico viene usato una sola volta. Controlla la proposta e il DPS prima di applicarla alla build locale. La ricerca è euristica; il gioco non viene modificato.
+
+![Inventario con icone e statistiche](docs/images/inventory.jpg)
+
+L’arancia 🍊 nel selettore segnala un personaggio presente soltanto nei dati beta. Il contrassegno sparisce quando l’archivio aggiornato lo include nella versione pubblicata.
+
+Se una lettura non viene verificata, lo scanner conserva il punto di pausa senza saltare il pezzo. **Salva diagnosi** esporta il ritaglio di quella scheda, il testo riconosciuto e la calibrazione per analizzare l’errore. Nessuna scansione completa è necessaria per segnalare un problema.
 
 ## Aggiornamenti
 

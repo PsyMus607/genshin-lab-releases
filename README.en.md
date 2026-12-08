@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.4/Genshin-Lab-2.9.4-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.4/Genshin-Lab-2.9.4-x64-Setup.exe)** |
+| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.5/Genshin-Lab-2.9.5-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.5/Genshin-Lab-2.9.5-x64-Setup.exe)** |
 | Make the file executable, then open it. | Open the file and follow the per-user installation. |
 
-[What’s new in 2.9.4](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.4) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[What’s new in 2.9.5](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.5) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Do I also need update.json and update.json.sig?</summary>
@@ -50,9 +50,21 @@ Downloaded data is available offline. Initial downloads and updates require Inte
 
 **[Read the complete quick-start guide →](docs/GUIDE.en.md)**
 
+## Your inventory, across the whole team
+
+Browse imported artifacts with their icons, stats, level and owner. Level-zero and calculation-excluded pieces remain visible with the reason for their exclusion.
+
+Open **Team testing → Optimize with my artifacts** to search for a joint assignment for all four characters: each physical piece is used only once. Review the proposal and DPS before applying it to the local build. The search is heuristic; it does not change the game.
+
+![Artifact inventory with icons and stats](docs/images/en/inventory.jpg)
+
+The orange 🍊 in the selector marks a character found only in beta data. It disappears when the refreshed archive includes that character in the live version.
+
+If a card cannot be verified, the scanner preserves the checkpoint without skipping that item. **Save diagnostic** exports that card’s crop, recognized text and calibration so the error can be investigated. You do not need a complete scan to report a problem.
+
 ## Updates
 
-Open **Settings → Check for app updates** when you want to look for a new version. Choose **Download and restart**: once verified, the update installs and the app reopens automatically. If an older version leaves the app closed during updating, install the 2.9.4 package once over your existing installation; saved data is preserved. The app chooses your platform’s package and verifies its signature before installation.
+Open **Settings → Check for app updates** when you want to look for a new version. Choose **Download and restart**: once verified, the update installs and the app reopens automatically. If an older version leaves the app closed during updating, install the 2.9.5 package once over your existing installation; saved data is preserved. The app chooses your platform’s package and verifies its signature before installation.
 
 - No automatic online check at startup.
 - Builds, teams, inventory and settings are preserved.
