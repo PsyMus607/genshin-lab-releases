@@ -29,9 +29,11 @@ No. The app reads these files to check for updates and verify the signature. You
 
 ## New in 2.9.11
 
-**One installation, your work preserved.** After a successful startup, the app removes recognized old AppImageLauncher copies and duplicate shortcuts. The active installation, builds, teams, inventory and scans are kept. Unknown files and newer releases are left untouched.
+**One installation, your work preserved.**
 
-Already using Genshin Lab? **Settings → Check for app updates → Download and restart.**
+- Removes recognized old AppImageLauncher copies.
+- Repairs duplicate shortcuts and retains the active installation.
+- Preserves saved work, unknown files and newer releases.
 
 ## Four sections, one app
 
@@ -81,6 +83,17 @@ Open **Settings → Check for app updates** when you want to look for a new vers
 - No automatic online check at startup.
 - Builds, teams, inventory and settings are preserved.
 - App updates, game data and the character archive have separate update controls. In Settings, expand **Manage components and catalog** for advanced controls and sources.
+
+<!-- USAGE-TIPS:START -->
+## Useful settings and tips
+
+- **Updates:** use **Settings → Check for app updates**. After verified startup, downloaded update files, backups and recognized old copies are removed. The archive and catalog have separate refresh controls.
+- **Archive and beta:** the first download stays saved; you do not need to repeat it at every launch. If portraits are missing, use **Refresh archive**, which reuses existing artwork. The orange 🍊 marks beta-only characters and updates with the archive.
+- **Before scanning:** select the starting artifact, choose **Maximum level**, **Unleveled** or **All levels**, verify the preview and set the countdown. For maxed items, also enable the game’s Max Level filter: **5★ +20 and 4★ +16**.
+- **Trials and pauses:** **Read only** leaves item selection to you; **Automatic** sends clicks and scrolling. **Ctrl+Shift+X** stops scanning; **Discard current readings** clears only the trial. A pause caused by unconfirmed movement or recognition does not mean the inventory is finished.
+- **Teams and artifacts:** each team keeps its own build. **Optimize with my artifacts** compares sets, scaling and useful 2+2 alternatives without assigning one piece twice inside a team. **Recalculate from scratch** removes preference for the previous proposal; review protection filters and Energy Recharge before applying.
+- **Compatibility:** use **Borderless window** on Windows. Linux capture currently uses **X11/XWayland**. The scanner reads English and Italian. Adding catalog data or a character does not automatically add a DPS model.
+<!-- USAGE-TIPS:END -->
 
 ## Things to know
 
