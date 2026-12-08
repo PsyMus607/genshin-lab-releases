@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.7/Genshin-Lab-2.9.7-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.7/Genshin-Lab-2.9.7-x64-Setup.exe)** |
+| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.11/Genshin-Lab-2.9.11-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.11/Genshin-Lab-2.9.11-x64-Setup.exe)** |
 | Rendi il file eseguibile e aprilo. | Apri il file e segui l’installazione per il tuo utente. |
 
-[Novità della versione 2.9.7](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.7) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[Novità della versione 2.9.11](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.11) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Vedo anche update.json e update.json.sig: devo scaricarli?</summary>
@@ -27,9 +27,11 @@ No. Servono al controllo degli aggiornamenti e alla verifica della firma: li leg
 
 </details>
 
-## Novità della 2.9.7
+## Novità della 2.9.11
 
-La navigazione in alto collega personaggi, novità beta, test squadre, acquisizione e **Inventario**. Nell’archivio la ricerca per nome è subito visibile; nell’inventario ricerca e filtri aiutano a trovare i pezzi salvati. I quattro slot della squadra indicano quale stai modificando, con salvataggio e utilizzo separati. Le Impostazioni raccolgono aspetto, aggiornamenti manuali e dati, lasciando i dettagli tecnici nelle sezioni espandibili.
+**Una sola installazione, il tuo lavoro al sicuro.** Dopo l’avvio verificato, l’app elimina le vecchie copie riconosciute di AppImageLauncher e i collegamenti duplicati. Conserva la versione attiva, build, squadre, inventario e scansioni. I file sconosciuti e le versioni più nuove non vengono eliminati.
+
+Hai già Genshin Lab? **Impostazioni → Controlla aggiornamenti dell’app → Scarica e riavvia.**
 
 ## Quattro spazi, un’unica app
 
