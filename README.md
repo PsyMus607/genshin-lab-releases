@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.13/Genshin-Lab-2.9.13-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.13/Genshin-Lab-2.9.13-x64-Setup.exe)** |
+| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.14/Genshin-Lab-2.9.14-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.14/Genshin-Lab-2.9.14-x64-Setup.exe)** |
 | Rendi il file eseguibile e aprilo. | Apri il file e segui l’installazione per il tuo utente. |
 
-[Novità della versione 2.9.13](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.13) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[Novità della versione 2.9.14](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.14) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Vedo anche update.json e update.json.sig: devo scaricarli?</summary>
@@ -27,13 +27,13 @@ No. Servono al controllo degli aggiornamenti e alla verifica della firma: li leg
 
 </details>
 
-## Novità della 2.9.13
+## Novità della 2.9.14
 
-**Confronto con Akasha e contributo delle secondarie, senza cambiare la rotazione.**
+**Valuta la build direttamente dalla pagina della squadra.**
 
-- Confronta statistiche e media del top 1% scegliendo categoria, arma e condizioni compatibili.
-- Consulta fonte e data: richieste manuali, cache locale e nessun invio della tua build.
-- Misura il contributo ai danni delle secondarie dei cinque pezzi; energia e cure restano distinte.
+- Nuovo tasto Valuta la build accanto all’ottimizzatore: apre subito l’analisi dei quattro personaggi.
+- Corretto il titolo dei manufatti importati in italiano e inglese.
+- Confronto Akasha accessibile nella stessa finestra, senza modificare la build.
 
 ## Quattro spazi, un’unica app
 
@@ -97,6 +97,9 @@ Apri **Impostazioni → Controlla aggiornamenti dell’app** quando vuoi cercare
 **Confronta con Akasha** mostra la media del top 1% per categorie con personaggio, arma e raffinamento compatibili. Controlla le condizioni: non è una posizione personale né un requisito di ricarica. Le richieste sono manuali e la tua build resta locale.
 
 ![Akasha it](docs/images/akasha-it.jpg)
+**Valuta la build** è direttamente nella pagina della squadra, accanto all’ottimizzatore. Apre l’analisi della build attuale senza avviare una ricerca o applicare pezzi.
+
+![Build review entry it](docs/images/build-entry-it.jpg)
 <!-- BUILD-TOOLS:END -->
 
 <!-- USAGE-TIPS:START -->
@@ -108,7 +111,7 @@ Apri **Impostazioni → Controlla aggiornamenti dell’app** quando vuoi cercare
 - **Prove e pause:** **Solo lettura** lascia a te la selezione; **Automatica** invia clic e scorrimento. **Ctrl+Maiusc+X** interrompe; **Scarta letture correnti** cancella soltanto la prova. Una pausa per scorrimento o lettura non confermata non significa che l’inventario sia finito.
 - **Squadre e manufatti:** ogni squadra mantiene la propria build. **Ottimizza con i miei manufatti** confronta set, scaling e alternative 2+2, senza duplicare un pezzo dentro la squadra. **Ricalcola da zero** toglie la preferenza per la precedente proposta; controlla filtri di protezione e ricarica prima di applicare.
 - **Compatibilità:** su Windows usa **Finestra senza bordi**; su Linux la cattura attuale usa **X11/XWayland**. Lo scanner legge italiano e inglese. Aggiungere dati o un personaggio al catalogo non aggiunge automaticamente un modello DPS.
-- **Analisi build:** in Test squadre → Ottimizza con i miei manufatti premi **Controlla la build attuale**; dopo la ricerca trovi anche l’analisi della proposta non applicata. Il guadagno per statistica è teorico e dipende dalla rotazione. La ricarica sufficiente non è certificata: il motore non simula interamente il recupero energia.
+- **Analisi build:** in Test squadre premi **Valuta la build**; dopo la ricerca trovi anche l’analisi della proposta non applicata. Il guadagno per statistica è teorico e dipende dalla rotazione. La ricarica sufficiente non è certificata: il motore non simula interamente il recupero energia.
 - **Ritrova il pezzo:** premi **Trovalo nel gioco** accanto a un manufatto proposto o nell’inventario. Restringi il set e lo slot nel gioco, poi confronta principale e secondarie. Proprietario e lucchetto aiutano a distinguere copie identiche.
 - **Akasha:** usa **Confronta con Akasha** per una media reale compatibile con personaggio, arma e raffinamento. Verifica le condizioni: non è un ranking personale e la ricarica media non è un requisito energetico.
 <!-- USAGE-TIPS:END -->

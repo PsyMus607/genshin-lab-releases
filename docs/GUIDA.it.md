@@ -16,14 +16,14 @@ Basta uno dei due. I file `update.json` e `update.json.sig` sono per l’app; gl
 Metti l’AppImage in una cartella scrivibile che vuoi conservare. Dalle proprietà del file consenti l’esecuzione, poi aprilo. In alternativa, dalla cartella del file:
 
 ```bash
-chmod +x Genshin-Lab-2.9.13-x86_64.AppImage
-./Genshin-Lab-2.9.13-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.14-x86_64.AppImage
+./Genshin-Lab-2.9.14-x86_64.AppImage
 ```
 
 Se manca FUSE, puoi avviare lo stesso file senza scaricare un altro programma:
 
 ```bash
-./Genshin-Lab-2.9.13-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.14-x86_64.AppImage --appimage-extract-and-run
 ```
 
 Accanto all’AppImage viene creata **GenshinLab-dati**. Conserva questa cartella: contiene i dati personali. Se sposti l’app, sposta anche la cartella dati.
@@ -94,6 +94,10 @@ Non cancellare la cartella dati e non condividere la tua cartella inventario/con
 
 <!-- CURRENT-GUIDANCE:START -->
 ## Consigli per la versione attuale
+
+### Apri subito l’analisi
+
+In **Test squadre**, premi **Valuta la build**, accanto a **Ottimizza con i miei manufatti**. Si apre direttamente l’analisi della build attuale dei quattro personaggi. Per confrontare valori di riferimento reali premi **Confronta con Akasha** nella stessa finestra, scegli il personaggio e carica una categoria compatibile.
 
 ### Confronta la build con Akasha
 

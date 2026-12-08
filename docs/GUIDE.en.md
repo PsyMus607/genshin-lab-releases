@@ -16,14 +16,14 @@ You only need one. `update.json` and `update.json.sig` are read by the app. GitH
 Place the AppImage in a writable folder you intend to keep. Allow it to run as a program through its file properties, then open it. Alternatively, in that folder:
 
 ```bash
-chmod +x Genshin-Lab-2.9.13-x86_64.AppImage
-./Genshin-Lab-2.9.13-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.14-x86_64.AppImage
+./Genshin-Lab-2.9.14-x86_64.AppImage
 ```
 
 If FUSE is unavailable, run the same file without downloading another tool:
 
 ```bash
-./Genshin-Lab-2.9.13-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.14-x86_64.AppImage --appimage-extract-and-run
 ```
 
 The app creates **GenshinLab-dati** next to the AppImage. Keep this folder: it contains your personal data. Move it along with the app if you change folders.
@@ -94,6 +94,10 @@ Keep your data folder. When sharing the app, send a release link rather than you
 
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
+
+### Open build review directly
+
+In **Team testing**, click **Review build** next to **Optimize with my artifacts**. This opens the current build analysis for all four characters. For real reference stats, use **Compare with Akasha** in the same window, choose a character and load a compatible category.
 
 ### Compare your build with Akasha
 
