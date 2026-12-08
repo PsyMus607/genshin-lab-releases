@@ -16,14 +16,14 @@ You only need one. `update.json` and `update.json.sig` are read by the app. GitH
 Place the AppImage in a writable folder you intend to keep. Allow it to run as a program through its file properties, then open it. Alternatively, in that folder:
 
 ```bash
-chmod +x Genshin-Lab-2.9.2-x86_64.AppImage
-./Genshin-Lab-2.9.2-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.3-x86_64.AppImage
+./Genshin-Lab-2.9.3-x86_64.AppImage
 ```
 
 If FUSE is unavailable, run the same file without downloading another tool:
 
 ```bash
-./Genshin-Lab-2.9.2-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.3-x86_64.AppImage --appimage-extract-and-run
 ```
 
 The app creates **GenshinLab-dati** next to the AppImage. Keep this folder: it contains your personal data. Move it along with the app if you change folders.
@@ -42,7 +42,7 @@ The home screen has four destinations:
 
 **Archive and beta:** open the Character archive and choose **Refresh archive** to download pages and artwork. The progress bar shows the current stage and count: character pages become available before all artwork finishes. The initial download may take a few minutes. Content is saved across app restarts and is not downloaded on every launch. Refresh reuses valid cached images and lets you retry errors. Beta revisions have their own section. Original comparison text may remain in English.
 
-**Team testing:** open **Team testing → Download calculation components**, then activate and reload when the download finishes. The original calculation components come from their source, not this repository. Updating the Yatta catalog is a separate action.
+**Team testing:** open **Team testing → Install and open team testing**. Download, verification, activation and opening the lab run automatically. No Settings detour or manual reload is needed. The original calculation components come from their source, not this repository. Updating the Yatta catalog is a separate action.
 
 Change language from the header and theme from Settings. Downloaded data remains available offline.
 

@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.2/Genshin-Lab-2.9.2-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.2/Genshin-Lab-2.9.2-x64-Setup.exe)** |
+| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.3/Genshin-Lab-2.9.3-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.3/Genshin-Lab-2.9.3-x64-Setup.exe)** |
 | Rendi il file eseguibile e aprilo. | Apri il file e segui l’installazione per il tuo utente. |
 
-[Novità della versione 2.9.2](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.2) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[Novità della versione 2.9.3](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.3) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Vedo anche update.json e update.json.sig: devo scaricarli?</summary>
@@ -39,7 +39,7 @@ Il progetto nasce per riunire strumenti che uso per conoscere i personaggi e pro
 ## Inizia in tre passi
 
 1. **Installa l’app** con il file del tuo sistema.
-2. **Scarica i dati che ti servono.** Per il calcolatore: Test squadre → Scarica componenti di calcolo, poi Attiva componenti e ricarica. Per le schede: Archivio personaggi → Aggiorna archivio.
+2. **Scarica i dati che ti servono.** Per il calcolatore: Test squadre → Installa e apri Test squadre. Download, attivazione e apertura avvengono automaticamente. Per le schede: Archivio personaggi → Aggiorna archivio.
 3. **Scegli una sezione dalla home.** Puoi esplorare l’archivio, leggere le novità, configurare un team oppure acquisire i tuoi manufatti.
 
 Il primo download dell’archivio mostra una barra con fase e conteggio. I personaggi compaiono appena le schede sono pronte, mentre le immagini continuano a scaricarsi. Alla riapertura vengono usati i dati salvati: non si riscarica tutto.
@@ -50,7 +50,7 @@ Una volta scaricati, i dati locali sono consultabili offline. I download inizial
 
 ## Aggiornamenti
 
-Apri **Impostazioni → Controlla aggiornamenti dell’app** quando vuoi cercare una nuova versione. Il programma seleziona il pacchetto del tuo sistema e ne verifica la firma prima dell’installazione.
+Apri **Impostazioni → Controlla aggiornamenti dell’app** quando vuoi cercare una nuova versione. Premi **Scarica e riavvia**: dopo la verifica l’app installa e si riapre automaticamente. Se usi una versione precedente alla 2.9.3 e l’aggiornamento lascia l’app chiusa, installa una volta il nuovo pacchetto sopra quello esistente; i dati vengono conservati. Il programma seleziona il pacchetto del tuo sistema e ne verifica la firma prima dell’installazione.
 
 - Nessun controllo online automatico all’avvio.
 - Build, squadre, inventario e impostazioni vengono conservati.

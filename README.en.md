@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.2/Genshin-Lab-2.9.2-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.2/Genshin-Lab-2.9.2-x64-Setup.exe)** |
+| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.3/Genshin-Lab-2.9.3-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.3/Genshin-Lab-2.9.3-x64-Setup.exe)** |
 | Make the file executable, then open it. | Open the file and follow the per-user installation. |
 
-[What’s new in 2.9.2](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.2) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[What’s new in 2.9.3](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.3) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Do I also need update.json and update.json.sig?</summary>
@@ -39,7 +39,7 @@ I started this project to bring together the tools I use to understand character
 ## Get started in three steps
 
 1. **Install the app** using the file for your system.
-2. **Download the data you need.** For calculations: Team testing → Download calculation components, then Activate components and reload. For character pages: Character archive → Refresh archive.
+2. **Download the data you need.** For calculations: Team testing → Install and open team testing. Download, activation and navigation run automatically. For character pages: Character archive → Refresh archive.
 3. **Choose a section from the home screen.** Browse characters, read changes, configure a team or acquire your artifacts.
 
 The first archive download shows its stage and progress. Characters appear as soon as their data is ready, while artwork continues downloading. Reopening uses saved data without downloading everything again.
@@ -50,7 +50,7 @@ Downloaded data is available offline. Initial downloads and updates require Inte
 
 ## Updates
 
-Open **Settings → Check for app updates** when you want to look for a new version. The app chooses your platform’s package and verifies its signature before installation.
+Open **Settings → Check for app updates** when you want to look for a new version. Choose **Download and restart**: once verified, the update installs and the app reopens automatically. If an older version leaves the app closed during updating, install the 2.9.3 package once over your existing installation; saved data is preserved. The app chooses your platform’s package and verifies its signature before installation.
 
 - No automatic online check at startup.
 - Builds, teams, inventory and settings are preserved.
