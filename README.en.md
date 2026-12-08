@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.3/Genshin-Lab-2.9.3-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.3/Genshin-Lab-2.9.3-x64-Setup.exe)** |
+| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.4/Genshin-Lab-2.9.4-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.4/Genshin-Lab-2.9.4-x64-Setup.exe)** |
 | Make the file executable, then open it. | Open the file and follow the per-user installation. |
 
-[What’s new in 2.9.3](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.3) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[What’s new in 2.9.4](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.4) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Do I also need update.json and update.json.sig?</summary>
@@ -44,13 +44,15 @@ I started this project to bring together the tools I use to understand character
 
 The first archive download shows its stage and progress. Characters appear as soon as their data is ready, while artwork continues downloading. Reopening uses saved data without downloading everything again.
 
+Archive portraits are also shared with the team selector and calculation pages.
+
 Downloaded data is available offline. Initial downloads and updates require Internet access.
 
 **[Read the complete quick-start guide →](docs/GUIDE.en.md)**
 
 ## Updates
 
-Open **Settings → Check for app updates** when you want to look for a new version. Choose **Download and restart**: once verified, the update installs and the app reopens automatically. If an older version leaves the app closed during updating, install the 2.9.3 package once over your existing installation; saved data is preserved. The app chooses your platform’s package and verifies its signature before installation.
+Open **Settings → Check for app updates** when you want to look for a new version. Choose **Download and restart**: once verified, the update installs and the app reopens automatically. If an older version leaves the app closed during updating, install the 2.9.4 package once over your existing installation; saved data is preserved. The app chooses your platform’s package and verifies its signature before installation.
 
 - No automatic online check at startup.
 - Builds, teams, inventory and settings are preserved.

@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.3/Genshin-Lab-2.9.3-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.3/Genshin-Lab-2.9.3-x64-Setup.exe)** |
+| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.4/Genshin-Lab-2.9.4-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.4/Genshin-Lab-2.9.4-x64-Setup.exe)** |
 | Rendi il file eseguibile e aprilo. | Apri il file e segui l’installazione per il tuo utente. |
 
-[Novità della versione 2.9.3](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.3) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[Novità della versione 2.9.4](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.4) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Vedo anche update.json e update.json.sig: devo scaricarli?</summary>
@@ -43,6 +43,8 @@ Il progetto nasce per riunire strumenti che uso per conoscere i personaggi e pro
 3. **Scegli una sezione dalla home.** Puoi esplorare l’archivio, leggere le novità, configurare un team oppure acquisire i tuoi manufatti.
 
 Il primo download dell’archivio mostra una barra con fase e conteggio. I personaggi compaiono appena le schede sono pronte, mentre le immagini continuano a scaricarsi. Alla riapertura vengono usati i dati salvati: non si riscarica tutto.
+
+I ritratti scaricati nell’archivio sono condivisi anche con il selettore delle squadre e i calcolatori.
 
 Una volta scaricati, i dati locali sono consultabili offline. I download iniziali e gli aggiornamenti richiedono Internet.
 
