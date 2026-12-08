@@ -54,6 +54,8 @@ Downloaded data is available offline. Initial downloads and updates require Inte
 
 **[Read the complete quick-start guide →](docs/GUIDE.en.md)**
 
+**Scanner on Windows:** run Genshin in **Borderless window**, rather than Exclusive fullscreen. Before starting, select **Check preview**: both the game and the artifact card should be visible. Exclusive fullscreen may prevent window capture or interaction. On Linux, keep the display mode that already works on your system. Check the installed version in **Settings** before reporting an issue.
+
 ## Your inventory, across the whole team
 
 Open **Inventory** from the top navigation, including on the home screen. Search by set, artifact or owner, and filter by slot and status. Browse imported artifacts with their icons, stats, level and owner. Level-zero and calculation-excluded pieces remain visible with the reason for their exclusion.
@@ -70,7 +72,7 @@ Search now respects **complete sets and character scaling**: suitable main stats
 
 ## Updates
 
-Open **Settings → Check for app updates** when you want to look for a new version. Choose **Download and restart**: once verified, the update installs and the app reopens automatically. If an older version leaves the app closed during updating, install the 2.9.7 package once over your existing installation; saved data is preserved. The app chooses your platform’s package and verifies its signature before installation.
+Open **Settings → Check for app updates** when you want to look for a new version. Choose **Download and restart**: once verified, the update installs and the app reopens automatically. If an older version leaves the app closed during updating, install the latest package once over your existing installation; saved data is preserved. The app chooses your platform’s package and verifies its signature before installation.
 
 - No automatic online check at startup.
 - Builds, teams, inventory and settings are preserved.
