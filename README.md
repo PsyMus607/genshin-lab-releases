@@ -54,6 +54,8 @@ Una volta scaricati, i dati locali sono consultabili offline. I download inizial
 
 **[Apri la guida con i passaggi completi →](docs/GUIDA.it.md)**
 
+**Scanner su Windows:** usa Genshin in **Finestra senza bordi**, invece di schermo intero esclusivo. Prima di avviare premi **Controlla anteprima**: devono essere visibili il gioco e la scheda del manufatto. Lo schermo intero esclusivo può impedire la cattura o l’interazione con la finestra. Su Linux questa indicazione non cambia la modalità che funziona già sul tuo sistema. Controlla la versione installata in **Impostazioni** prima di segnalare un problema.
+
 ## Il tuo inventario, per tutta la squadra
 
 Apri **Inventario** dalla barra in alto, anche dalla home. Cerca per set, pezzo o proprietario e filtra per slot e stato. Sfoglia i manufatti importati con icone, statistiche, livello e proprietario. Anche i pezzi +0 o esclusi dal calcolo restano visibili, con il motivo dell’esclusione.
