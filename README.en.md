@@ -13,17 +13,17 @@ Explore characters, follow beta changes, compare teams and make your artifact in
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.0/Genshin-Lab-2.10.0-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.0/Genshin-Lab-2.10.0-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.1/Genshin-Lab-2.10.1-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.1/Genshin-Lab-2.10.1-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.0
+## New in 2.10.1
 
-**A clearer, more personal laboratory with continuous browsing.**
+**Fixed selection of “New” artifacts and more direct navigation.**
 
-- A new home and five coordinated sections: gradients, element colors and animated icons.
-- Three app-wide fonts, release-date sorting and an inventory that loads as you scroll.
-- Improved scanner main-stat recognition; damage formulas and saved data are preserved.
+- The scanner recognizes borders overlapped by New labels; diagnostics include the grid image while ambiguous selections remain rejected.
+- Customizable featured characters and direct home links to character profiles and beta comparisons.
+- Language selection lives in Settings; clearer home navigation and outfit previews inside the Dressing room.
 
 ## Five sections
 
@@ -49,15 +49,26 @@ Pick a theme, choose an app-wide font and control animations in Settings.
 
 ![Settings](docs/images/en/settings.jpg)
 
+## Customizable home and Dressing room
+
+Choose your featured characters freely. Browse and preview outfits in the Dressing room without changing the character page’s main splash artwork.
+
+| Choose character | Dressing room |
+| --- | --- |
+| ![Home](docs/images/en/featured.jpg) | ![Outfits](docs/images/en/outfits.jpg) |
+
 <!-- USAGE-TIPS:START -->
 ## Useful settings and tips
 
+- **Language:** change it only in Settings → Appearance → Language.
+- **Home:** select one of the three portraits, then Choose character to replace it. Your choice is saved.
 - **Appearance:** Settings → Theme: Dark, Light or System.
 - **Application font:** Outfit, Fraunces or Space Grotesk. Applies throughout the app and stays saved.
 - **Home animations:** Active, Reduced or Follow system. Reduced modes limit movement.
 - **Scrolling:** use the wheel or touchpad. Scrollbars are hidden; the inventory automatically loads more items as you scroll down.
 - **Archive:** combine element, weapon and rarity filters with name, release-date or rarity sorting. Refresh archive reuses existing downloads.
 - **Updates:** Settings → Check for app updates. Data and components have separate controls; no mandatory startup checks.
+- **Dressing room:** selecting an outfit changes its preview in that section, without changing the main splash artwork.
 <!-- USAGE-TIPS:END -->
 
 ## Get started
