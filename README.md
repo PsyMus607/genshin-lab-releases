@@ -1,122 +1,72 @@
 <div align="center">
-  <img src="docs/images/paimon.png" width="112" alt="Paimon, la mascotte di Genshin Lab">
-  <h1>Genshin Lab</h1>
-  <p><strong>Personaggi, manufatti e squadre. Il tuo laboratorio per Genshin.</strong></p>
-  <p>Un’app desktop in italiano e inglese: esplora i personaggi, segui le modifiche beta<br>e prova le tue build, con i dati salvati sul tuo computer.</p>
-  <p><strong>Italiano</strong> · <a href="README.en.md">English</a></p>
-  <p><a href="#scarica">Scarica</a> · <a href="#quattro-spazi-ununica-app">Scopri l’app</a> · <a href="docs/GUIDA.it.md">Guida rapida</a> · <a href="#aggiornamenti">Aggiornamenti</a></p>
+<img src="docs/images/paimon.png" width="80" alt="Paimon · Genshin Lab">
+<h1>Genshin Lab</h1>
+<p><strong>Il tuo laboratorio per Genshin</strong></p>
+<p>[Italiano](README.md) · [English](README.en.md)</p>
 </div>
 
-![La home di Genshin Lab con la navigazione rapida](docs/images/home.jpg)
+Esplora i personaggi, segui le novità beta, confronta squadre e usa i tuoi manufatti: tutto in un’app locale.
+
+![Genshin Lab](docs/images/home.jpg)
 
 ## Scarica
 
-**Scegli un solo file, quello per il tuo sistema.** Runtime e componenti dell’interfaccia sono già inclusi.
-
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.21/Genshin-Lab-2.9.21-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.21/Genshin-Lab-2.9.21-x64-Setup.exe)** |
-| Rendi il file eseguibile e aprilo. | Apri il file e segui l’installazione per il tuo utente. |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.0/Genshin-Lab-2.10.0-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.0/Genshin-Lab-2.10.0-x64-Setup.exe) |
 
-[Novità della versione 2.9.21](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.21) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
+Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-<details>
-<summary>Vedo anche update.json e update.json.sig: devo scaricarli?</summary>
+## Novità della 2.10.0
 
-No. Servono al controllo degli aggiornamenti e alla verifica della firma: li legge direttamente l’app. Per installare Genshin Lab basta il file Linux oppure Windows. Non occorrono script, archivi del codice sorgente o altri download manuali.
+**Un laboratorio più chiaro, personale e continuo.**
 
-</details>
+- Nuova home e cinque sezioni coordinate: sfumature, colori degli elementi e icone animate.
+- Tre caratteri selezionabili per tutta l’app, archivio ordinabile per uscita e inventario a scorrimento continuo.
+- Migliorata la lettura del valore principale nello scanner; formule di danno e salvataggi conservati.
 
-## Novità della 2.9.21
+## Cinque sezioni
 
-**Barre dei danni comprensibili, in italiano e inglese.**
+**Personaggi · Novità beta · Test squadre · Acquisisci · Inventario.** Scegli da dove partire dalla home.
 
-- Tradotti i nomi dei danni mostrati passando sulle barre del risultato.
-- Percentuali chiare: quota sul totale della squadra e del personaggio.
-- Numeri, formule e risultati del calcolo restano invariati.
+| Archivio personaggi | Novità beta |
+| :---: | :---: |
+| ![Archive](docs/images/archive.jpg) | ![Beta](docs/images/beta.jpg) |
 
-## Quattro spazi, un’unica app
+| Test squadre | Acquisisci manufatti |
+| :---: | :---: |
+| ![Teams](docs/images/teams.jpg) | ![Scanner](docs/images/scanner.jpg) |
 
-| | |
-| :--- | :--- |
-| **Archivio personaggi**<br>Talenti, costellazioni, statistiche e materiali. Una scheda continua con l’illustrazione e lo sfondo del personaggio, colori legati all’elemento e valori consultabili per livello.<br><br>[![Archivio e sfondo di Kamisato Ayaka](docs/images/archive.jpg)](docs/images/archive.jpg) | **Modifiche beta**<br>Confronta le revisioni e apri le schede dei personaggi interessati. I dati beta sono provvisori; i confronti originali possono essere in inglese.<br><br>[![Confronto delle modifiche beta](docs/images/beta.jpg)](docs/images/beta.jpg) |
-| **Test squadre**<br>Scegli una composizione, modifica armi, costellazioni e manufatti e confronta i risultati. Le squadre preimpostate restano disponibili come punto di partenza.<br><br>[![Il laboratorio delle squadre](docs/images/teams.jpg)](docs/images/teams.jpg) | **Acquisisci artefatti**<br>Leggi le schede dall’inventario del gioco in italiano o inglese. Sola lettura predefinita, modalità automatica selezionabile e letture salvate per riprendere il lavoro.<br><br>[![La pagina di acquisizione dei manufatti](docs/images/scanner.jpg)](docs/images/scanner.jpg) |
+### Il tuo inventario, senza cambiare pagina
 
-Il progetto nasce per riunire strumenti che uso per conoscere i personaggi e provare le squadre, senza perdere le configurazioni tra una sessione e l’altra. **Genshin Lab è un progetto personale di PsyMus.**
+Filtra i pezzi e continua a scorrere. Icone e statistiche restano insieme. Qui sotto sono mostrati dati dimostrativi sintetici.
 
-## Inizia in tre passi
+![Inventory](docs/images/inventory.jpg)
 
-1. **Installa l’app** con il file del tuo sistema.
-2. **Scarica i dati che ti servono.** Per il calcolatore: Test squadre → Installa e apri Test squadre. Download, attivazione e apertura avvengono automaticamente. Per le schede: Archivio personaggi → Aggiorna archivio.
-3. **Scegli una sezione dalla home.** Puoi esplorare l’archivio, leggere le novità, configurare un team oppure acquisire i tuoi manufatti.
+### Personalizzalo
 
-Il primo download dell’archivio mostra una barra con fase e conteggio. I personaggi compaiono appena le schede sono pronte, mentre le immagini continuano a scaricarsi. Alla riapertura vengono usati i dati salvati: non si riscarica tutto.
+Scegli il tema, il carattere per tutta l’app e le animazioni dalle Impostazioni.
 
-I ritratti scaricati nell’archivio sono condivisi anche con il selettore delle squadre e i calcolatori.
-
-Una volta scaricati, i dati locali sono consultabili offline. I download iniziali e gli aggiornamenti richiedono Internet.
-
-**[Apri la guida con i passaggi completi →](docs/GUIDA.it.md)**
-
-**Scanner su Windows:** usa Genshin in **Finestra senza bordi**, invece di schermo intero esclusivo. Prima di avviare premi **Controlla anteprima**: devono essere visibili il gioco e la scheda del manufatto. Lo schermo intero esclusivo può impedire la cattura o l’interazione con la finestra. Su Linux questa indicazione non cambia la modalità che funziona già sul tuo sistema. Controlla la versione installata in **Impostazioni** prima di segnalare un problema.
-
-## Il tuo inventario, per tutta la squadra
-
-Apri **Inventario** dalla barra in alto, anche dalla home. Cerca per set, pezzo o proprietario e filtra per slot e stato. Sfoglia i manufatti importati con icone, statistiche, livello e proprietario. Anche i pezzi +0 o esclusi dal calcolo restano visibili, con il motivo dell’esclusione.
-
-Da **Test squadre → Ottimizza con i miei manufatti** puoi cercare un’assegnazione congiunta per i quattro personaggi: ogni pezzo fisico viene usato una sola volta. Controlla la proposta e il DPS prima di applicarla alla build locale. La ricerca è euristica; il gioco non viene modificato.
-
-![Inventario con icone e statistiche](docs/images/inventory.jpg)
-
-L’arancia 🍊 nel selettore segnala un personaggio presente soltanto nei dati beta. Il contrassegno sparisce quando l’archivio aggiornato lo include nella versione pubblicata.
-
-Se una lettura non viene verificata, lo scanner conserva il punto di pausa senza saltare il pezzo. **Salva diagnosi** esporta il ritaglio di quella scheda, il testo riconosciuto e la calibrazione per analizzare l’errore. Nessuna scansione completa è necessaria per segnalare un problema.
-
-La ricerca rispetta ora i **set completi e lo scaling del personaggio**: le principali vengono filtrate prima del confronto DPS. Confronta automaticamente build da quattro pezzi e combinazioni 2+2 utili al personaggio, tenendo conto dei pezzi condivisi dalla squadra. Se mancano pezzi adatti, compare una spiegazione. Le assegnazioni restano uniche per tutta la squadra.
-
-Ogni squadra alternativa conserva la propria build. Puoi riutilizzare gli stessi manufatti in squadre diverse: restano vietati i duplicati dentro la stessa squadra. **Ricalcola da zero** ripete la ricerca senza favorire la precedente assegnazione; la proposta va applicata esplicitamente. **Scarta letture correnti** svuota la prova dello scanner conservando inventario importato e scansioni salvate.
-
-## Aggiornamenti
-
-Apri **Impostazioni → Controlla aggiornamenti dell’app** quando vuoi cercare una nuova versione. Premi **Scarica e riavvia**: dopo la verifica l’app installa e si riapre automaticamente. Se usi una versione precedente alla 2.9.3 e l’aggiornamento lascia l’app chiusa, installa una volta il nuovo pacchetto sopra quello esistente; i dati vengono conservati. Il programma seleziona il pacchetto del tuo sistema e ne verifica la firma prima dell’installazione.
-
-- Nessun controllo online automatico all’avvio.
-- Build, squadre, inventario e impostazioni vengono conservati.
-- Dati del gioco, archivio e programma hanno controlli di aggiornamento distinti. Nelle Impostazioni, espandi **Gestisci componenti e catalogo** per i comandi e le fonti avanzate.
-
-<!-- BUILD-TOOLS:START -->
-## Confronta le statistiche della tua build
-**Valuta la build** mostra statistiche, differenze e grafico della media top 1% Akasha nella stessa pagina. Il grafico segue colori e artwork del personaggio. Passa da un asse all’altro: i valori esatti e la differenza dal riferimento appaiono sotto il grafico, senza coprirlo. Le cinque carte descrivono i manufatti attuali, senza consigli di sostituzione.
-
-![Confronto della build](docs/images/radar-details-it.jpg)
-
-Fonte e condizioni rimangono disponibili. **Trovalo nel gioco** aiuta a ritrovare i pezzi con icona, set e statistiche.
-
-![Artifact lookup it](docs/images/locator-it.jpg)
-<!-- BUILD-TOOLS:END -->
+![Settings](docs/images/settings.jpg)
 
 <!-- USAGE-TIPS:START -->
 ## Impostazioni e consigli utili
 
-- **Aggiornamenti:** cerca nuove versioni da **Impostazioni → Controlla aggiornamenti dell’app**. Dopo l’avvio verificato vengono rimossi download, backup e vecchie copie riconosciute. Archivio e catalogo hanno comandi di aggiornamento separati.
-- **Archivio e beta:** il download iniziale resta salvato; non serve rifarlo a ogni avvio. Se mancano ritratti, premi **Aggiorna archivio**: riutilizza le immagini presenti. L’arancia 🍊 distingue i personaggi presenti solo nei dati beta; si aggiorna con l’archivio.
-- **Prima della scansione:** seleziona l’artefatto da cui iniziare, scegli **Livello massimo**, **Non livellati** o **Tutti i livelli**, verifica l’anteprima e imposta il conto alla rovescia. Per i massimi attiva anche il filtro del gioco: **5★ +20 e 4★ +16**.
-- **Prove e pause:** **Solo lettura** lascia a te la selezione; **Automatica** invia clic e scorrimento. **Ctrl+Maiusc+X** interrompe; **Scarta letture correnti** cancella soltanto la prova. Una pausa per scorrimento o lettura non confermata non significa che l’inventario sia finito.
-- **Squadre e manufatti:** ogni squadra mantiene la propria build. **Ottimizza con i miei manufatti** confronta set, scaling e alternative 2+2, senza duplicare un pezzo dentro la squadra. **Ricalcola da zero** toglie la preferenza per la precedente proposta; controlla filtri di protezione e ricarica prima di applicare.
-- **Compatibilità:** su Windows usa **Finestra senza bordi**; su Linux la cattura attuale usa **X11/XWayland**. Lo scanner legge italiano e inglese. Aggiungere dati o un personaggio al catalogo non aggiunge automaticamente un modello DPS.
-- **Ritrova il pezzo:** premi **Trovalo nel gioco** accanto a un manufatto proposto o nell’inventario. Restringi il set e lo slot nel gioco, poi confronta principale e secondarie. Proprietario e lucchetto aiutano a distinguere copie identiche.
-- **Grafico della build:** passa su un asse o raggiungilo con Tab. I valori compaiono sotto il grafico, senza coprire PS, ATT o gli altri assi. Esc chiude il dettaglio. Le medie Akasha non sono requisiti obbligatori.
+- **Aspetto:** Impostazioni → Tema: Scuro, Chiaro o Sistema.
+- **Carattere dell’app:** Outfit, Fraunces o Space Grotesk. Si applica a tutte le sezioni e resta salvato.
+- **Animazioni della home:** Attive, Ridotte o Segui il sistema. Le modalità ridotte limitano i movimenti.
+- **Scorrimento:** usa rotellina o touchpad. Le barre sono nascoste; l’inventario carica altri pezzi automaticamente quando scendi.
+- **Archivio:** combina elemento, arma e rarità con l’ordine per nome, data di uscita o rarità. Aggiorna archivio conserva i download già presenti.
+- **Aggiornamenti:** Impostazioni → Controlla aggiornamenti dell’app. Dati e componenti hanno comandi separati; nessun controllo obbligatorio a ogni avvio.
 <!-- USAGE-TIPS:END -->
 
-## Da sapere
+## Da dove iniziare
 
-- **Calcoli:** il DPS è disponibile per le composizioni con un modello compatibile. Aggiungere un personaggio al catalogo o all’archivio beta non crea automaticamente le sue formule. L’ottimizzazione usa i pezzi riconosciuti e supportati; su inventari grandi la ricerca è euristica, senza garanzia di ottimo globale.
-- **Scanner:** la sola lettura non invia clic; l’automatica invia clic e scorrimento. Non è uno strumento approvato da HoYoverse e non è possibile garantire assenza di sanzioni. Su Linux la cattura attuale richiede X11/XWayland; le finestre Wayland native non sono supportate da questa modalità.
-- **Windows:** installer compilato e controllato strutturalmente; la verifica su Windows reale è ancora da completare. La firma degli aggiornamenti dell’app è distinta dalla firma Authenticode, che l’installer non possiede.
-- **Materiali:** il calcolatore dell’archivio usa i costi salvati di ascensione e dei talenti; non include EXP e Mora per i livelli del personaggio quando manca la curva della fonte.
+[Leggi la guida italiana](docs/GUIDA.it.md) per primo avvio, scansione, ottimizzazione e impostazioni.
 
-## Dati e fonti
+<details>
+<summary>Fonti, precisione e compatibilità</summary>
 
-L’inventario e le configurazioni sono elaborati localmente. Questo repository distribuisce i pacchetti dell’app e la documentazione: **non contiene inventari personali, salvataggi o il motore di calcolo di terzi**. I componenti originali si scaricano dalla fonte tramite le Impostazioni.
+Dati personaggi e beta: Gachabase e Yatta. Modelli di calcolo: Computing Studio. Riferimenti build: Akasha. Date di uscita: [Remls/GenshinChars](https://github.com/Remls/GenshinChars). Le licenze dei caratteri sono incluse nell’app. Un nuovo personaggio nel catalogo richiede un modello compatibile per calcolarne il DPS. Le simulazioni dipendono dalla rotazione e dalle ipotesi del modello. Windows resta da verificare su una macchina nativa. App creata da fan, non affiliata a HoYoverse.
 
-Fonti: [Computing Studio / Gensri](https://cs.gensri.wiki/) per i modelli di calcolo, [Gachabase](https://gi.gachabase.net/) per l’archivio e le revisioni, [Yatta](https://gi.yatta.moe/) per il catalogo. Immagini e contenuti di Genshin Impact appartengono ai rispettivi titolari; le illustrazioni della home sono state generate per l’app. Genshin Lab non è affiliato a HoYoverse né ai progetti citati.
+</details>
