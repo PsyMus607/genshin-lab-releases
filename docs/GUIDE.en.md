@@ -113,7 +113,7 @@ Earlier items and pieces hidden by filters are excluded. Non-maxed pieces remain
 
 Open the intended team and choose **Optimize with my artifacts**. Search considers sets, scaling and useful 2+2 alternatives. Each physical artifact appears once inside a team; it may be reused across alternative teams, each with its own build.
 
-**Recalculate from scratch** searches without favoring the previous assignment. Review **Exclude locked pieces**, **Exclude all equipped pieces** and Energy Recharge constraints: restrictive filters may leave few candidates. Removing a protection permits a theoretical comparison; check in-game equipment before applying. A proposal only changes the local build after confirmation; it does not equip items in the game.
+**Recalculate from scratch** searches without favoring the previous assignment. Review **Exclude locked pieces**, **Exclude artifacts equipped outside the team or with unverified ownership** and Energy Recharge constraints: restrictive filters may leave few candidates. Removing a protection permits a theoretical comparison; check in-game equipment before applying. A proposal only changes the local build after confirmation; it does not equip items in the game.
 
 ### Keep the program and data current
 
