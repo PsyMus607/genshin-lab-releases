@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.7/Genshin-Lab-2.9.7-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.7/Genshin-Lab-2.9.7-x64-Setup.exe)** |
+| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.11/Genshin-Lab-2.9.11-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.11/Genshin-Lab-2.9.11-x64-Setup.exe)** |
 | Make the file executable, then open it. | Open the file and follow the per-user installation. |
 
-[What’s new in 2.9.7](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.7) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[What’s new in 2.9.11](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.11) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Do I also need update.json and update.json.sig?</summary>
@@ -27,9 +27,11 @@ No. The app reads these files to check for updates and verify the signature. You
 
 </details>
 
-## New in 2.9.7
+## New in 2.9.11
 
-The top navigation connects characters, beta updates, team testing, acquisition and **Inventory**. The archive’s name search is immediately visible; inventory search and filters help you find saved artifacts. Four team slots show which member you are editing, with separate save and use actions. Settings groups appearance, manual updates and data, with technical details in expandable sections.
+**One installation, your work preserved.** After a successful startup, the app removes recognized old AppImageLauncher copies and duplicate shortcuts. The active installation, builds, teams, inventory and scans are kept. Unknown files and newer releases are left untouched.
+
+Already using Genshin Lab? **Settings → Check for app updates → Download and restart.**
 
 ## Four sections, one app
 
