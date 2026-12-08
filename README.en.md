@@ -7,7 +7,7 @@
   <p><a href="#download">Download</a> · <a href="#four-sections-one-app">Explore</a> · <a href="docs/GUIDE.en.md">Quick start</a> · <a href="#updates">Updates</a></p>
 </div>
 
-![Genshin Lab home with its four sections](docs/images/en/home.jpg)
+![Genshin Lab home with quick navigation](docs/images/en/home.jpg)
 
 ## Download
 
@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.5/Genshin-Lab-2.9.5-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.5/Genshin-Lab-2.9.5-x64-Setup.exe)** |
+| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.6/Genshin-Lab-2.9.6-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.6/Genshin-Lab-2.9.6-x64-Setup.exe)** |
 | Make the file executable, then open it. | Open the file and follow the per-user installation. |
 
-[What’s new in 2.9.5](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.5) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[What’s new in 2.9.6](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.6) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Do I also need update.json and update.json.sig?</summary>
@@ -27,11 +27,15 @@ No. The app reads these files to check for updates and verify the signature. You
 
 </details>
 
+## New in 2.9.6
+
+The top navigation connects characters, beta updates, team testing, acquisition and **Inventory**. The archive’s name search is immediately visible; inventory search and filters help you find saved artifacts. Four team slots show which member you are editing, with separate save and use actions. Settings groups appearance, manual updates and data, with technical details in expandable sections.
+
 ## Four sections, one app
 
 | | |
 | :--- | :--- |
-| **Character archive**<br>Talents, constellations, stats and materials. Continuous character pages with original artwork, individual backgrounds, elemental colors and values you can inspect at different levels.<br><br>[![Furina’s character archive](docs/images/en/archive.jpg)](docs/images/en/archive.jpg) | **Beta changes**<br>Compare revisions and open the affected character pages. Beta data is provisional; original comparisons may remain in English.<br><br>[![Beta revision comparisons](docs/images/en/beta.jpg)](docs/images/en/beta.jpg) |
+| **Character archive**<br>Talents, constellations, stats and materials. Continuous character pages with original artwork, individual backgrounds, elemental colors and values you can inspect at different levels.<br><br>[![Kamisato Ayaka’s character archive](docs/images/en/archive.jpg)](docs/images/en/archive.jpg) | **Beta changes**<br>Compare revisions and open the affected character pages. Beta data is provisional; original comparisons may remain in English.<br><br>[![Beta revision comparisons](docs/images/en/beta.jpg)](docs/images/en/beta.jpg) |
 | **Team testing**<br>Choose a lineup and compare equipment, constellations and artifacts. Preset teams remain available as starting points.<br><br>[![Team testing workspace](docs/images/en/teams.jpg)](docs/images/en/teams.jpg) | **Acquire artifacts**<br>Read artifact cards from the game in English or Italian. Read-only mode is the default; automatic mode is optional, and saved readings let you resume later.<br><br>[![Artifact acquisition page](docs/images/en/scanner.jpg)](docs/images/en/scanner.jpg) |
 
 I started this project to bring together the tools I use to understand characters and experiment with teams, while keeping my configurations between sessions. **Genshin Lab is a personal project by PsyMus.**
@@ -52,7 +56,7 @@ Downloaded data is available offline. Initial downloads and updates require Inte
 
 ## Your inventory, across the whole team
 
-Browse imported artifacts with their icons, stats, level and owner. Level-zero and calculation-excluded pieces remain visible with the reason for their exclusion.
+Open **Inventory** from the top navigation, including on the home screen. Search by set, artifact or owner, and filter by slot and status. Browse imported artifacts with their icons, stats, level and owner. Level-zero and calculation-excluded pieces remain visible with the reason for their exclusion.
 
 Open **Team testing → Optimize with my artifacts** to search for a joint assignment for all four characters: each physical piece is used only once. Review the proposal and DPS before applying it to the local build. The search is heuristic; it does not change the game.
 
@@ -64,11 +68,11 @@ If a card cannot be verified, the scanner preserves the checkpoint without skipp
 
 ## Updates
 
-Open **Settings → Check for app updates** when you want to look for a new version. Choose **Download and restart**: once verified, the update installs and the app reopens automatically. If an older version leaves the app closed during updating, install the 2.9.5 package once over your existing installation; saved data is preserved. The app chooses your platform’s package and verifies its signature before installation.
+Open **Settings → Check for app updates** when you want to look for a new version. Choose **Download and restart**: once verified, the update installs and the app reopens automatically. If an older version leaves the app closed during updating, install the 2.9.6 package once over your existing installation; saved data is preserved. The app chooses your platform’s package and verifies its signature before installation.
 
 - No automatic online check at startup.
 - Builds, teams, inventory and settings are preserved.
-- App updates, game data and the character archive have separate update controls.
+- App updates, game data and the character archive have separate update controls. In Settings, expand **Manage components and catalog** for advanced controls and sources.
 
 ## Things to know
 

@@ -16,14 +16,14 @@ You only need one. `update.json` and `update.json.sig` are read by the app. GitH
 Place the AppImage in a writable folder you intend to keep. Allow it to run as a program through its file properties, then open it. Alternatively, in that folder:
 
 ```bash
-chmod +x Genshin-Lab-2.9.5-x86_64.AppImage
-./Genshin-Lab-2.9.5-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.6-x86_64.AppImage
+./Genshin-Lab-2.9.6-x86_64.AppImage
 ```
 
 If FUSE is unavailable, run the same file without downloading another tool:
 
 ```bash
-./Genshin-Lab-2.9.5-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.6-x86_64.AppImage --appimage-extract-and-run
 ```
 
 The app creates **GenshinLab-dati** next to the AppImage. Keep this folder: it contains your personal data. Move it along with the app if you change folders.
@@ -36,7 +36,7 @@ The installer has no Authenticode signature. Testing on native Windows remains p
 
 ## 2. Set up the sections you want
 
-The home screen has four destinations:
+The home screen has four destinations. The top navigation also opens characters, beta updates, team testing, acquisition and **Inventory** directly:
 
 ![Home](images/en/home.jpg)
 
@@ -44,11 +44,11 @@ The home screen has four destinations:
 
 **Team testing:** open **Team testing → Install and open team testing**. Download, verification, activation and opening the lab run automatically. No Settings detour or manual reload is needed. The original calculation components come from their source, not this repository. Updating the Yatta catalog is a separate action.
 
-Change language from the header and theme from Settings. Downloaded data remains available offline.
+Change language from the header and theme from **Settings → Appearance**. Settings separates app updates from data; **Manage components and catalog** holds advanced controls and sources. Downloaded data remains available offline.
 
 ## 3. Explore a character
 
-Search for a name, select release or beta data, and open the page. The sidebar scrolls to the chosen section without hiding the others.
+The archive’s search field is immediately visible: search for a name, select release or beta data, and open the page. The sidebar scrolls to the chosen section without hiding the others.
 
 ![Character archive](images/en/archive.jpg)
 
@@ -59,7 +59,9 @@ Search for a name, select release or beta data, and open the page. The sidebar s
 
 ## 4. Bring your artifacts into the app
 
-Open Genshin’s **Inventory → Artifacts** and select the item where you want to start. Then open **Acquire artifacts** in Genshin Lab.
+To browse previously imported artifacts, open **Inventory** from the top navigation. Search by set, artifact or owner and filter by slot and status. You can import an existing GOOD file without starting the scanner.
+
+To acquire new readings, open Genshin’s **Inventory → Artifacts** and select the item where you want to start. Then open **Acquire artifacts** in Genshin Lab.
 
 ![Artifact acquisition](images/en/scanner.jpg)
 
@@ -80,11 +82,13 @@ Open a laboratory or saved configuration from **Team testing**. Select a charact
 
 ![Team testing](images/en/teams.jpg)
 
+With **Build / edit team**, choose one of the four slots and search for the character to add. **Save** keeps the lineup; **Use this team** opens it in the laboratory. Saved teams are in their own expandable panel. The message below the gallery explains when a compatible calculation model is required.
+
 The inventory can search for equipment combinations for the selected character. Changes are applied only after you confirm. Searches over large inventories are heuristic and do not guarantee the global optimum; consider Energy Recharge requirements and the model’s rotation assumptions too.
 
 ## 6. Update without losing your work
 
-Open **Settings → Check for app updates** and follow the update flow. Let the app finish replacing the program. Data and archive updates have separate controls.
+Open **Settings → Check for app updates** and follow the update flow. Let the app finish replacing the program. For data, use **Data and components → Check for data updates**. Expand **Manage components and catalog** to install calculation formulas or update Yatta. The archive has its own refresh control: these are separate, manual operations.
 
 Keep your data folder. When sharing the app, send a release link rather than your personal inventory or configuration folders.
 

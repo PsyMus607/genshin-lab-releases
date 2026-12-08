@@ -7,7 +7,7 @@
   <p><a href="#scarica">Scarica</a> · <a href="#quattro-spazi-ununica-app">Scopri l’app</a> · <a href="docs/GUIDA.it.md">Guida rapida</a> · <a href="#aggiornamenti">Aggiornamenti</a></p>
 </div>
 
-![La home di Genshin Lab con le quattro sezioni](docs/images/home.jpg)
+![La home di Genshin Lab con la navigazione rapida](docs/images/home.jpg)
 
 ## Scarica
 
@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.5/Genshin-Lab-2.9.5-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.5/Genshin-Lab-2.9.5-x64-Setup.exe)** |
+| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.6/Genshin-Lab-2.9.6-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.6/Genshin-Lab-2.9.6-x64-Setup.exe)** |
 | Rendi il file eseguibile e aprilo. | Apri il file e segui l’installazione per il tuo utente. |
 
-[Novità della versione 2.9.5](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.5) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[Novità della versione 2.9.6](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.6) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Vedo anche update.json e update.json.sig: devo scaricarli?</summary>
@@ -27,11 +27,15 @@ No. Servono al controllo degli aggiornamenti e alla verifica della firma: li leg
 
 </details>
 
+## Novità della 2.9.6
+
+La navigazione in alto collega personaggi, novità beta, test squadre, acquisizione e **Inventario**. Nell’archivio la ricerca per nome è subito visibile; nell’inventario ricerca e filtri aiutano a trovare i pezzi salvati. I quattro slot della squadra indicano quale stai modificando, con salvataggio e utilizzo separati. Le Impostazioni raccolgono aspetto, aggiornamenti manuali e dati, lasciando i dettagli tecnici nelle sezioni espandibili.
+
 ## Quattro spazi, un’unica app
 
 | | |
 | :--- | :--- |
-| **Archivio personaggi**<br>Talenti, costellazioni, statistiche e materiali. Una scheda continua con l’illustrazione e lo sfondo del personaggio, colori legati all’elemento e valori consultabili per livello.<br><br>[![Archivio e sfondo di Furina](docs/images/archive.jpg)](docs/images/archive.jpg) | **Modifiche beta**<br>Confronta le revisioni e apri le schede dei personaggi interessati. I dati beta sono provvisori; i confronti originali possono essere in inglese.<br><br>[![Confronto delle modifiche beta](docs/images/beta.jpg)](docs/images/beta.jpg) |
+| **Archivio personaggi**<br>Talenti, costellazioni, statistiche e materiali. Una scheda continua con l’illustrazione e lo sfondo del personaggio, colori legati all’elemento e valori consultabili per livello.<br><br>[![Archivio e sfondo di Kamisato Ayaka](docs/images/archive.jpg)](docs/images/archive.jpg) | **Modifiche beta**<br>Confronta le revisioni e apri le schede dei personaggi interessati. I dati beta sono provvisori; i confronti originali possono essere in inglese.<br><br>[![Confronto delle modifiche beta](docs/images/beta.jpg)](docs/images/beta.jpg) |
 | **Test squadre**<br>Scegli una composizione, modifica armi, costellazioni e manufatti e confronta i risultati. Le squadre preimpostate restano disponibili come punto di partenza.<br><br>[![Il laboratorio delle squadre](docs/images/teams.jpg)](docs/images/teams.jpg) | **Acquisisci artefatti**<br>Leggi le schede dall’inventario del gioco in italiano o inglese. Sola lettura predefinita, modalità automatica selezionabile e letture salvate per riprendere il lavoro.<br><br>[![La pagina di acquisizione dei manufatti](docs/images/scanner.jpg)](docs/images/scanner.jpg) |
 
 Il progetto nasce per riunire strumenti che uso per conoscere i personaggi e provare le squadre, senza perdere le configurazioni tra una sessione e l’altra. **Genshin Lab è un progetto personale di PsyMus.**
@@ -52,7 +56,7 @@ Una volta scaricati, i dati locali sono consultabili offline. I download inizial
 
 ## Il tuo inventario, per tutta la squadra
 
-Sfoglia i manufatti importati con icone, statistiche, livello e proprietario. Anche i pezzi +0 o esclusi dal calcolo restano visibili, con il motivo dell’esclusione.
+Apri **Inventario** dalla barra in alto, anche dalla home. Cerca per set, pezzo o proprietario e filtra per slot e stato. Sfoglia i manufatti importati con icone, statistiche, livello e proprietario. Anche i pezzi +0 o esclusi dal calcolo restano visibili, con il motivo dell’esclusione.
 
 Da **Test squadre → Ottimizza con i miei manufatti** puoi cercare un’assegnazione congiunta per i quattro personaggi: ogni pezzo fisico viene usato una sola volta. Controlla la proposta e il DPS prima di applicarla alla build locale. La ricerca è euristica; il gioco non viene modificato.
 
@@ -68,7 +72,7 @@ Apri **Impostazioni → Controlla aggiornamenti dell’app** quando vuoi cercare
 
 - Nessun controllo online automatico all’avvio.
 - Build, squadre, inventario e impostazioni vengono conservati.
-- Dati del gioco, archivio e programma hanno controlli di aggiornamento distinti.
+- Dati del gioco, archivio e programma hanno controlli di aggiornamento distinti. Nelle Impostazioni, espandi **Gestisci componenti e catalogo** per i comandi e le fonti avanzate.
 
 ## Da sapere
 

@@ -16,14 +16,14 @@ Basta uno dei due. I file `update.json` e `update.json.sig` sono per l’app; gl
 Metti l’AppImage in una cartella scrivibile che vuoi conservare. Dalle proprietà del file consenti l’esecuzione, poi aprilo. In alternativa, dalla cartella del file:
 
 ```bash
-chmod +x Genshin-Lab-2.9.5-x86_64.AppImage
-./Genshin-Lab-2.9.5-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.6-x86_64.AppImage
+./Genshin-Lab-2.9.6-x86_64.AppImage
 ```
 
 Se manca FUSE, puoi avviare lo stesso file senza scaricare un altro programma:
 
 ```bash
-./Genshin-Lab-2.9.5-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.6-x86_64.AppImage --appimage-extract-and-run
 ```
 
 Accanto all’AppImage viene creata **GenshinLab-dati**. Conserva questa cartella: contiene i dati personali. Se sposti l’app, sposta anche la cartella dati.
@@ -36,7 +36,7 @@ L’installer non ha firma Authenticode. La verifica su Windows reale è ancora 
 
 ## 2. Attiva le parti che vuoi usare
 
-La home presenta quattro scelte:
+La home presenta quattro scelte. La barra in alto permette di passare direttamente a personaggi, novità beta, test squadre, acquisizione e **Inventario**:
 
 ![Home](images/home.jpg)
 
@@ -44,11 +44,11 @@ La home presenta quattro scelte:
 
 **Test squadre:** apri **Test squadre → Installa e apri Test squadre**. Attendi: download, verifica, attivazione e apertura del laboratorio avvengono automaticamente. Non serve aprire le Impostazioni o ricaricare a mano. I componenti si scaricano dal sito sorgente: non vengono distribuiti nel repository. L’aggiornamento del catalogo Yatta è un comando distinto.
 
-Puoi cambiare lingua dalla testata e tema dalle Impostazioni. I dati già scaricati sono disponibili anche offline.
+Puoi cambiare lingua dalla testata e tema da **Impostazioni → Aspetto**. Le Impostazioni separano aggiornamenti dell’app e dati; **Gestisci componenti e catalogo** raccoglie i comandi avanzati e le fonti. I dati già scaricati sono disponibili anche offline.
 
 ## 3. Esplora un personaggio
 
-Cerca un nome nell’Archivio, scegli stabile o beta e apri la scheda. La navigazione laterale scorre alla sezione scelta; non chiude le altre sezioni.
+Il campo di ricerca è subito visibile nell’Archivio: cerca un nome, scegli stabile o beta e apri la scheda. La navigazione laterale scorre alla sezione scelta; non chiude le altre sezioni.
 
 ![Archivio](images/archive.jpg)
 
@@ -59,7 +59,9 @@ Cerca un nome nell’Archivio, scegli stabile o beta e apri la scheda. La naviga
 
 ## 4. Porta i tuoi manufatti nell’app
 
-Apri Genshin su **Inventario → Manufatti** e seleziona il pezzo da cui vuoi partire. Poi entra in **Acquisisci artefatti**.
+Per consultare pezzi già importati, apri **Inventario** nella barra in alto. Cerca set, pezzo o proprietario e usa i filtri per slot e stato. Puoi importare un file GOOD già disponibile senza avviare lo scanner.
+
+Per acquisire nuove letture, apri Genshin su **Inventario → Manufatti** e seleziona il pezzo da cui vuoi partire. Poi entra in **Acquisisci artefatti**.
 
 ![Acquisizione](images/scanner.jpg)
 
@@ -80,11 +82,13 @@ In **Test squadre** apri un laboratorio o una configurazione salvata. Seleziona 
 
 ![Test squadre](images/teams.jpg)
 
+Con **Componi / modifica squadra**, scegli uno dei quattro slot e cerca il personaggio da inserire. **Salva** conserva la composizione; **Usa questa squadra** la apre nel laboratorio. Le squadre salvate sono nel pannello espandibile dedicato. Il messaggio sotto la galleria indica se il calcolo richiede un modello compatibile.
+
 Nell’inventario puoi cercare combinazioni per il personaggio selezionato. Le modifiche si applicano solo dopo la tua conferma. La ricerca su inventari grandi è euristica; non garantisce la migliore combinazione in assoluto. Confronta anche i vincoli di ricarica e le ipotesi della rotazione.
 
 ## 6. Aggiorna senza perdere il lavoro
 
-Apri **Impostazioni → Controlla aggiornamenti dell’app**. Segui la proposta di aggiornamento e lascia completare la sostituzione del programma. Per dati e archivio usa i rispettivi comandi: sono aggiornamenti distinti.
+Apri **Impostazioni → Controlla aggiornamenti dell’app**. Segui la proposta di aggiornamento e lascia completare la sostituzione del programma. Per i dati, usa **Dati e componenti → Controlla novità dei dati**. Espandi **Gestisci componenti e catalogo** per installare le formule o aggiornare Yatta. L’archivio conserva il proprio comando di aggiornamento: sono operazioni distinte e manuali.
 
 Non cancellare la cartella dati e non condividere la tua cartella inventario/configurazioni quando invii l’app a un amico: basta il collegamento alla release.
 
