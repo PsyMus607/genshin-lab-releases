@@ -16,14 +16,14 @@ Basta uno dei due. I file `update.json` e `update.json.sig` sono per l’app; gl
 Metti l’AppImage in una cartella scrivibile che vuoi conservare. Dalle proprietà del file consenti l’esecuzione, poi aprilo. In alternativa, dalla cartella del file:
 
 ```bash
-chmod +x Genshin-Lab-2.9.18-x86_64.AppImage
-./Genshin-Lab-2.9.18-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.19-x86_64.AppImage
+./Genshin-Lab-2.9.19-x86_64.AppImage
 ```
 
 Se manca FUSE, puoi avviare lo stesso file senza scaricare un altro programma:
 
 ```bash
-./Genshin-Lab-2.9.18-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.19-x86_64.AppImage --appimage-extract-and-run
 ```
 
 Accanto all’AppImage viene creata **GenshinLab-dati**. Conserva questa cartella: contiene i dati personali. Se sposti l’app, sposta anche la cartella dati.
@@ -94,6 +94,12 @@ Non cancellare la cartella dati e non condividere la tua cartella inventario/con
 
 <!-- CURRENT-GUIDANCE:START -->
 ## Consigli per la versione attuale
+
+### Un grafico a tema del personaggio
+
+Il ritratto, i colori dell’elemento e un richiamo tenue alla splash art identificano il personaggio selezionato. La linea continua mostra la tua build; quella dorata tratteggiata mostra la media top 1% Akasha della categoria selezionata.
+
+Passa su PS, ATT, DEF, maestria, ricarica o critici: il riquadro mostra **La tua build / Media top 1% Akasha / Differenza**. Le differenze di ricarica e critici sono in punti percentuali. Puoi anche selezionare un asse o raggiungerlo con Tab e Invio; Esc chiude il dettaglio. I valori cambiano con personaggio e categoria, senza modificare la build. Un riferimento zero resta N/A nel grafico, ma i valori numerici sono leggibili nel dettaglio.
 
 ### Confronta la build
 

@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.18/Genshin-Lab-2.9.18-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.18/Genshin-Lab-2.9.18-x64-Setup.exe)** |
+| **[Download AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.19/Genshin-Lab-2.9.19-x86_64.AppImage)** | **[Download .exe installer](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.19/Genshin-Lab-2.9.19-x64-Setup.exe)** |
 | Make the file executable, then open it. | Open the file and follow the per-user installation. |
 
-[What’s new in 2.9.18](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.18) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[What’s new in 2.9.19](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.19) · [All releases](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Do I also need update.json and update.json.sig?</summary>
@@ -27,13 +27,13 @@ No. The app reads these files to check for updates and verify the signature. You
 
 </details>
 
-## New in 2.9.18
+## New in 2.9.19
 
-**Radar, stats and Akasha comparison, without artifact replacement advice.**
+**A character-themed radar with exact values on hover.**
 
-- Removed first-piece recommendations, replacement priorities and future farming examples.
-- The top 1% radar, stat differences and five equipped artifact cards remain.
-- Review no longer starts the theoretical artifact search; inventory and optimizer remain available.
+- Element colors, portrait and subtle splash artwork follow the selected character.
+- Hover any of the seven axes to read your build value, the Akasha top 1% mean and the difference.
+- Details also support keyboard focus and axis selection; replacement advice remains removed.
 
 ## Four sections, one app
 
@@ -86,9 +86,9 @@ Open **Settings → Check for app updates** when you want to look for a new vers
 
 <!-- BUILD-TOOLS:START -->
 ## Compare your build stats
-**Review build** combines your stats, differences and an Akasha top 1% radar on one page. Five cards show current artifacts without replacement advice.
+**Review build** combines your stats, differences and an Akasha top 1% radar on one page. The radar follows the character’s colors and artwork. Hover an axis to read exact values and reference differences. Five cards show current artifacts without replacement advice.
 
-![Build comparison](docs/images/comparison-en.jpg)
+![Build comparison](docs/images/radar-en.jpg)
 
 Source and conditions remain available. **Find in game** helps locate pieces using artwork, set and stats.
 
@@ -105,7 +105,7 @@ Source and conditions remain available. **Find in game** helps locate pieces usi
 - **Teams and artifacts:** each team keeps its own build. **Optimize with my artifacts** compares sets, scaling and useful 2+2 alternatives without assigning one piece twice inside a team. **Recalculate from scratch** removes preference for the previous proposal; review protection filters and Energy Recharge before applying.
 - **Compatibility:** use **Borderless window** on Windows. Linux capture currently uses **X11/XWayland**. The scanner reads English and Italian. Adding catalog data or a character does not automatically add a DPS model.
 - **Locate an artifact:** click **Find in game** beside a proposed item or an inventory card. Filter the game by set and slot, then match the main stat and substats. Owner and lock state help distinguish identical copies.
-- **Build review:** use **Review build** for stats, differences and a radar comparison with the Akasha top 1% mean. Five cards show your current artifacts without replacement advice. The separate optimizer remains available.
+- **Build radar:** open **Review build** and hover an axis or its label to see your value, the top 1% mean and the difference. You can also use Tab, Enter or tap an axis; Escape dismisses the detail. The theme follows the selected character.
 <!-- USAGE-TIPS:END -->
 
 ## Things to know

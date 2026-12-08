@@ -16,14 +16,14 @@ You only need one. `update.json` and `update.json.sig` are read by the app. GitH
 Place the AppImage in a writable folder you intend to keep. Allow it to run as a program through its file properties, then open it. Alternatively, in that folder:
 
 ```bash
-chmod +x Genshin-Lab-2.9.18-x86_64.AppImage
-./Genshin-Lab-2.9.18-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.19-x86_64.AppImage
+./Genshin-Lab-2.9.19-x86_64.AppImage
 ```
 
 If FUSE is unavailable, run the same file without downloading another tool:
 
 ```bash
-./Genshin-Lab-2.9.18-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.19-x86_64.AppImage --appimage-extract-and-run
 ```
 
 The app creates **GenshinLab-dati** next to the AppImage. Keep this folder: it contains your personal data. Move it along with the app if you change folders.
@@ -94,6 +94,12 @@ Keep your data folder. When sharing the app, send a release link rather than you
 
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
+
+### A character-themed radar
+
+The portrait, element colors and subtle splash artwork identify the selected character. The solid line shows your build; the dashed gold line shows the selected Akasha category top 1% mean.
+
+Hover HP, ATK, DEF, Mastery, ER or CRIT: the detail shows **Your build / Akasha top 1% mean / Difference**. ER and CRIT differences use percentage points. You can also select an axis or reach it with Tab and Enter; Escape dismisses the detail. Values follow character and category changes without changing the build. A zero reference remains N/A in the radar, while raw values stay readable in the detail.
 
 ### Compare your build
 
