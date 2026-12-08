@@ -113,7 +113,7 @@ La modalità predefinita è **Solo lettura**. Per l’automatica, controlla l’
 
 Apri la squadra desiderata e scegli **Ottimizza con i miei manufatti**. La ricerca considera set, scaling e alternative 2+2; ogni artefatto fisico può comparire una sola volta nella stessa squadra. Può essere riutilizzato in squadre alternative, ciascuna con la propria build.
 
-**Ricalcola da zero** cerca una proposta senza favorire la precedente assegnazione. Controlla **Escludi pezzi bloccati**, **Escludi tutti i pezzi equipaggiati** e i vincoli di ricarica: filtri molto restrittivi possono lasciare pochi candidati. Togliere una protezione permette un confronto teorico; verifica gli equipaggiamenti nel gioco prima di applicare. La proposta cambia la build locale solo dopo la tua conferma; non equipaggia oggetti nel gioco.
+**Ricalcola da zero** cerca una proposta senza favorire la precedente assegnazione. Controlla **Escludi pezzi bloccati**, **Escludi equipaggiati fuori squadra o con proprietario non verificato** e i vincoli di ricarica: filtri molto restrittivi possono lasciare pochi candidati. Togliere una protezione permette un confronto teorico; verifica gli equipaggiamenti nel gioco prima di applicare. La proposta cambia la build locale solo dopo la tua conferma; non equipaggia oggetti nel gioco.
 
 ### Mantieni aggiornati programma e dati
 
