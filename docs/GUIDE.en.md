@@ -16,14 +16,14 @@ You only need one. `update.json` and `update.json.sig` are read by the app. GitH
 Place the AppImage in a writable folder you intend to keep. Allow it to run as a program through its file properties, then open it. Alternatively, in that folder:
 
 ```bash
-chmod +x Genshin-Lab-2.9.15-x86_64.AppImage
-./Genshin-Lab-2.9.15-x86_64.AppImage
+chmod +x Genshin-Lab-2.9.16-x86_64.AppImage
+./Genshin-Lab-2.9.16-x86_64.AppImage
 ```
 
 If FUSE is unavailable, run the same file without downloading another tool:
 
 ```bash
-./Genshin-Lab-2.9.15-x86_64.AppImage --appimage-extract-and-run
+./Genshin-Lab-2.9.16-x86_64.AppImage --appimage-extract-and-run
 ```
 
 The app creates **GenshinLab-dati** next to the AppImage. Keep this folder: it contains your personal data. Move it along with the app if you change folders.
@@ -95,23 +95,15 @@ Keep your data folder. When sharing the app, send a release link rather than you
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
 
-### The new build review page
+### Understand what to improve
 
-In **Team testing**, click **Review build**. It opens a dedicated local page rather than the optimizer dialog. Select one of the four portraits to see that character, weapon, standing stats and five actual artifacts. **What to improve** bars show theoretical team DPS gained from one roll, not a build score. The artifact suggested for comparison first has the lowest measured substat contribution; this does not prove it is useless, because unmodeled healing and energy recovery are excluded.
+**Team testing → Review build** puts everything on one page. Select a character: the app finds an Akasha category with the same character, weapon and refinement and shows **You / Ref. / Difference**. A reference is requested when you open review, not at app startup. Data is cached for 24 hours; source, date and conditions are visible. Team, constellations and rotation may differ: an average is not a mandatory target. **Reference category and conditions** lets you select another compatible comparison.
 
-The **Akasha comparison** tab keeps the same character and loads compatible reference data on request. **Back to team** closes the review without applying anything. With manual stats, stored artifacts are not presented as the source of those stats; unavailable comparisons are explicitly excluded. The page adapts to the window and has a single scrolling surface.
+**The first piece to look for** connects the analysis to your equipment: it shows slot, set, substats to seek and their current values. Each of the five cards has its own priority and guidance. A secondary identical to the main stat is never requested. Priorities estimate improvement opportunities from relevant substats, weighted by the model and normalized against the legal options for each main stat and rarity. They are not a personal Akasha rank or a global optimum proof. When no compatible category exists, character-profile guidance remains available without fabricated averages.
 
-### Compare your build with Akasha
+An above-average stat is not automatically better, nor is a below-average stat automatically insufficient. Average ER does not establish energy needed each rotation. Preserve set bonuses: any off-set freedom assumes the other four pieces stay unchanged. Review one piece at a time. Nothing is equipped in game or applied to your build without confirmation.
 
-Open **Review build → Akasha comparison**, select a character, category and conditions, then click **Load reference**. Only categories with the same character, weapon and refinement are offered. Expand the conditions to read Akasha’s reference team, constellations and rotation, which may differ from yours. This comparison does not assign a personal rank or change DPS or rotation. The top 1% average is a statistical reference, not a mandatory target. Average ER does not establish the energy required for every rotation. Requests happen only when opening the comparison and loading a reference; local copies last 24 hours. If the source is unavailable, the previous copy is labeled with its original date. No UID, inventory or personal stats are uploaded to Akasha.
-
-In build analysis, **Your five artifacts** measures team damage with each piece’s substats virtually removed, keeping its main stat and set. A low contribution invites inspection; it does not prove a piece is useless, because this measure does not assess energy or healing.
-
-### Review build priorities
-
-**Review current build** analyzes the open configuration. After search, **Proposal analysis · not applied** refers to the proposed artifacts, not the current build. Recommendations check scaling, main stats and sets from the active model and measure expected team damage gains for a theoretical stat increment. They do not invent ATK requirements for an EM- or HP-scaling role. These are not universal thresholds and do not prove that the inventory contains such an upgrade. Roll comparisons are unavailable with manually entered total stats.
-
-**Energy Recharge: requirement unverified** reflects an actual calculation limit: burst cost and panel ER alone cannot establish burst availability every rotation. Verify it in game; particles and energy recovery are not fully simulated.
+With manually entered totals, stored pieces are not presented as the source of those stats. Without actual pieces, the app asks you to apply or import a build before identifying which artifact to improve. **Back to team** preserves configuration and rotation.
 
 ### Find an artifact in game
 

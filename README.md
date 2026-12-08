@@ -15,10 +15,10 @@
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.15/Genshin-Lab-2.9.15-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.15/Genshin-Lab-2.9.15-x64-Setup.exe)** |
+| **[Scarica AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.16/Genshin-Lab-2.9.16-x86_64.AppImage)** | **[Scarica installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.9.16/Genshin-Lab-2.9.16-x64-Setup.exe)** |
 | Rendi il file eseguibile e aprilo. | Apri il file e segui l’installazione per il tuo utente. |
 
-[Novità della versione 2.9.15](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.15) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
+[Novità della versione 2.9.16](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.9.16) · [Tutte le versioni](https://github.com/PsyMus607/genshin-lab-releases/releases)
 
 <details>
 <summary>Vedo anche update.json e update.json.sig: devo scaricarli?</summary>
@@ -27,13 +27,13 @@ No. Servono al controllo degli aggiornamenti e alla verifica della firma: li leg
 
 </details>
 
-## Novità della 2.9.15
+## Novità della 2.9.16
 
-**Una pagina dedicata alla build, con splash art, manufatti e priorità chiare.**
+**Confronto Akasha e consigli sui pezzi, nella stessa pagina della build.**
 
-- Analizza un personaggio alla volta: splash centrata, arma, statistiche e cinque manufatti illustrati.
-- Leggi le priorità con barre e confronta i riferimenti Akasha in una scheda separata della stessa pagina.
-- Interfaccia italiana e inglese, avvisi chiari per statistiche manuali ed errori di calcolo.
+- Vedi valori tuoi, media di riferimento e differenza senza aprire una seconda scheda.
+- Individua il primo pezzo da cercare: secondarie precise, principale da conservare e bonus del set.
+- Il riferimento si carica quando apri l’analisi; niente percentuali astratte di DPS come consiglio principale.
 
 ## Quattro spazi, un’unica app
 
@@ -85,13 +85,13 @@ Apri **Impostazioni → Controlla aggiornamenti dell’app** quando vuoi cercare
 - Dati del gioco, archivio e programma hanno controlli di aggiornamento distinti. Nelle Impostazioni, espandi **Gestisci componenti e catalogo** per i comandi e le fonti avanzate.
 
 <!-- BUILD-TOOLS:START -->
-## La tua build, un personaggio alla volta
+## Capisci cosa cercare nei tuoi manufatti
 
-Premi **Valuta la build** nella pagina della squadra: splash art, arma, statistiche e cinque manufatti sono riuniti in una pagina dedicata. Leggi le priorità con le barre **Su cosa puntare**, oppure apri **Confronto Akasha**. Torna alla squadra senza cambiare la build.
+**Valuta la build** riunisce valori tuoi, media Akasha e differenze nella stessa pagina. **Il primo pezzo da cercare** indica slot, set e secondarie utili, senza confondere le differenze di statistiche con un aumento del DPS. Le cinque carte mostrano le priorità dei pezzi.
 
-![Build review it](docs/images/review-it.jpg)
+![Actionable build guidance it](docs/images/guidance-it.jpg)
 
-Le barre sono guadagni teorici del modello, non voti o classifiche personali. La ricarica necessaria non è certificata.
+I valori dell’esempio sono dimostrativi. Le medie Akasha non sono requisiti obbligatori; la priorità dei pezzi è una stima del modello. Fonte e condizioni restano consultabili.
 
 **Trovalo nel gioco** conserva icona, set, principale, secondarie e proprietario per ritrovare i pezzi.
 
@@ -107,9 +107,8 @@ Le barre sono guadagni teorici del modello, non voti o classifiche personali. La
 - **Prove e pause:** **Solo lettura** lascia a te la selezione; **Automatica** invia clic e scorrimento. **Ctrl+Maiusc+X** interrompe; **Scarta letture correnti** cancella soltanto la prova. Una pausa per scorrimento o lettura non confermata non significa che l’inventario sia finito.
 - **Squadre e manufatti:** ogni squadra mantiene la propria build. **Ottimizza con i miei manufatti** confronta set, scaling e alternative 2+2, senza duplicare un pezzo dentro la squadra. **Ricalcola da zero** toglie la preferenza per la precedente proposta; controlla filtri di protezione e ricarica prima di applicare.
 - **Compatibilità:** su Windows usa **Finestra senza bordi**; su Linux la cattura attuale usa **X11/XWayland**. Lo scanner legge italiano e inglese. Aggiungere dati o un personaggio al catalogo non aggiunge automaticamente un modello DPS.
-- **Analisi build:** in Test squadre premi **Valuta la build**; dopo la ricerca trovi anche l’analisi della proposta non applicata. Il guadagno per statistica è teorico e dipende dalla rotazione. La ricarica sufficiente non è certificata: il motore non simula interamente il recupero energia.
 - **Ritrova il pezzo:** premi **Trovalo nel gioco** accanto a un manufatto proposto o nell’inventario. Restringi il set e lo slot nel gioco, poi confronta principale e secondarie. Proprietario e lucchetto aiutano a distinguere copie identiche.
-- **Akasha:** usa **Confronto Akasha** per una media reale compatibile con personaggio, arma e raffinamento. Verifica le condizioni: non è un ranking personale e la ricarica media non è un requisito energetico.
+- **Analisi build:** premi **Valuta la build**. Confronto Akasha, differenze e primo pezzo da cercare sono nella stessa pagina. Le priorità rispettano scaling, principali e bonus del set; la media di ricarica non è un requisito per ultare.
 <!-- USAGE-TIPS:END -->
 
 ## Da sapere
