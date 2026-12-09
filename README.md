@@ -13,17 +13,17 @@ Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.16/Genshin-Lab-2.10.16-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.16/Genshin-Lab-2.10.16-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.17/Genshin-Lab-2.10.17-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.17/Genshin-Lab-2.10.17-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.16
+## Novità della 2.10.17
 
-**Test squadre ha un’intestazione ordinata, finestre accessibili e traduzioni applicate prima di mostrare la build.**
+**Le finestre del calcolatore usano lo spazio dopo la barra laterale, compreso il selettore dei team.**
 
-- «Salva build» e gli editor rispettano lo spazio della barra laterale.
-- Titolo in alto, comandi nella pagina e «Torna ai team» apre la selezione iniziale.
-- Tradotto il team Mona; eliminato il ritardo di traduzione nei testi dinamici.
+- Regola condivisa per selezione team, versione, 2+2, roll, ottimizzatore e finestre native.
+- Colonne dei gruppi adattate allo spazio disponibile, senza passare sotto la navigazione.
+- Tooltip e anteprime di armi e set vengono riposizionati entro l’area del contenuto.
 
 ## Sei sezioni
 
@@ -66,6 +66,7 @@ Scegli liberamente i personaggi in evidenza. Le skin si consultano e si selezion
 <!-- USAGE-TIPS:START -->
 ## Impostazioni e consigli utili
 
+- **Spazio delle finestre:** la barra laterale è esclusa dall’area utilizzabile. I selettori del calcolatore e le finestre native si adattano alla barra aperta o ridotta; i gruppi dei team passano su più righe quando lo spazio diminuisce.
 - **Test squadre:** il titolo è nella barra superiore; Salva build, Apri build, Esporta report e Ottimizza personaggio sono sotto, direttamente nella pagina. «Torna ai team» riapre la selezione iniziale. «I miei manufatti» non è più duplicato nella barra dei comandi.
 - **Classifica personale:** in Test squadre apri un calcolatore e premi Salva in classifica. Dai un nome al risultato. «Classifica dei miei team» mostra la lista ordinabile per DPS o danno totale, con durata e quattro membri. Le voci restano locali e non vengono modificate cambiando la build corrente.
 - **Versione consigliata:** usa 2.10.14 o successiva per il nuovo comando Disinstalla. La revisione ha aggiunto il rifiuto di cartelle reindirizzate nel percorso dei dati e nel disinstallatore nativo, prima di qualsiasi rimozione.

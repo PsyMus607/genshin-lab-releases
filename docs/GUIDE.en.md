@@ -5,6 +5,8 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
 
+**Dialog space:** the sidebar is excluded from the usable content area. Calculator pickers and native dialogs adapt to expanded or collapsed navigation; team groups wrap when space is limited.
+
 **Team testing:** the title is in the top band; Save build, Load build, Export report and Optimize character sit below, directly in the page. Back to teams opens the initial selection. My artifacts is no longer duplicated in the command bar.
 
 ### Your personal team ranking

@@ -13,17 +13,17 @@ Explore characters and weapons, follow beta changes, compare teams and make your
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.16/Genshin-Lab-2.10.16-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.16/Genshin-Lab-2.10.16-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.17/Genshin-Lab-2.10.17-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.17/Genshin-Lab-2.10.17-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.16
+## New in 2.10.17
 
-**Team testing now has an ordered header, unobstructed dialogs and translations applied before the build appears.**
+**Calculator dialogs use the area after the sidebar, including the team picker.**
 
-- Save build and local editors reserve the sidebar’s space.
-- Title at the top, commands in the page and Back to teams opens the starting selection.
-- Localized the Mona team label and removed delayed translation of dynamic text.
+- Shared bounds for team, version, 2+2, roll, optimizer and native dialogs.
+- Group columns adapt to the available content width, reserving navigation space.
+- Tooltips and weapon/set previews are repositioned inside the content area.
 
 ## Six sections
 
@@ -66,6 +66,7 @@ Choose your featured characters freely. Browse and preview outfits in the Dressi
 <!-- USAGE-TIPS:START -->
 ## Useful settings and tips
 
+- **Dialog space:** the sidebar is excluded from the usable content area. Calculator pickers and native dialogs adapt to expanded or collapsed navigation; team groups wrap when space is limited.
 - **Team testing:** the title is in the top band; Save build, Load build, Export report and Optimize character sit below, directly in the page. Back to teams opens the initial selection. My artifacts is no longer duplicated in the command bar.
 - **Personal ranking:** open a calculator in Team testing and press Save to ranking. Name the result. “My team ranking” lists four members, rotation duration and both metrics, sortable by DPS or total damage. Entries stay local and do not change when you edit the current build.
 - **Recommended version:** use 2.10.14 or newer for the new Uninstall command. Review added rejection of redirected data paths and native-uninstaller directories before removal.
