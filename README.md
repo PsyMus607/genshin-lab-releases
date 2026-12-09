@@ -5,7 +5,7 @@
 <p><a href="README.md">Italiano</a> · <a href="README.en.md">English</a></p>
 </div>
 
-Esplora i personaggi, segui le novità beta, confronta squadre e usa i tuoi manufatti: tutto in un’app locale.
+Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi manufatti: tutto in un’app locale.
 
 ![Genshin Lab](docs/images/home.jpg)
 
@@ -13,25 +13,31 @@ Esplora i personaggi, segui le novità beta, confronta squadre e usa i tuoi manu
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.1/Genshin-Lab-2.10.1-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.1/Genshin-Lab-2.10.1-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.2/Genshin-Lab-2.10.2-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.2/Genshin-Lab-2.10.2-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.1
+## Novità della 2.10.2
 
-**Scanner corretto sui manufatti «New» e navigazione più diretta.**
+**Armi offline, navigazione coerente e aggiornamenti dati annullabili.**
 
-- Lo scanner riconosce il bordo coperto dalla targhetta New; diagnostica con immagine della griglia e controlli sulle selezioni ambigue.
-- Personaggi in evidenza personalizzabili e accesso diretto dalla home alle schede e ai confronti beta.
-- Lingua solo nelle Impostazioni, ritorno alla home più chiaro e anteprima degli abiti nella sezione Camerino.
+- Barra laterale adattabile, filtri a icone e nuovo archivio armi con schede e ordinamenti.
+- Archivio, catalogo e componenti mostrano avanzamento bloccante; Annulla attende la pulizia dei nuovi file temporanei.
+- Scanner corretto sulle secondarie inattive a capo; squadre d’esempio, salvataggi, esportazioni e navigazione più chiari.
 
-## Cinque sezioni
+## Sei sezioni
 
-**Personaggi · Novità beta · Test squadre · Acquisisci · Inventario.** Scegli da dove partire dalla home.
+**Personaggi · Armi · Novità beta · Test squadre · Acquisisci · Inventario.** Passa da una sezione all’altra dalla barra laterale, adattabile allo schermo.
 
 | Archivio personaggi | Novità beta |
 | :---: | :---: |
 | ![Archive](docs/images/archive.jpg) | ![Beta](docs/images/beta.jpg) |
+
+### Archivio armi
+
+Cerca e filtra per tipo e rarità; consulta statistiche, affinamenti e materiali disponibili. Le date sconosciute restano dichiarate.
+
+![Armi](docs/images/weapons-it.jpg)
 
 | Test squadre | Acquisisci manufatti |
 | :---: | :---: |
@@ -60,15 +66,16 @@ Scegli liberamente i personaggi in evidenza. Le skin si consultano e si selezion
 <!-- USAGE-TIPS:START -->
 ## Impostazioni e consigli utili
 
-- **Lingua:** si cambia soltanto in Impostazioni → Aspetto → Lingua.
-- **Home:** seleziona uno dei tre ritratti, poi Scegli personaggio per sostituirlo. La scelta resta salvata.
-- **Aspetto:** Impostazioni → Tema: Scuro, Chiaro o Sistema.
-- **Carattere dell’app:** Outfit, Fraunces o Space Grotesk. Si applica a tutte le sezioni e resta salvato.
-- **Animazioni della home:** Attive, Ridotte o Segui il sistema. Le modalità ridotte limitano i movimenti.
-- **Scorrimento:** usa rotellina o touchpad. Le barre sono nascoste; l’inventario carica altri pezzi automaticamente quando scendi.
-- **Archivio:** combina elemento, arma e rarità con l’ordine per nome, data di uscita o rarità. Aggiorna archivio conserva i download già presenti.
-- **Aggiornamenti:** Impostazioni → Controlla aggiornamenti dell’app. Dati e componenti hanno comandi separati; nessun controllo obbligatorio a ogni avvio.
-- **Camerino:** la selezione cambia soltanto l’anteprima nella sezione Abiti, senza modificare la splash art superiore.
+- **Navigazione:** usa la barra laterale; riducila con il pulsante menu. Home torna alla schermata iniziale, Indietro ripristina la vista precedente.
+- **Impostazioni:** il pulsante resta in alto a destra. Chiudendole torni alla stessa scheda, con filtri e scorrimento conservati. La lingua si cambia soltanto qui.
+- **Armi:** cerca nome o ID, filtra con le icone del tipo e la rarità. Aggiorna archivio scarica i dati; la consultazione delle schede salvate resta offline.
+- **Date:** ordina per uscita crescente/decrescente solo dove la fonte fornisce una data. Le armi senza data restano in fondo; non si ricavano date dall’ID.
+- **Aggiornamenti dati:** la finestra blocca gli altri comandi fino al termine. Annulla attende l’arresto e la pulizia dei nuovi file temporanei; i dati precedenti rimangono conservati.
+- **Test squadre:** il normale laboratorio ripristina la configurazione salvata. Le squadre di esempio sono prove temporanee: usa Salva build per conservarne una variante.
+- **Esportazioni:** nell’app desktop i file vengono salvati nella cartella esportazioni dell’app; controlla il percorso indicato al termine.
+- **Aspetto:** Tema, Carattere dell’app e Animazioni della home si regolano nelle Impostazioni e restano salvati.
+- **Scanner:** una secondaria con indicatore non attivata, anche sulla riga successiva, resta esclusa dalle statistiche attive. Valori mancanti o ambigui fermano la lettura.
+- **Versione dell’app:** Impostazioni → Controlla aggiornamenti dell’app. Programma, archivio e componenti hanno comandi distinti.
 <!-- USAGE-TIPS:END -->
 
 ## Da dove iniziare

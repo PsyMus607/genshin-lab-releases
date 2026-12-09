@@ -5,7 +5,7 @@
 <p><a href="README.md">Italiano</a> · <a href="README.en.md">English</a></p>
 </div>
 
-Explore characters, follow beta changes, compare teams and make your artifact inventory useful — in one local app.
+Explore characters and weapons, follow beta changes, compare teams and make your artifact inventory useful — in one local app.
 
 ![Genshin Lab](docs/images/en/home.jpg)
 
@@ -13,25 +13,31 @@ Explore characters, follow beta changes, compare teams and make your artifact in
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.1/Genshin-Lab-2.10.1-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.1/Genshin-Lab-2.10.1-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.2/Genshin-Lab-2.10.2-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.2/Genshin-Lab-2.10.2-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.1
+## New in 2.10.2
 
-**Fixed selection of “New” artifacts and more direct navigation.**
+**Offline weapons, consistent navigation and cancellable data updates.**
 
-- The scanner recognizes borders overlapped by New labels; diagnostics include the grid image while ambiguous selections remain rejected.
-- Customizable featured characters and direct home links to character profiles and beta comparisons.
-- Language selection lives in Settings; clearer home navigation and outfit previews inside the Dressing room.
+- Responsive sidebar, icon filters and a new weapon archive with details and sorting.
+- Archive, catalog and component updates show blocking progress; Cancel waits for new temporary files to be cleaned up.
+- Fixed wrapped inactive substats in the scanner; clearer sample teams, saved setups, exports and navigation.
 
-## Five sections
+## Six sections
 
-**Characters · Beta updates · Team testing · Acquire · Inventory.** Choose where to start from home.
+**Characters · Weapons · Beta updates · Team testing · Acquire · Inventory.** Switch sections using the responsive sidebar.
 
 | Character archive | Beta updates |
 | :---: | :---: |
 | ![Archive](docs/images/en/archive.jpg) | ![Beta](docs/images/en/beta.jpg) |
+
+### Weapon archive
+
+Search and filter by type and rarity; inspect available stats, refinements and materials. Missing release dates remain explicit.
+
+![Weapons](docs/images/weapons-en.jpg)
 
 | Team testing | Acquire artifacts |
 | :---: | :---: |
@@ -60,15 +66,16 @@ Choose your featured characters freely. Browse and preview outfits in the Dressi
 <!-- USAGE-TIPS:START -->
 ## Useful settings and tips
 
-- **Language:** change it only in Settings → Appearance → Language.
-- **Home:** select one of the three portraits, then Choose character to replace it. Your choice is saved.
-- **Appearance:** Settings → Theme: Dark, Light or System.
-- **Application font:** Outfit, Fraunces or Space Grotesk. Applies throughout the app and stays saved.
-- **Home animations:** Active, Reduced or Follow system. Reduced modes limit movement.
-- **Scrolling:** use the wheel or touchpad. Scrollbars are hidden; the inventory automatically loads more items as you scroll down.
-- **Archive:** combine element, weapon and rarity filters with name, release-date or rarity sorting. Refresh archive reuses existing downloads.
-- **Updates:** Settings → Check for app updates. Data and components have separate controls; no mandatory startup checks.
-- **Dressing room:** selecting an outfit changes its preview in that section, without changing the main splash artwork.
+- **Navigation:** use the sidebar and collapse it with the menu button. Home opens the starting screen; Back restores the previous view.
+- **Settings:** the button stays at the top right. Closing Settings returns to the same details, filters and scroll position. Change language only here.
+- **Weapons:** search by name or ID, then filter with weapon-type icons and rarity. Refresh archive downloads data; saved weapon details remain available offline.
+- **Dates:** sort oldest/newest only where the source provides a release date. Undated weapons stay at the end; dates are never inferred from IDs.
+- **Data updates:** the progress window blocks other controls until the operation ends. Cancel waits for the worker and new temporary files to be cleaned up; previous data is retained.
+- **Team testing:** opening the normal lab restores your saved setup. Sample teams are temporary trials: use Save build to retain a variant.
+- **Exports:** in the desktop app, files are saved in the app’s export folder; check the path displayed when the export finishes.
+- **Appearance:** Theme, Application font and Home animations are available in Settings and remain saved.
+- **Scanner:** a substat marked unactivated, including a marker wrapped onto the next line, stays excluded from active stats. Missing or ambiguous values stop the reading.
+- **App version:** Settings → Check for app updates. The program, archive and calculation components have separate controls.
 <!-- USAGE-TIPS:END -->
 
 ## Get started
