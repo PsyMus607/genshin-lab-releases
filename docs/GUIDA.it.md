@@ -5,6 +5,8 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Consigli per la versione attuale
 
+Questa versione corregge l’aggiornamento armi quando la scheda italiana restituisce un nome o altro testo vuoto. Il recupero usa esclusivamente la scheda inglese dello stesso ramo, ID e hash dei contenuti; i testi italiani presenti restano invariati. Windows e Linux includono lo stesso codice di lettura.
+
 ### Cataloghi a sei colonne
 
 Nella vista desktop, **Personaggi** e **Armi** mostrano sei schede per riga sia in alto sia dopo lo scorrimento. I filtri passano a sinistra e le schede si restringono per lasciare loro spazio. Su schermi piccoli il numero di colonne si adatta.

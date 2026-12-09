@@ -13,17 +13,17 @@ Explore characters and weapons, follow beta changes, compare teams and make your
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.10/Genshin-Lab-2.10.10-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.10/Genshin-Lab-2.10.10-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.11/Genshin-Lab-2.10.11-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.11/Genshin-Lab-2.10.11-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.10
+## New in 2.10.11
 
-**Characters and weapons keep six cards per desktop row, including while scrolling.**
+**Fixed the “Invalid weapon details 11506” archive update failure on Windows and Linux.**
 
-- Full-width catalogs with consistent side margins and filters on the left while scrolling.
-- New 1 ★–5 ★ buttons below weapon types, synchronized with the rarity selector.
-- Cards become more compact beside the filter rail; small screens retain a responsive layout.
+- Missing Italian source text is recovered from the verified English record for the same ID and content revision.
+- No weapons are skipped: details, stats and materials stay attached to their correct record.
+- Archive updates remain atomic: cancellations and errors preserve the previous data.
 
 ## Six sections
 
@@ -66,6 +66,7 @@ Choose your featured characters freely. Browse and preview outfits in the Dressi
 <!-- USAGE-TIPS:START -->
 ## Useful settings and tips
 
+- **Weapon archive:** when an Italian source translation is absent, the verified English source text for the same weapon is used. Translations, stats, dates and refinements are never invented. This applies to every ID, not only 11506.
 - **Navigation:** Home is in the sidebar. Screens no longer repeat an inline Home button; Back appears only in character and weapon details and restores the previous view.
 - **Settings:** use the button at the bottom left, inside the sidebar; the compact sidebar retains its icon and tooltip. Closing Settings restores the same screen, filters and scroll position. Change language only here.
 - **Weapons:** search by name or ID and filter by type and rarity. Details include selectable R1–R5 passives, materials and story where provided by the source. Missing data is identified.

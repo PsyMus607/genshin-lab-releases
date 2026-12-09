@@ -5,6 +5,8 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
 
+This version fixes weapon refreshes when the Italian record returns an empty name or other localized text. Recovery uses only the English record from the same branch, ID and content hash; existing Italian text stays unchanged. Windows and Linux ship the same reader.
+
 ### Six-column catalogs
 
 On desktop, **Characters** and **Weapons** show six cards per row both at the top and after scrolling. Filters move to the left and cards become narrower to make room. Smaller screens retain a responsive column count.

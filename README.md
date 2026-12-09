@@ -13,17 +13,17 @@ Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.10/Genshin-Lab-2.10.10-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.10/Genshin-Lab-2.10.10-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.11/Genshin-Lab-2.10.11-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.11/Genshin-Lab-2.10.11-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.10
+## Novità della 2.10.11
 
-**Personaggi e armi mantengono sei schede per riga sul desktop, anche scorrendo.**
+**Corretto il blocco «Invalid weapon details 11506» durante l’aggiornamento dell’archivio su Windows e Linux.**
 
-- Cataloghi a tutta larghezza con margini laterali costanti e filtri a sinistra durante lo scorrimento.
-- Nuovi pulsanti 1 ★–5 ★ sotto i tipi di arma, sincronizzati con il filtro rarità.
-- Schede più compatte quando compare la colonna dei filtri; vista adattata su schermi piccoli.
+- I testi mancanti nella fonte italiana vengono recuperati dalla scheda inglese verificata dello stesso ID e della stessa revisione.
+- Nessuna arma saltata: dettagli, statistiche e materiali restano associati alla scheda corretta.
+- Aggiornamento dell’archivio ancora atomico: annullamenti ed errori conservano i dati precedenti.
 
 ## Sei sezioni
 
@@ -66,6 +66,7 @@ Scegli liberamente i personaggi in evidenza. Le skin si consultano e si selezion
 <!-- USAGE-TIPS:START -->
 ## Impostazioni e consigli utili
 
+- **Archivio armi:** se una traduzione italiana manca nella fonte, viene usato il testo originale inglese verificato della stessa arma. Non vengono inventate traduzioni, statistiche, date o affinamenti. Il controllo riguarda tutti gli ID, non soltanto 11506.
 - **Navigazione:** Home è nella barra laterale. Le schermate non ripetono un pulsante Home; Indietro compare soltanto nei dettagli di personaggi e armi e ripristina la vista precedente.
 - **Impostazioni:** apri il pulsante in basso a sinistra, dentro la barra laterale; nella barra ridotta trovi l’icona con suggerimento. Chiudendo le impostazioni ritrovi la stessa schermata, i filtri e lo scorrimento. La lingua si cambia soltanto qui.
 - **Armi:** cerca nome o ID e filtra per tipo e rarità. I dettagli includono passivi selezionabili R1–R5, materiali e storia disponibili nella fonte. I dati mancanti vengono dichiarati.
