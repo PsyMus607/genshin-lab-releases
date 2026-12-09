@@ -5,6 +5,17 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
 
+### Your personal team ranking
+
+1. Open **Team testing**, select a team and configure characters, weapons, constellations, artifacts and rotation options.
+2. Press **Save to ranking**, check the result and give it a name. The current configuration and result are saved as a separate snapshot.
+3. Open **My team ranking**, also available from the Team testing landing page. **Sort by** switches between **DPS** and **Total damage**. Both values and rotation duration remain visible. Gold, silver and bronze crowns mark the first three positions for the selected metric.
+4. **Open team** restores the configuration in the calculator. **Delete** removes only that entry after confirmation, preserving your inventory, existing builds and saved teams.
+
+Ranked scores are saved results: they do not change when you edit a team and are not automatically recalculated after formula updates. Opening an entry recalculates through the currently installed model. Entry details include calculation conditions, date and model version. Different enemies, critical-hit modes or versions can produce different results; this ranking compares the results you chose to save. Data stays on the device.
+
+The ranking file is included in **Teams and builds** when using selective data retention during Windows uninstall.
+
 ### Uninstall on Windows
 
 Open **Settings → Uninstall**. The initial mode retains every selected category: preferences, inventory and history, teams/builds, scans/calibration, exports, downloaded archives and components. Uncheck only the data you want removed. **Uninstall everything** also deletes Genshin Lab saved data. Both modes remove the program and cache. A native confirmation lists what will be kept; Cancel starts nothing.

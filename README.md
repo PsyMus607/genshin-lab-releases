@@ -13,17 +13,17 @@ Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.14/Genshin-Lab-2.10.14-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.14/Genshin-Lab-2.10.14-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.15/Genshin-Lab-2.10.15-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.15/Genshin-Lab-2.10.15-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.14
+## Novità della 2.10.15
 
-**Aggiornamento Windows, disinstallazione con dati selezionati e home offline, con i controlli aggiunti dalla revisione finale.**
+**Salva i tuoi team in una classifica personale e confrontali per DPS o danno totale della rotazione.**
 
-- Inclusi i controlli di avvio, uscita e verifica dell’aggiornamento Windows, con log e tempi distinti.
-- Disinstalla tutto oppure conserva i dati selezionati: controllati anche percorsi principali, antenati e junction prima della rimozione.
-- 127 ritratti e tre splash art iniziali inclusi; i ritratti della home usano il ripiego corretto anche con una cache incompleta.
+- «Salva in classifica» conserva build, rotazione, condizioni e risultato del team configurato.
+- Menu per ordinare per DPS o danno totale; corone oro, argento e bronzo ai primi tre posti.
+- Riapri una configurazione o elimina soltanto la voce in classifica, mantenendo inventario e squadre.
 
 ## Sei sezioni
 
@@ -66,6 +66,7 @@ Scegli liberamente i personaggi in evidenza. Le skin si consultano e si selezion
 <!-- USAGE-TIPS:START -->
 ## Impostazioni e consigli utili
 
+- **Classifica personale:** in Test squadre apri un calcolatore e premi Salva in classifica. Dai un nome al risultato. «Classifica dei miei team» mostra la lista ordinabile per DPS o danno totale, con durata e quattro membri. Le voci restano locali e non vengono modificate cambiando la build corrente.
 - **Versione consigliata:** usa 2.10.14 o successiva per il nuovo comando Disinstalla. La revisione ha aggiunto il rifiuto di cartelle reindirizzate nel percorso dei dati e nel disinstallatore nativo, prima di qualsiasi rimozione.
 - **Disinstallazione Windows:** Impostazioni → Disinstallazione. Scegli tutto oppure conserva le categorie selezionate: preferenze, inventario, squadre/build, scansioni, esportazioni e dati scaricati. La rimozione completa elimina i dati salvati; una conferma finale elenca cosa resta. Il normale disinstallatore di Windows continua a preservare i dati come prima.
 - **Aggiornamento Windows:** le versioni già installate usano il proprio updater. Se quello della 2.10.8 non riesce ad avviare l’installazione, chiudi l’app e installa una volta la nuova versione nella stessa cartella, senza disinstallare. Il nuovo controllo gestisce gli aggiornamenti successivi dall’app; la verifica sul PC Windows resta necessaria.

@@ -5,6 +5,17 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Consigli per la versione attuale
 
+### La classifica dei tuoi team
+
+1. Apri **Test squadre**, scegli una squadra e imposta personaggi, armi, costellazioni, manufatti e opzioni della rotazione.
+2. Premi **Salva in classifica**, controlla il risultato e assegna un nome. Viene conservata una copia della configurazione e del risultato corrente.
+3. Apri **Classifica dei miei team**, disponibile anche dalla pagina iniziale di Test squadre. Il menu **Ordina per** alterna **DPS** e **Danno totale**. Entrambi i valori e la durata restano visibili. Le prime tre posizioni del criterio selezionato ricevono una corona oro, argento e bronzo.
+4. **Apri team** ripristina la configurazione nel calcolatore. **Elimina** rimuove soltanto quella voce, dopo conferma: inventario, build e squadre già salvati restano intatti.
+
+I punteggi in classifica sono risultati salvati: non cambiano modificando il team e non vengono aggiornati automaticamente dopo un aggiornamento delle formule. Aprendo una voce, il calcolatore ricalcola con il modello attualmente installato. Nei dettagli della voce trovi condizioni, data e versione del modello. Nemici, modalità critici o versioni diverse possono dare risultati diversi: la classifica confronta i risultati che hai scelto di salvare. I dati restano sul dispositivo.
+
+Il salvataggio della classifica è incluso nella categoria **Squadre e build** della disinstallazione Windows con conservazione selezionata.
+
 ### Disinstallare su Windows
 
 Apri **Impostazioni → Disinstallazione**. La modalità iniziale conserva tutte le categorie selezionate: preferenze, inventario e copie precedenti, squadre/build, scansioni/calibrazione, esportazioni, archivi e componenti scaricati. Deseleziona soltanto ciò che vuoi eliminare. **Disinstalla tutto** elimina anche i dati salvati di Genshin Lab. In entrambi i casi programma e cache sono rimossi. Una conferma nativa mostra cosa verrà conservato; Annulla non avvia nulla.
