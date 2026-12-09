@@ -5,6 +5,10 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
 
+**Windows preview:** press Check preview and switch to Genshin during the countdown. Keep Inventory → Artifacts open. Capture is rejected if the game is covered; after an error, Save diagnostic works even before the first OCR read.
+
+**Weapon icons:** weapon-type symbols ship with the app. Update the program to receive this fix; updating only the archive is not enough. The icons are available without downloaded component files.
+
 **Dialog space:** the sidebar is excluded from the usable content area. Calculator pickers and native dialogs adapt to expanded or collapsed navigation; team groups wrap when space is limited.
 
 **Team testing:** the title is in the top band; Save build, Load build, Export report and Optimize character sit below, directly in the page. Back to teams opens the initial selection. My artifacts is no longer duplicated in the command bar.

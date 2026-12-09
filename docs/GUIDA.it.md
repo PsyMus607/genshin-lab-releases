@@ -5,6 +5,10 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Consigli per la versione attuale
 
+**Anteprima Windows:** premi Controlla anteprima e passa a Genshin durante il conto alla rovescia. Mantieni aperto Inventario → Manufatti. La cattura viene rifiutata se il gioco è coperto; dopo un errore puoi usare Salva diagnosi anche senza una prima lettura OCR.
+
+**Icone delle armi:** i simboli del tipo di arma sono inclusi nell’app. Per ricevere questa correzione aggiorna il programma; non basta aggiornare soltanto l’archivio. I simboli vengono mostrati anche senza la cartella dei componenti scaricati.
+
 **Spazio delle finestre:** la barra laterale è esclusa dall’area utilizzabile. I selettori del calcolatore e le finestre native si adattano alla barra aperta o ridotta; i gruppi dei team passano su più righe quando lo spazio diminuisce.
 
 **Test squadre:** il titolo è nella barra superiore; Salva build, Apri build, Esporta report e Ottimizza personaggio sono sotto, direttamente nella pagina. «Torna ai team» riapre la selezione iniziale. «I miei manufatti» non è più duplicato nella barra dei comandi.

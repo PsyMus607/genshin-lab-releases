@@ -13,17 +13,17 @@ Explore characters and weapons, follow beta changes, compare teams and make your
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.18/Genshin-Lab-2.10.18-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.18/Genshin-Lab-2.10.18-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.20/Genshin-Lab-2.10.20-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.20/Genshin-Lab-2.10.20-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.18
+## New in 2.10.20
 
-**Calculator dialogs use the area after the sidebar, including the team picker.**
+**Fixed Windows capture of an obscured game, diagnostics before OCR and weapon-type icons.**
 
-- Shared bounds for team, version, 2+2, roll, optimizer and native dialogs.
-- Group columns adapt to the available content width, reserving navigation space.
-- Tooltips and weapon/set previews are repositioned inside the content area.
+- Preview uses a countdown; capture is rejected when Genshin is not in the foreground.
+- Verified motion even after Windows reports success; diagnostics can be exported after an early failure.
+- Bundled five original weapon-type icons without custom SVG fallbacks.
 
 ## Six sections
 
@@ -66,6 +66,8 @@ Choose your featured characters freely. Browse and preview outfits in the Dressi
 <!-- USAGE-TIPS:START -->
 ## Useful settings and tips
 
+- **Windows preview:** press Check preview and switch to Genshin during the countdown. Keep Inventory → Artifacts open. Capture is rejected if the game is covered; after an error, Save diagnostic works even before the first OCR read.
+- **Weapon icons:** weapon-type symbols ship with the app. Update the program to receive this fix; updating only the archive is not enough. The icons are available without downloaded component files.
 - **Dialog space:** the sidebar is excluded from the usable content area. Calculator pickers and native dialogs adapt to expanded or collapsed navigation; team groups wrap when space is limited.
 - **Team testing:** the title is in the top band; Save build, Load build, Export report and Optimize character sit below, directly in the page. Back to teams opens the initial selection. My artifacts is no longer duplicated in the command bar.
 - **Personal ranking:** open a calculator in Team testing and press Save to ranking. Name the result. “My team ranking” lists four members, rotation duration and both metrics, sortable by DPS or total damage. Entries stay local and do not change when you edit the current build.

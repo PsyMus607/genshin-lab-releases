@@ -13,17 +13,17 @@ Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.18/Genshin-Lab-2.10.18-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.18/Genshin-Lab-2.10.18-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.20/Genshin-Lab-2.10.20-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.20/Genshin-Lab-2.10.20-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.18
+## Novità della 2.10.20
 
-**Le finestre del calcolatore usano lo spazio dopo la barra laterale, compreso il selettore dei team.**
+**Corrette la cattura Windows quando il gioco è coperto, la diagnostica prima dell’OCR e le icone dei tipi di arma.**
 
-- Regola condivisa per selezione team, versione, 2+2, roll, ottimizzatore e finestre native.
-- Colonne dei gruppi adattate allo spazio disponibile, senza passare sotto la navigazione.
-- Tooltip e anteprime di armi e set vengono riposizionati entro l’area del contenuto.
+- Anteprima con conto alla rovescia; cattura rifiutata se Genshin non è in primo piano.
+- Movimento verificato anche quando Windows dichiara successo; diagnostica esportabile dopo un errore iniziale.
+- Incluse le cinque icone originali dei tipi di arma, senza simboli SVG di ripiego.
 
 ## Sei sezioni
 
@@ -66,6 +66,8 @@ Scegli liberamente i personaggi in evidenza. Le skin si consultano e si selezion
 <!-- USAGE-TIPS:START -->
 ## Impostazioni e consigli utili
 
+- **Anteprima Windows:** premi Controlla anteprima e passa a Genshin durante il conto alla rovescia. Mantieni aperto Inventario → Manufatti. La cattura viene rifiutata se il gioco è coperto; dopo un errore puoi usare Salva diagnosi anche senza una prima lettura OCR.
+- **Icone delle armi:** i simboli del tipo di arma sono inclusi nell’app. Per ricevere questa correzione aggiorna il programma; non basta aggiornare soltanto l’archivio. I simboli vengono mostrati anche senza la cartella dei componenti scaricati.
 - **Spazio delle finestre:** la barra laterale è esclusa dall’area utilizzabile. I selettori del calcolatore e le finestre native si adattano alla barra aperta o ridotta; i gruppi dei team passano su più righe quando lo spazio diminuisce.
 - **Test squadre:** il titolo è nella barra superiore; Salva build, Apri build, Esporta report e Ottimizza personaggio sono sotto, direttamente nella pagina. «Torna ai team» riapre la selezione iniziale. «I miei manufatti» non è più duplicato nella barra dei comandi.
 - **Classifica personale:** in Test squadre apri un calcolatore e premi Salva in classifica. Dai un nome al risultato. «Classifica dei miei team» mostra la lista ordinabile per DPS o danno totale, con durata e quattro membri. Le voci restano locali e non vengono modificate cambiando la build corrente.
