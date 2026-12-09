@@ -5,6 +5,8 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
 
+**Team testing:** the title is in the top band; Save build, Load build, Export report and Optimize character sit below, directly in the page. Back to teams opens the initial selection. My artifacts is no longer duplicated in the command bar.
+
 ### Your personal team ranking
 
 1. Open **Team testing**, select a team and configure characters, weapons, constellations, artifacts and rotation options.

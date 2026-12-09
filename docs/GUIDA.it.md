@@ -5,6 +5,8 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Consigli per la versione attuale
 
+**Test squadre:** il titolo è nella barra superiore; Salva build, Apri build, Esporta report e Ottimizza personaggio sono sotto, direttamente nella pagina. «Torna ai team» riapre la selezione iniziale. «I miei manufatti» non è più duplicato nella barra dei comandi.
+
 ### La classifica dei tuoi team
 
 1. Apri **Test squadre**, scegli una squadra e imposta personaggi, armi, costellazioni, manufatti e opzioni della rotazione.
