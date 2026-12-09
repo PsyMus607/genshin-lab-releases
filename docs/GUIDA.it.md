@@ -5,6 +5,10 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Consigli per la versione attuale
 
+Una barra isolata e separata da spazi dopo il simbolo % di una substat completa viene riconosciuta come rumore di bordo. Il valore letto resta invariato; i roll devono essere validi.
+
+Lo scanner Windows dispone di un movimento alternativo SendInput quando SetCursorPos fallisce. La posizione reale, il focus, l’autorizzazione della sessione e l’arresto vengono verificati prima del clic; se Windows blocca l’input, compare un errore specifico invece di procedere alla cieca. La lettura OCR indipendente dell’intestazione può confermare la statistica principale quando il ritaglio numerico perde una cifra. I valori attesi non vengono inseriti come letture.
+
 Questa versione corregge l’aggiornamento armi quando la scheda italiana restituisce un nome o altro testo vuoto. Il recupero usa esclusivamente la scheda inglese dello stesso ramo, ID e hash dei contenuti; i testi italiani presenti restano invariati. Windows e Linux includono lo stesso codice di lettura.
 
 ### Cataloghi a sei colonne

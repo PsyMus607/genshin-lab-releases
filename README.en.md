@@ -13,17 +13,17 @@ Explore characters and weapons, follow beta changes, compare teams and make your
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.11/Genshin-Lab-2.10.11-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.11/Genshin-Lab-2.10.11-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.12/Genshin-Lab-2.10.12-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.12/Genshin-Lab-2.10.12-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.11
+## New in 2.10.12
 
-**Fixed the “Invalid weapon details 11506” archive update failure on Windows and Linux.**
+**Windows scanner with verified pointer movement and an independent main-stat reading check.**
 
-- Missing Italian source text is recovered from the verified English record for the same ID and content revision.
-- No weapons are skipped: details, stats and materials stay attached to their correct record.
-- Archive updates remain atomic: cancellations and errors preserve the previous data.
+- When SetCursorPos is rejected, the scanner uses SendInput and verifies the actual pointer position before clicking.
+- Handles multiple monitors, focus, stop requests and Windows permission failures without automatic elevation.
+- A valid independent OCR reading is not lost to an incorrect numeric crop; digits are never invented. Recognizes an isolated border bar after a complete percentage substat, retaining strict roll validation.
 
 ## Six sections
 
@@ -66,6 +66,7 @@ Choose your featured characters freely. Browse and preview outfits in the Dressi
 <!-- USAGE-TIPS:START -->
 ## Useful settings and tips
 
+- **Windows scanner:** use the interactive desktop with Genshin focused in Borderless window mode. If Windows rejects both normal input APIs, the app reports the Win32 code and retains the scan. It does not elevate privileges or change system protections.
 - **Weapon archive:** when an Italian source translation is absent, the verified English source text for the same weapon is used. Translations, stats, dates and refinements are never invented. This applies to every ID, not only 11506.
 - **Navigation:** Home is in the sidebar. Screens no longer repeat an inline Home button; Back appears only in character and weapon details and restores the previous view.
 - **Settings:** use the button at the bottom left, inside the sidebar; the compact sidebar retains its icon and tooltip. Closing Settings restores the same screen, filters and scroll position. Change language only here.

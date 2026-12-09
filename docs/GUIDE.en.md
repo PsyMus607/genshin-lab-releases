@@ -5,6 +5,10 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
 
+A single whitespace-separated bar after the % terminator of a complete substat is recognized as border noise. The observed value remains unchanged and rolls must validate.
+
+The Windows scanner can move through SendInput when SetCursorPos fails. Actual pointer position, focus, session authorization and stop state are checked before a click; blocked input produces a specific error instead of blind clicking. Independent header OCR may confirm the main stat if the numeric crop loses a digit. Expected values are never inserted as observed readings.
+
 This version fixes weapon refreshes when the Italian record returns an empty name or other localized text. Recovery uses only the English record from the same branch, ID and content hash; existing Italian text stays unchanged. Windows and Linux ship the same reader.
 
 ### Six-column catalogs
