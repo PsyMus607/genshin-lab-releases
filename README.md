@@ -13,17 +13,17 @@ Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.12/Genshin-Lab-2.10.12-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.12/Genshin-Lab-2.10.12-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.13/Genshin-Lab-2.10.13-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.13/Genshin-Lab-2.10.13-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.12
+## Novità della 2.10.13
 
-**Scanner Windows con movimento del puntatore verificato e controllo incrociato della statistica principale.**
+**Avvio dell’aggiornamento Windows controllato e immagini della home disponibili senza cache precedente.**
 
-- Se SetCursorPos è rifiutato, lo scanner usa SendInput e conferma la posizione reale prima di cliccare.
-- Gestione del desktop con più monitor, focus, arresto e autorizzazioni Windows senza elevazione automatica.
-- Una lettura OCR indipendente valida non viene persa a causa di un ritaglio numerico errato; nessuna cifra inventata. Riconosciuta la barra isolata di bordo dopo una substat percentuale completa, con validazione dei roll invariata.
+- Rilevata subito l’uscita del programma di aggiornamento; gli errori iniziali raggiungono l’app e il log non resta privo della traccia di avvio.
+- Tempi distinti per avvio e verifica dell’installer, con arresto della sessione scaduta prima dell’installazione.
+- Disinstallazione Windows completa o con dati selezionati da conservare; ritratti e immagini iniziali della home inclusi anche senza cache.
 
 ## Sei sezioni
 
@@ -66,6 +66,8 @@ Scegli liberamente i personaggi in evidenza. Le skin si consultano e si selezion
 <!-- USAGE-TIPS:START -->
 ## Impostazioni e consigli utili
 
+- **Disinstallazione Windows:** Impostazioni → Disinstallazione. Scegli tutto oppure conserva le categorie selezionate: preferenze, inventario, squadre/build, scansioni, esportazioni e dati scaricati. La rimozione completa elimina i dati salvati; una conferma finale elenca cosa resta. Il normale disinstallatore di Windows continua a preservare i dati come prima.
+- **Aggiornamento Windows:** le versioni già installate usano il proprio updater. Se quello della 2.10.8 non riesce ad avviare l’installazione, chiudi l’app e installa una volta la nuova versione nella stessa cartella, senza disinstallare. Il nuovo controllo gestisce gli aggiornamenti successivi dall’app; la verifica sul PC Windows resta necessaria.
 - **Scanner Windows:** usa il desktop interattivo con Genshin in primo piano e in Finestra senza bordi. Se Windows rifiuta entrambe le normali API di input, l’app indica il codice Win32 e conserva la scansione. Non avvia privilegi amministrativi né modifica protezioni di sistema.
 - **Archivio armi:** se una traduzione italiana manca nella fonte, viene usato il testo originale inglese verificato della stessa arma. Non vengono inventate traduzioni, statistiche, date o affinamenti. Il controllo riguarda tutti gli ID, non soltanto 11506.
 - **Navigazione:** Home è nella barra laterale. Le schermate non ripetono un pulsante Home; Indietro compare soltanto nei dettagli di personaggi e armi e ripristina la vista precedente.

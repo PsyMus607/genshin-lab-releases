@@ -5,6 +5,16 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
 
+### Uninstall on Windows
+
+Open **Settings → Uninstall**. The initial mode retains every selected category: preferences, inventory and history, teams/builds, scans/calibration, exports, downloaded archives and components. Uncheck only the data you want removed. **Uninstall everything** also deletes Genshin Lab saved data. Both modes remove the program and cache. A native confirmation lists what will be kept; Cancel starts nothing.
+
+The command uses the included Windows uninstaller and only operates on Genshin Lab directories, without following links to other folders. Selected data stays in place and is found again when reinstalling with the same data location. Do not start updates simultaneously. This new command is not available in the AppImage edition. Native Windows removal remains to be verified; retention tests use isolated copies.
+
+Windows updates distinguish process startup from installer preflight verification. Early exit is reported immediately with its code and log path. A launch trace is written before starting PowerShell and preflight errors are reported even before acquiring installation ownership. Expired sessions stop without closing the app.
+
+Home includes splash art for Skirk, Yae Miko and Furina and verified catalog portraits. They do not require a previously downloaded archive. Replaced characters retain their own identity and never receive another character’s artwork.
+
 A single whitespace-separated bar after the % terminator of a complete substat is recognized as border noise. The observed value remains unchanged and rolls must validate.
 
 The Windows scanner can move through SendInput when SetCursorPos fails. Actual pointer position, focus, session authorization and stop state are checked before a click; blocked input produces a specific error instead of blind clicking. Independent header OCR may confirm the main stat if the numeric crop loses a digit. Expected values are never inserted as observed readings.

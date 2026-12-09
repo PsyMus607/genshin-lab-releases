@@ -5,6 +5,16 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Consigli per la versione attuale
 
+### Disinstallare su Windows
+
+Apri **Impostazioni → Disinstallazione**. La modalità iniziale conserva tutte le categorie selezionate: preferenze, inventario e copie precedenti, squadre/build, scansioni/calibrazione, esportazioni, archivi e componenti scaricati. Deseleziona soltanto ciò che vuoi eliminare. **Disinstalla tutto** elimina anche i dati salvati di Genshin Lab. In entrambi i casi programma e cache sono rimossi. Una conferma nativa mostra cosa verrà conservato; Annulla non avvia nulla.
+
+Il comando usa il disinstallatore Windows incluso e opera soltanto sulle cartelle di Genshin Lab, senza seguire collegamenti verso altre cartelle. I dati selezionati rimangono nella stessa posizione e vengono ritrovati reinstallando con la stessa posizione dei dati. Non avviare operazioni di aggiornamento contemporaneamente. Il nuovo comando non è disponibile nell’edizione AppImage. La rimozione reale nativa Windows resta da verificare: i test di conservazione sono eseguiti su copie isolate.
+
+L’aggiornamento Windows distingue l’avvio del processo dalla verifica preliminare dell’installer. Un’uscita anticipata viene riportata subito, con codice e percorso del log. La traccia di avvio è scritta prima di lanciare PowerShell; gli errori preliminari sono segnalati anche prima di acquisire il blocco dell’installazione. Una sessione scaduta viene fermata senza chiudere l’app.
+
+La Home include le splash art di Skirk, Yae Miko e Furina e i ritratti verificati del catalogo. Non richiedono un archivio già scaricato. I personaggi sostituiti conservano la propria identità: non vengono mostrati con l’immagine di un altro personaggio.
+
 Una barra isolata e separata da spazi dopo il simbolo % di una substat completa viene riconosciuta come rumore di bordo. Il valore letto resta invariato; i roll devono essere validi.
 
 Lo scanner Windows dispone di un movimento alternativo SendInput quando SetCursorPos fallisce. La posizione reale, il focus, l’autorizzazione della sessione e l’arresto vengono verificati prima del clic; se Windows blocca l’input, compare un errore specifico invece di procedere alla cieca. La lettura OCR indipendente dell’intestazione può confermare la statistica principale quando il ritaglio numerico perde una cifra. I valori attesi non vengono inseriti come letture.
