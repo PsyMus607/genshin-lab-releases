@@ -13,17 +13,17 @@ Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.13/Genshin-Lab-2.10.13-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.13/Genshin-Lab-2.10.13-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.14/Genshin-Lab-2.10.14-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.14/Genshin-Lab-2.10.14-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.13
+## Novità della 2.10.14
 
-**Avvio dell’aggiornamento Windows controllato e immagini della home disponibili senza cache precedente.**
+**Aggiornamento Windows, disinstallazione con dati selezionati e home offline, con i controlli aggiunti dalla revisione finale.**
 
-- Rilevata subito l’uscita del programma di aggiornamento; gli errori iniziali raggiungono l’app e il log non resta privo della traccia di avvio.
-- Tempi distinti per avvio e verifica dell’installer, con arresto della sessione scaduta prima dell’installazione.
-- Disinstallazione Windows completa o con dati selezionati da conservare; ritratti e immagini iniziali della home inclusi anche senza cache.
+- Inclusi i controlli di avvio, uscita e verifica dell’aggiornamento Windows, con log e tempi distinti.
+- Disinstalla tutto oppure conserva i dati selezionati: controllati anche percorsi principali, antenati e junction prima della rimozione.
+- 127 ritratti e tre splash art iniziali inclusi; i ritratti della home usano il ripiego corretto anche con una cache incompleta.
 
 ## Sei sezioni
 
@@ -66,6 +66,7 @@ Scegli liberamente i personaggi in evidenza. Le skin si consultano e si selezion
 <!-- USAGE-TIPS:START -->
 ## Impostazioni e consigli utili
 
+- **Versione consigliata:** usa 2.10.14 o successiva per il nuovo comando Disinstalla. La revisione ha aggiunto il rifiuto di cartelle reindirizzate nel percorso dei dati e nel disinstallatore nativo, prima di qualsiasi rimozione.
 - **Disinstallazione Windows:** Impostazioni → Disinstallazione. Scegli tutto oppure conserva le categorie selezionate: preferenze, inventario, squadre/build, scansioni, esportazioni e dati scaricati. La rimozione completa elimina i dati salvati; una conferma finale elenca cosa resta. Il normale disinstallatore di Windows continua a preservare i dati come prima.
 - **Aggiornamento Windows:** le versioni già installate usano il proprio updater. Se quello della 2.10.8 non riesce ad avviare l’installazione, chiudi l’app e installa una volta la nuova versione nella stessa cartella, senza disinstallare. Il nuovo controllo gestisce gli aggiornamenti successivi dall’app; la verifica sul PC Windows resta necessaria.
 - **Scanner Windows:** usa il desktop interattivo con Genshin in primo piano e in Finestra senza bordi. Se Windows rifiuta entrambe le normali API di input, l’app indica il codice Win32 e conserva la scansione. Non avvia privilegi amministrativi né modifica protezioni di sistema.

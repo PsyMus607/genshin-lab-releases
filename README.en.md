@@ -13,17 +13,17 @@ Explore characters and weapons, follow beta changes, compare teams and make your
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.13/Genshin-Lab-2.10.13-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.13/Genshin-Lab-2.10.13-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.14/Genshin-Lab-2.10.14-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.14/Genshin-Lab-2.10.14-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.13
+## New in 2.10.14
 
-**Windows update startup checks and home artwork available without an existing cache.**
+**Windows updates, selective data retention during uninstall and offline home artwork, including the final-review checks.**
 
-- Detects early updater exits immediately; startup failures reach the app and a launch trace is written before starting PowerShell.
-- Separate startup and installer-verification deadlines, with expired sessions canceled before installation.
-- Windows uninstall can remove all data or preserve selected categories; home portraits and initial artwork are included without requiring a cache.
+- Includes Windows update startup, exit and verification checks, with logging and separate deadlines.
+- Uninstall everything or retain selected data: root paths, ancestors and junctions are checked before removal.
+- Includes 127 portraits and three initial splash artworks; home portraits use the correct fallback with an incomplete cache too.
 
 ## Six sections
 
@@ -66,6 +66,7 @@ Choose your featured characters freely. Browse and preview outfits in the Dressi
 <!-- USAGE-TIPS:START -->
 ## Useful settings and tips
 
+- **Recommended version:** use 2.10.14 or newer for the new Uninstall command. Review added rejection of redirected data paths and native-uninstaller directories before removal.
 - **Windows uninstall:** Settings → Uninstall. Remove everything or keep selected categories: preferences, inventory, teams/builds, scans, exports and downloaded data. Full removal deletes saved data; a final confirmation lists what remains. The ordinary Windows uninstaller still preserves data as before.
 - **Windows updates:** installed versions use their own updater. If the 2.10.8 updater cannot start installation, close the app and install the new version once in the same folder without uninstalling. The corrected checks handle subsequent in-app updates; testing on the Windows PC is still required.
 - **Windows scanner:** use the interactive desktop with Genshin focused in Borderless window mode. If Windows rejects both normal input APIs, the app reports the Win32 code and retains the scan. It does not elevate privileges or change system protections.
