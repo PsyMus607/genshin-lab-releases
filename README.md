@@ -13,17 +13,17 @@ Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.6/Genshin-Lab-2.10.6-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.6/Genshin-Lab-2.10.6-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.7/Genshin-Lab-2.10.7-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.7/Genshin-Lab-2.10.7-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.6
+## Novità della 2.10.7
 
-**Filtri di Personaggi e Armi riordinati, disponibili anche durante lo scorrimento.**
+**Armi e materiali disponibili offline, confronti beta leggibili e meno attese nello scorrimento Linux.**
 
-- Comandi allineati e icone separate per elementi e tipi di arma.
-- Filtri in una colonna dedicata quando scorri oltre i comandi, senza coprire il catalogo.
-- Carte dai colori più delicati, simboli elementali evidenti e righe della tabella più riconoscibili.
+- Completate immagini e schede delle armi, incluse 1★–3★ e materiali di ascensione; rarità con i colori corretti.
+- Home mostrata dopo il ripristino iniziale; filtri vicini ai bordi e parole cambiate evidenziate nei confronti beta.
+- La rotella Linux riutilizza il dispositivo durante la scansione, mantenendo Stop e controlli di sicurezza.
 
 ## Sei sezioni
 
@@ -79,7 +79,9 @@ Scegli liberamente i personaggi in evidenza. Le skin si consultano e si selezion
 - **Immagini delle armi:** apri Impostazioni → Aggiornamenti → Aggiorna archivio personaggi, armi e beta per scaricare esplicitamente dati e immagini. Le varianti disponibili provengono dalla fonte: una variante mancante viene dichiarata, senza mostrare un’altra immagine al suo posto.
 - **Scanner:** i bordi verificati vengono esclusi dall’immagine prima dell’OCR. Una barra isolata dopo un marcatore completo «unactivated / non attivato» viene riconosciuta come rumore; cifre ambigue o valori impossibili restano rifiutati. Nessuna conversione automatica di parentesi o lettere in numeri.
 - **Skin delle armi:** le immagini delle 26 skin attuali sono incluse nel pacchetto. Dopo l’aggiornamento riapri la sezione Armi: non serve riscaricare l’intero archivio per queste immagini. Le versioni 4★/5★ rimangono distinte e gli aspetti elementali disponibili sono quelli della fonte.
-- **Filtri degli archivi:** usa i menu oppure le icone sottostanti: restano sincronizzati. Su schermi larghi i filtri si spostano in una colonna a sinistra del catalogo quando li superi scorrendo; tornando in alto ritrovi la riga iniziale. Su finestre strette restano sopra il catalogo.
+- **Filtri degli archivi:** Personaggi e Armi non mostrano più Stabile/Beta. I menu e le icone restano sincronizzati; scorrendo su finestre larghe i filtri si sistemano vicino al bordo sinistro, in una colonna riservata. Le schede beta si aprono da Novità beta.
+- **Armi offline:** immagini e dettagli verificati sono inclusi nel pacchetto, anche per 1★, 2★ e 3★. Bianco, verde e blu ne distinguono le rarità. Le armi prive di passiva lo dichiarano; le armi con un solo affinamento non inventano R2–R5.
+- **Confronto beta:** leggi in rosso le parti precedenti modificate e in verde quelle nuove. Il testo invariato resta leggibile; i testi lunghi possono essere richiusi.
 <!-- USAGE-TIPS:END -->
 
 ## Da dove iniziare

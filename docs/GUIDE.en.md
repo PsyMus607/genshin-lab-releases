@@ -104,6 +104,18 @@ Version 2.10.5 includes artwork for the 26 current skins and their elemental app
 ### Catalog filters and colors
 
 Characters and Weapons group search, selectors and Clear filters in the initial toolbar. Element and weapon-type icons are separate from dropdowns and apply the same filters. On wide windows, once the entire toolbar has scrolled out of view, controls move into a reserved column between the main sidebar and catalog. Scrolling back restores their original position; narrow windows retain a wrapping horizontal layout. Elemental symbols and table rows use element colors while cards retain subtle backgrounds.
+
+### Startup, filters and comparisons
+
+A single loading view is shown while home initializes. The page appears after restoring the selected character, font and essential images. If loading cannot complete, use Reload. Archives no longer require a Stable/Beta selection: beta profiles remain accessible through Beta changes. Docked filters sit near the edges in reserved space. Comparisons highlight only removed and added words in red and green.
+
+### Weapons of every rarity
+
+The package includes Italian and English data and verified artwork for the current catalog: weapons, appearances and materials. One through five-star weapons use white, green, blue, purple and gold. Basic weapons without a secondary stat or passive say so. Sword of Descension, Kagotsurube Isshin and Predator only show R1 as supplied by the source; Exaiphanes Blade lists no ascension costs in the source. Refinements and materials are never invented.
+
+### Automatic Linux scrolling
+
+Scanning reuses the wheel device for the session: second and later commands no longer repeat the initial device registration. Stop closes it; window and selection guards remain active. Post-scroll visual stability checks and OCR remain unchanged. The saving concerns native waits; total time still depends on the computer and images.
 <!-- CURRENT-GUIDANCE:END -->
 
 ![Settings](images/en/settings.jpg)

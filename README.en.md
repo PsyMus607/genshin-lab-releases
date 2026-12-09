@@ -13,17 +13,17 @@ Explore characters and weapons, follow beta changes, compare teams and make your
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.6/Genshin-Lab-2.10.6-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.6/Genshin-Lab-2.10.6-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.7/Genshin-Lab-2.10.7-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.7/Genshin-Lab-2.10.7-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.6
+## New in 2.10.7
 
-**Character and weapon filters reorganized and available while scrolling.**
+**Offline weapons and materials, readable beta comparisons and less Linux wheel overhead.**
 
-- Aligned controls and separate element and weapon-type icons.
-- Filters move into a dedicated column after scrolling past them, without covering the catalog.
-- Subtle card backgrounds, clearer elemental symbols and more recognizable table rows.
+- Completed weapon artwork and details, including 1★–3★ and ascension materials, with correct rarity colors.
+- Home appears after initialization; edge-aligned filters and changed words highlighted in beta comparisons.
+- Linux wheel input reuses its device during a scan while retaining Stop and safety checks.
 
 ## Six sections
 
@@ -79,7 +79,9 @@ Choose your featured characters freely. Browse and preview outfits in the Dressi
 - **Weapon images:** open Settings → Updates → Update character, weapon and beta archive to explicitly download records and images. Available appearances follow the source; a missing appearance is identified without substituting another image.
 - **Scanner:** verified panel borders are excluded before OCR. An isolated bar after a complete “unactivated / non attivato” marker is treated as edge noise; ambiguous digits and impossible values remain rejected. Brackets and letters are never automatically converted into digits.
 - **Weapon skins:** artwork for the 26 current skins is included in the package. Reopen Weapons after updating: these images do not require a full archive download. The 4★/5★ versions remain separate and available elemental appearances follow the source.
-- **Archive filters:** use dropdowns or the icons underneath; they stay synchronized. On wide screens, filters move into a column to the left of the catalog after scrolling past them, then return to the original row at the top. On narrow windows they remain above the catalog.
+- **Archive filters:** Characters and Weapons no longer show Stable/Beta selectors. Dropdowns and icons stay synchronized; on wide windows the scrolling filters sit near the left edge in reserved space. Open beta profiles through Beta changes.
+- **Offline weapons:** verified artwork and details are included, including 1★, 2★ and 3★ weapons. White, green and blue identify these rarities. Weapons without a passive say so; weapons supporting only R1 do not invent R2–R5.
+- **Beta comparison:** modified previous text is red and new text is green. Unchanged text remains readable; long passages can be collapsed.
 <!-- USAGE-TIPS:END -->
 
 ## Get started

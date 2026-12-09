@@ -104,6 +104,18 @@ La versione 2.10.5 include le immagini delle 26 skin attuali e dei loro aspetti 
 ### Filtri e colori del catalogo
 
 Personaggi e Armi raccolgono ricerca, selettori e Azzera filtri nella barra iniziale. Le icone degli elementi e dei tipi di arma sono separate dai menu e applicano gli stessi filtri. Su finestre larghe, dopo aver superato tutta la barra scorrendo, i comandi passano in una colonna riservata tra il menu principale e il catalogo. Tornando in alto riprendono la posizione iniziale; le finestre strette mantengono il layout orizzontale adattabile. I simboli elementali e le righe della tabella richiamano i colori degli elementi, mentre le carte mantengono uno sfondo delicato.
+
+### Avvio, filtri e confronti
+
+Durante il ripristino della home appare un caricamento unico. La pagina viene mostrata dopo aver ripristinato il personaggio selezionato, il carattere e le immagini essenziali. Se il caricamento non si completa, usa Ricarica. Negli archivi non serve selezionare Stabile/Beta: le schede beta restano accessibili dalla sezione Novità beta. I filtri laterali sono vicini ai bordi e conservano spazio dedicato. Nei confronti, soltanto le parole rimosse e aggiunte sono evidenziate in rosso e verde.
+
+### Armi di tutte le rarità
+
+Il pacchetto include dati in italiano e inglese e immagini verificate per il catalogo attuale: armi, aspetti e materiali. Le armi da una a cinque stelle usano bianco, verde, blu, viola e oro. Le armi di base senza statistica secondaria o passiva lo dichiarano. Sword of Descension, Kagotsurube Isshin e Predator riportano soltanto R1 come nella fonte; Exaiphanes Blade non elenca costi di ascensione nella fonte. Non vengono inventati affinamenti o materiali.
+
+### Scorrimento automatico Linux
+
+La scansione riutilizza il dispositivo della rotella per la durata della sessione: il secondo e i successivi comandi non ripetono la registrazione iniziale. Stop chiude il dispositivo; i controlli sulla finestra e sulla selezione restano attivi. La verifica della stabilità dopo lo scorrimento e l’OCR restano invariati. Il risparmio riguarda le attese native; il tempo totale dipende anche dal computer e dalle immagini.
 <!-- CURRENT-GUIDANCE:END -->
 
 ![Settings](images/settings.jpg)
