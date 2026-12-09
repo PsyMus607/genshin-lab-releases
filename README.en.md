@@ -13,17 +13,17 @@ Explore characters and weapons, follow beta changes, compare teams and make your
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.2/Genshin-Lab-2.10.2-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.2/Genshin-Lab-2.10.2-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.3/Genshin-Lab-2.10.3-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.3/Genshin-Lab-2.10.3-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.2
+## New in 2.10.3
 
-**Offline weapons, consistent navigation and cancellable data updates.**
+**Sidebar Settings, richer weapon details and a corrected OCR crop.**
 
-- Responsive sidebar, icon filters and a new weapon archive with details and sorting.
-- Archive, catalog and component updates show blocking progress; Cancel waits for new temporary files to be cleaned up.
-- Fixed wrapped inactive substats in the scanner; clearer sample teams, saved setups, exports and navigation.
+- Bottom-left Settings with updates in one section; Back only in details, and canceled notices with X and a five-second timeout.
+- Weapon passives at R1–R5, materials and story; separate 4★/5★ Stygian skins with seven elemental appearances.
+- The card border no longer enters the OCR crop: an offline fix for DEF 21 read as 2], without extra recognition or invented values.
 
 ## Six sections
 
@@ -66,16 +66,17 @@ Choose your featured characters freely. Browse and preview outfits in the Dressi
 <!-- USAGE-TIPS:START -->
 ## Useful settings and tips
 
-- **Navigation:** use the sidebar and collapse it with the menu button. Home opens the starting screen; Back restores the previous view.
-- **Settings:** the button stays at the top right. Closing Settings returns to the same details, filters and scroll position. Change language only here.
-- **Weapons:** search by name or ID, then filter with weapon-type icons and rarity. Refresh archive downloads data; saved weapon details remain available offline.
+- **Navigation:** Home is in the sidebar. Screens no longer repeat an inline Home button; Back appears only in character and weapon details and restores the previous view.
+- **Settings:** use the button at the bottom left, inside the sidebar; the compact sidebar retains its icon and tooltip. Closing Settings restores the same screen, filters and scroll position. Change language only here.
+- **Weapons:** search by name or ID and filter by type and rarity. Details include selectable R1–R5 passives, materials and story where provided by the source. Missing data is identified.
 - **Dates:** sort oldest/newest only where the source provides a release date. Undated weapons stay at the end; dates are never inferred from IDs.
-- **Data updates:** the progress window blocks other controls until the operation ends. Cancel waits for the worker and new temporary files to be cleaned up; previous data is retained.
+- **Updates:** open Settings → Updates for the character, weapon and beta archive, Yatta catalog, calculation components and program. Cancel waits for worker shutdown and cleanup; previous data is retained. A canceled notice disappears after five seconds or can be dismissed with X.
 - **Team testing:** opening the normal lab restores your saved setup. Sample teams are temporary trials: use Save build to retain a variant.
 - **Exports:** in the desktop app, files are saved in the app’s export folder; check the path displayed when the export finishes.
 - **Appearance:** Theme, Application font and Home animations are available in Settings and remain saved.
-- **Scanner:** a substat marked unactivated, including a marker wrapped onto the next line, stays excluded from active stats. Missing or ambiguous values stop the reading.
-- **App version:** Settings → Check for app updates. The program, archive and calculation components have separate controls.
+- **Scanner:** the crop excludes the border that could turn DEF 21 into 2]. Only cropping changed: no extra OCR passes, retries or guessed stats. Unactivated substats stay excluded; missing or ambiguous values stop recognition.
+- **App version:** Settings → Updates → Check for app updates. Program, archive and component controls share this section and remain separate operations.
+- **Weapon skins:** the 26 Stygian cosmetic records retain separate 4★ and 5★ versions. Each skin has seven appearances: Anemo, Cryo, Dendro, Electro, Geo, Hydro and Pyro. Download these records and images through an explicit archive update in Settings.
 <!-- USAGE-TIPS:END -->
 
 ## Get started

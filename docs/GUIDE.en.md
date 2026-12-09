@@ -14,25 +14,29 @@ Use the sidebar to choose one of six sections. On narrow displays, open it with 
 | **Characters** | Search by name, element, weapon and rarity. Sort by release date or 4★/5★. Open talents, constellations, materials and stats. |
 | **Weapons** | Search by name or ID; filter with weapon-type icons and rarity. Sort by name, rarity or available release date. Open stats, refinements and materials supplied by the saved source. |
 | **Beta updates** | Open a revision, compare before/after and select a portrait for character details. Beta data may change. |
-| **Team testing** | Open a supported laboratory, select a team and compare equipment and damage. If components are missing, install them with the button on that page. |
+| **Team testing** | Open a supported laboratory, select a team and compare equipment and damage. If components are missing, open Settings → Updates. |
 | **Acquire** | Choose scope, mode, window and countdown. Check the preview before starting. |
 | **Inventory** | Search saved artifacts. Scroll down to load more: there are no pages to switch. |
 
 ### Home, Back and Settings
 
-**Home**, on the left, opens the starting screen. **Back**, on the right, restores the previous view and its scroll position. Character and weapon filters use element and weapon-type icons; accessible labels and tooltips retain their names.
+**Home** is in the sidebar and opens the starting screen. Screens do not repeat an inline Home button. **Back** appears only in character and weapon details and restores the previous view, filters and scroll position. Use the sidebar for rosters, inventory, acquisition and team screens. Character and weapon filters use element and weapon-type icons; accessible labels and tooltips retain their names.
 
-**Settings** stays at the top right, including on detail pages. It opens above the current screen: closing it restores the details, filters and position. Change language only in Settings.
+**Settings** sits at the bottom left inside the sidebar, including on detail pages. Its icon and tooltip remain reachable on narrow displays. It opens above the current screen: closing it restores the details, filters and position. Change language only in Settings.
 
 ### Browse and refresh weapons
 
 Open **Weapons** from the sidebar. Combine search, type and rarity; sort by name, oldest/newest release or rarity. Release dates are shown only when supplied by the source: undated entries stay at the end in both date orders.
 
-Details show base ATK with its stated level, secondary stat, refinements and ascension materials when available. Missing data or images are identified; stats and dates are never invented. **Refresh archive** downloads data, including on first use. Opening saved details does not start a download.
+Details show base ATK with its stated level, secondary stat, a selectable passive from **R1 to R5**, ascension materials and story supplied by the saved source. Selecting a refinement updates the displayed passive. Missing data or images are identified; stats and dates are never invented.
+
+Cosmetic weapon skins are separate from weapons with combat stats: the **26 Stygian records** retain distinct **4★ and 5★ versions**. Each skin has seven appearances: **Anemo, Cryo, Dendro, Electro, Geo, Hydro and Pyro**. If an appearance lacks a local image, it is identified as missing; another appearance’s image is never substituted.
+
+To download or refresh records, skins and images, open **Settings → Updates → Update characters, weapons and beta archive**, including on first use. Individual screens have no Refresh buttons. Opening saved details does not start a download.
 
 ### Update data or cancel
 
-Archive, beta, Yatta catalog and calculation-component updates open a progress window that blocks other controls. **Cancel** requests a stop: the window remains open until the worker has finished and new temporary files have been removed. Previous data is retained. Cancellation becomes unavailable during final application; wait until it completes. These updates do not have a Pause feature.
+All update controls are in **Settings → Updates**: the character, weapon and beta archive, Yatta catalog, calculation components and app updates. Data updates open a progress window that blocks other controls. **Cancel** requests a stop: the window remains open until the worker has finished and new temporary files have been removed. Previous data is retained. Cancellation becomes unavailable during final application; wait until it completes. These updates do not have a Pause feature. A canceled notice disappears after **five seconds**; use **X** to dismiss it sooner, including in Settings. This timeout only applies to cancellation notices; it does not hide active progress or errors.
 
 If the service cannot be reached, the window stays blocking and lets you retry reading its status. Errors are shown before closing. On startup, the app may resume displaying an existing local operation; that status check never starts a new download.
 
@@ -48,8 +52,8 @@ On a character page, **Dressing room** previews the selected outfit in that lowe
 - **Application font:** Outfit, Fraunces or Space Grotesk; immediate preview and automatic persistence throughout the app.
 - **Home animations:** Active, Reduced or Follow system.
 - **Language:** available only here under Appearance: Italian or English, including available translated content.
-- **Check for app updates:** downloads the signed version and restarts. Builds, teams, inventory and settings are preserved.
-- **Data and components:** check for new data or open Manage components and catalog. The program, archive and calculation components update separately.
+- **Updates → Check for app updates:** downloads the signed version and restarts. Builds, teams, inventory and settings are preserved.
+- **Updates:** groups controls for the character, weapon and beta archive, Yatta catalog, calculation components and program. Open Manage components and catalog for calculation data. Each control starts only the selected operation.
 
 Scrollbars are hidden. Use the wheel or touchpad; normal keyboard navigation remains available.
 
@@ -67,13 +71,15 @@ Verify the window and preview, set Start in, and switch to the game before the c
 
 Substats explicitly marked **unactivated**, including a marker wrapped onto the next line, are previews and are not added to active stats. The parser requires explicit, compatible values: it does not repair missing numbers or accept orphan or duplicate markers.
 
+In the verified **DEF 21 → 2]** case, the border entered the OCR crop. The crop now excludes that border. This fix adds no OCR passes or retries and never reconstructs missing stats. Verification used saved screenshots; it was not a new live scan.
+
 **Discard current readings** only discards the current trial. Imported inventory and previously saved scans remain intact. **Import these readings** replaces the app inventory and retains its previous copy. It does not change artifacts in the game.
 
 On Windows use **Borderless window**. On Linux the current capture mode uses **X11/XWayland**. Recognition supports English and Italian. Automatic mode sends input to the game: no guarantee of zero account risk is made.
 
 ### Saved teams, examples and exports
 
-Opening **Team testing** normally restores saved configuration and variants. Sample teams open a temporary trial separate from ordinary autosave; a page message identifies this mode. Use **Save build** to keep a variant and **Open build** to load it again. If components are missing, the button on that page installs them and opens the lab only after successful activation. Canceling is never treated as completed setup.
+Opening **Team testing** normally restores saved configuration and variants. Sample teams open a temporary trial separate from ordinary autosave; a page message identifies this mode. Use **Save build** to keep a variant and **Open build** to load it again. If components are missing, install them from Settings → Updates; the lab requires successful activation. Canceling is never treated as completed setup.
 
 In the desktop app, downloaded reports, JSON and diagnostics are collected in the app’s **esportazioni** export folder; check the path shown when the export finishes. An external browser uses its own download folder. Exporting does not replace saved inventory or builds.
 

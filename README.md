@@ -13,17 +13,17 @@ Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.2/Genshin-Lab-2.10.2-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.2/Genshin-Lab-2.10.2-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.3/Genshin-Lab-2.10.3-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.3/Genshin-Lab-2.10.3-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.2
+## Novità della 2.10.3
 
-**Armi offline, navigazione coerente e aggiornamenti dati annullabili.**
+**Impostazioni nella barra laterale, armi più complete e ritaglio OCR corretto.**
 
-- Barra laterale adattabile, filtri a icone e nuovo archivio armi con schede e ordinamenti.
-- Archivio, catalogo e componenti mostrano avanzamento bloccante; Annulla attende la pulizia dei nuovi file temporanei.
-- Scanner corretto sulle secondarie inattive a capo; squadre d’esempio, salvataggi, esportazioni e navigazione più chiari.
+- Impostazioni in basso a sinistra e aggiornamenti riuniti; Indietro solo nei dettagli, avvisi di annullamento con X e chiusura dopo 5 secondi.
+- Armi con passivi R1–R5, materiali e storia; aspetti Stygian 4★/5★ distinti con sette varianti elementali.
+- Il bordo della scheda non entra più nel ritaglio OCR: correzione offline di DIF 21 letto come 2], senza letture aggiuntive o valori inventati.
 
 ## Sei sezioni
 
@@ -66,16 +66,17 @@ Scegli liberamente i personaggi in evidenza. Le skin si consultano e si selezion
 <!-- USAGE-TIPS:START -->
 ## Impostazioni e consigli utili
 
-- **Navigazione:** usa la barra laterale; riducila con il pulsante menu. Home torna alla schermata iniziale, Indietro ripristina la vista precedente.
-- **Impostazioni:** il pulsante resta in alto a destra. Chiudendole torni alla stessa scheda, con filtri e scorrimento conservati. La lingua si cambia soltanto qui.
-- **Armi:** cerca nome o ID, filtra con le icone del tipo e la rarità. Aggiorna archivio scarica i dati; la consultazione delle schede salvate resta offline.
+- **Navigazione:** Home è nella barra laterale. Le schermate non ripetono un pulsante Home; Indietro compare soltanto nei dettagli di personaggi e armi e ripristina la vista precedente.
+- **Impostazioni:** apri il pulsante in basso a sinistra, dentro la barra laterale; nella barra ridotta trovi l’icona con suggerimento. Chiudendo le impostazioni ritrovi la stessa schermata, i filtri e lo scorrimento. La lingua si cambia soltanto qui.
+- **Armi:** cerca nome o ID e filtra per tipo e rarità. I dettagli includono passivi selezionabili R1–R5, materiali e storia disponibili nella fonte. I dati mancanti vengono dichiarati.
 - **Date:** ordina per uscita crescente/decrescente solo dove la fonte fornisce una data. Le armi senza data restano in fondo; non si ricavano date dall’ID.
-- **Aggiornamenti dati:** la finestra blocca gli altri comandi fino al termine. Annulla attende l’arresto e la pulizia dei nuovi file temporanei; i dati precedenti rimangono conservati.
+- **Aggiornamenti:** apri Impostazioni → Aggiornamenti. Qui trovi archivio personaggi, armi e beta, catalogo Yatta, componenti e programma. Annulla attende l’arresto e la pulizia; i dati precedenti restano conservati. L’avviso di annullamento si chiude dopo 5 secondi oppure con X.
 - **Test squadre:** il normale laboratorio ripristina la configurazione salvata. Le squadre di esempio sono prove temporanee: usa Salva build per conservarne una variante.
 - **Esportazioni:** nell’app desktop i file vengono salvati nella cartella esportazioni dell’app; controlla il percorso indicato al termine.
 - **Aspetto:** Tema, Carattere dell’app e Animazioni della home si regolano nelle Impostazioni e restano salvati.
-- **Scanner:** una secondaria con indicatore non attivata, anche sulla riga successiva, resta esclusa dalle statistiche attive. Valori mancanti o ambigui fermano la lettura.
-- **Versione dell’app:** Impostazioni → Controlla aggiornamenti dell’app. Programma, archivio e componenti hanno comandi distinti.
+- **Scanner:** il ritaglio esclude il bordo che poteva far leggere DIF 21 come 2]. La correzione riguarda il ritaglio, senza nuovi passaggi OCR, tentativi aggiuntivi o statistiche indovinate. Le secondarie non attivate restano escluse; valori mancanti o ambigui fermano la lettura.
+- **Versione dell’app:** Impostazioni → Aggiornamenti → Controlla aggiornamenti dell’app. I comandi per programma, archivio e componenti sono raccolti nella stessa sezione e restano distinti.
+- **Aspetti delle armi:** le 26 voci cosmetiche Stygian mantengono separate le versioni 4★ e 5★. Ogni aspetto offre sette varianti: Anemo, Cryo, Dendro, Electro, Geo, Hydro e Pyro. Per scaricare questi contenuti e le immagini usa esplicitamente l’aggiornamento dell’archivio nelle Impostazioni.
 <!-- USAGE-TIPS:END -->
 
 ## Da dove iniziare
