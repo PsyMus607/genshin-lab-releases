@@ -13,17 +13,17 @@ Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.3/Genshin-Lab-2.10.3-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.3/Genshin-Lab-2.10.3-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.4/Genshin-Lab-2.10.4-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.4/Genshin-Lab-2.10.4-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.3
+## Novità della 2.10.4
 
-**Impostazioni nella barra laterale, armi più complete e ritaglio OCR corretto.**
+**La home conta tutti i manufatti importati e le schermate sono più leggibili fin dall’apertura.**
 
-- Impostazioni in basso a sinistra e aggiornamenti riuniti; Indietro solo nei dettagli, avvisi di annullamento con X e chiusura dopo 5 secondi.
-- Armi con passivi R1–R5, materiali e storia; aspetti Stygian 4★/5★ distinti con sette varianti elementali.
-- Il bordo della scheda non entra più nel ritaglio OCR: correzione offline di DIF 21 letto come 2], senza letture aggiuntive o valori inventati.
+- Tutti i manufatti GOOD, inclusi i +0, nel conteggio della home aggiornato al ritorno; sei schede inventario e quattro squadre di esempio per riga su desktop.
+- Aspetto e caratteri pronti all’apertura, barre opache uniformi; personaggi dai colori elementali più visibili e confronti beta ampi con Prima/Dopo distinti.
+- Immagini di armi, aspetti e materiali complete nelle verifiche; scanner corretto sui bordi che generavano barre spurie, senza indovinare cifre.
 
 ## Sei sezioni
 
@@ -74,9 +74,11 @@ Scegli liberamente i personaggi in evidenza. Le skin si consultano e si selezion
 - **Test squadre:** il normale laboratorio ripristina la configurazione salvata. Le squadre di esempio sono prove temporanee: usa Salva build per conservarne una variante.
 - **Esportazioni:** nell’app desktop i file vengono salvati nella cartella esportazioni dell’app; controlla il percorso indicato al termine.
 - **Aspetto:** Tema, Carattere dell’app e Animazioni della home si regolano nelle Impostazioni e restano salvati.
-- **Scanner:** il ritaglio esclude il bordo che poteva far leggere DIF 21 come 2]. La correzione riguarda il ritaglio, senza nuovi passaggi OCR, tentativi aggiuntivi o statistiche indovinate. Le secondarie non attivate restano escluse; valori mancanti o ambigui fermano la lettura.
 - **Versione dell’app:** Impostazioni → Aggiornamenti → Controlla aggiornamenti dell’app. I comandi per programma, archivio e componenti sono raccolti nella stessa sezione e restano distinti.
-- **Aspetti delle armi:** le 26 voci cosmetiche Stygian mantengono separate le versioni 4★ e 5★. Ogni aspetto offre sette varianti: Anemo, Cryo, Dendro, Electro, Geo, Hydro e Pyro. Per scaricare questi contenuti e le immagini usa esplicitamente l’aggiornamento dell’archivio nelle Impostazioni.
+- **Inventario nella home:** il totale comprende tutti i manufatti del file GOOD importato, anche i +0. Tornando alla home il conteggio viene aggiornato. Su desktop le anteprime occupano sei colonne; le squadre di esempio quattro. Le colonne si riducono sui display stretti.
+- **Personaggi e beta:** Azzera filtri è evidenziato come gli altri comandi; le schede distinguono meglio gli elementi. Nelle Novità beta apri una voce per confrontare Prima e Dopo su tutta la larghezza disponibile; su schermi stretti i pannelli si dispongono in verticale.
+- **Immagini delle armi:** apri Impostazioni → Aggiornamenti → Aggiorna archivio personaggi, armi e beta per scaricare esplicitamente dati e immagini. Le varianti disponibili provengono dalla fonte: una variante mancante viene dichiarata, senza mostrare un’altra immagine al suo posto.
+- **Scanner:** i bordi verificati vengono esclusi dall’immagine prima dell’OCR. Una barra isolata dopo un marcatore completo «unactivated / non attivato» viene riconosciuta come rumore; cifre ambigue o valori impossibili restano rifiutati. Nessuna conversione automatica di parentesi o lettere in numeri.
 <!-- USAGE-TIPS:END -->
 
 ## Da dove iniziare

@@ -30,7 +30,7 @@ Apri **Armi** dalla barra laterale. Combina ricerca, tipo e rarità; ordina per 
 
 La scheda mostra ATT base con il livello indicato, statistica secondaria, passivo selezionabile da **R1 a R5**, materiali di ascensione e storia presenti nella fonte locale. Cambiare affinamento aggiorna il testo del passivo mostrato. Dati o immagini mancanti sono dichiarati; non vengono inventate statistiche o date.
 
-Gli aspetti cosmetici delle armi sono distinti dalle armi con statistiche di combattimento: le **26 voci Stygian** mantengono separate le versioni **4★ e 5★**. Ogni aspetto comprende le sette varianti **Anemo, Cryo, Dendro, Electro, Geo, Hydro e Pyro**. Se una variante non ha ancora un’immagine locale, viene segnalata come mancante: non si mostra l’immagine di un’altra variante al suo posto.
+Gli aspetti cosmetici delle armi sono distinti dalle armi con statistiche di combattimento: le **26 voci Stygian** mantengono separate le versioni **4★ e 5★**. Le varianti elementali disponibili dipendono dalla singola voce della fonte; non tutte le voci sono dichiarate complete di sette immagini. Se una variante non ha ancora un’immagine locale, viene segnalata come mancante: non si mostra l’immagine di un’altra variante al suo posto.
 
 Per ottenere o aggiornare schede, aspetti e immagini apri **Impostazioni → Aggiornamenti → Aggiorna archivio personaggi, armi e beta**, anche al primo utilizzo. Non ci sono pulsanti Aggiorna nelle singole schermate. Aprire una scheda salvata non avvia download.
 
@@ -88,6 +88,14 @@ Nell’app desktop, report, JSON e diagnosi scaricati vengono raccolti nella car
 Apri **Ottimizza con i miei manufatti** nella squadra desiderata. Ogni pezzo fisico compare una sola volta nella squadra; squadre alternative possono riutilizzarlo e conservano build separate. La ricerca considera set, scaling e alternative 2+2. Controlla le protezioni per pezzi bloccati, equipaggiati fuori squadra o con proprietario non verificato.
 
 **Ricalcola da zero** toglie la preferenza per la precedente proposta. Una proposta cambia la build locale solo dopo Applica; non equipaggia oggetti nel gioco. **Trovalo nel gioco** mostra set, slot, principale e secondarie da confrontare. Le medie Akasha sono riferimenti di una categoria specifica, non requisiti obbligatori o una classifica garantita.
+
+### Leggi il riepilogo aggiornato e confronta le novità
+
+La home conta tutti i manufatti presenti nel GOOD importato, inclusi i +0, e aggiorna il totale quando vi ritorni. Le anteprime inventario mostrano sei schede per riga su desktop; le squadre di esempio quattro. Su schermi più stretti la disposizione si adatta.
+
+Le schermate caricano stili condivisi, caratteri e preferenze di aspetto prima della prima visualizzazione; la barra superiore opaca resta alta 76 pixel e riprende il colore della barra laterale. Nelle Novità beta le revisioni restano separate, senza una cornice aggiuntiva intorno alla pagina. Apri un confronto: Prima e Dopo occupano la larghezza del contenuto e si distinguono con etichette e colori, anche nel tema chiaro.
+
+Il diagnostico OCR 11 è stato riprodotto e corretto su immagini salvate: il bordo verificato viene escluso dal corpo della scheda e le cifre restano soggette a validazione rigorosa. La verifica offline non sostituisce un nuovo test nel gioco o una prova nativa Windows. Dati e immagini dell’archivio si scaricano soltanto tramite il comando esplicito in Impostazioni → Aggiornamenti.
 <!-- CURRENT-GUIDANCE:END -->
 
 ![Settings](images/settings.jpg)

@@ -13,17 +13,17 @@ Explore characters and weapons, follow beta changes, compare teams and make your
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.3/Genshin-Lab-2.10.3-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.3/Genshin-Lab-2.10.3-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.4/Genshin-Lab-2.10.4-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.4/Genshin-Lab-2.10.4-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.3
+## New in 2.10.4
 
-**Sidebar Settings, richer weapon details and a corrected OCR crop.**
+**Home counts every imported artifact, with clearer screens from the first paint.**
 
-- Bottom-left Settings with updates in one section; Back only in details, and canceled notices with X and a five-second timeout.
-- Weapon passives at R1–R5, materials and story; separate 4★/5★ Stygian skins with seven elemental appearances.
-- The card border no longer enters the OCR crop: an offline fix for DEF 21 read as 2], without extra recognition or invented values.
+- Home counts all GOOD artifacts, including +0, and refreshes on return; six inventory cards and four sample teams per desktop row.
+- Appearance and fonts ready on opening, with consistent opaque bars; stronger character element colors and wide beta comparisons with distinct Before/After panels.
+- Weapon, appearance and material images verified complete; scanner crops the border that generated stray bars without guessing digits.
 
 ## Six sections
 
@@ -74,9 +74,11 @@ Choose your featured characters freely. Browse and preview outfits in the Dressi
 - **Team testing:** opening the normal lab restores your saved setup. Sample teams are temporary trials: use Save build to retain a variant.
 - **Exports:** in the desktop app, files are saved in the app’s export folder; check the path displayed when the export finishes.
 - **Appearance:** Theme, Application font and Home animations are available in Settings and remain saved.
-- **Scanner:** the crop excludes the border that could turn DEF 21 into 2]. Only cropping changed: no extra OCR passes, retries or guessed stats. Unactivated substats stay excluded; missing or ambiguous values stop recognition.
 - **App version:** Settings → Updates → Check for app updates. Program, archive and component controls share this section and remain separate operations.
-- **Weapon skins:** the 26 Stygian cosmetic records retain separate 4★ and 5★ versions. Each skin has seven appearances: Anemo, Cryo, Dendro, Electro, Geo, Hydro and Pyro. Download these records and images through an explicit archive update in Settings.
+- **Home inventory:** the total includes every artifact in the imported GOOD file, including +0. Returning home refreshes the count. Desktop previews use six columns and sample teams use four; narrower displays reduce the column count.
+- **Characters and beta:** Clear filters is highlighted like other controls, and cards distinguish elements more clearly. Open a beta entry for a comparison across the available content width; Before and After stack on narrow displays.
+- **Weapon images:** open Settings → Updates → Update character, weapon and beta archive to explicitly download records and images. Available appearances follow the source; a missing appearance is identified without substituting another image.
+- **Scanner:** verified panel borders are excluded before OCR. An isolated bar after a complete “unactivated / non attivato” marker is treated as edge noise; ambiguous digits and impossible values remain rejected. Brackets and letters are never automatically converted into digits.
 <!-- USAGE-TIPS:END -->
 
 ## Get started
