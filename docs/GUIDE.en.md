@@ -100,6 +100,10 @@ OCR diagnostic 11 was reproduced and corrected on saved images: the verified pan
 ### Weapon skins without an image cache
 
 Version 2.10.5 includes artwork for the 26 current skins and their elemental appearances. Valid downloaded images remain preferred; missing or damaged images use the verified packaged copy. Update the app and reopen Weapons to use the fix. No scanner run or inventory replacement is needed.
+
+### Catalog filters and colors
+
+Characters and Weapons group search, selectors and Clear filters in the initial toolbar. Element and weapon-type icons are separate from dropdowns and apply the same filters. On wide windows, once the entire toolbar has scrolled out of view, controls move into a reserved column between the main sidebar and catalog. Scrolling back restores their original position; narrow windows retain a wrapping horizontal layout. Elemental symbols and table rows use element colors while cards retain subtle backgrounds.
 <!-- CURRENT-GUIDANCE:END -->
 
 ![Settings](images/en/settings.jpg)

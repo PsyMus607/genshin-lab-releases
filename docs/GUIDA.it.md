@@ -100,6 +100,10 @@ Il diagnostico OCR 11 è stato riprodotto e corretto su immagini salvate: il bor
 ### Skin delle armi senza cache
 
 La versione 2.10.5 include le immagini delle 26 skin attuali e dei loro aspetti elementali. Le immagini scaricate valide restano prioritarie; se mancano o sono danneggiate, viene usata la copia verificata inclusa nell’app. Per vedere questa correzione aggiorna il programma e riapri Armi. Non serve avviare lo scanner o sostituire l’inventario.
+
+### Filtri e colori del catalogo
+
+Personaggi e Armi raccolgono ricerca, selettori e Azzera filtri nella barra iniziale. Le icone degli elementi e dei tipi di arma sono separate dai menu e applicano gli stessi filtri. Su finestre larghe, dopo aver superato tutta la barra scorrendo, i comandi passano in una colonna riservata tra il menu principale e il catalogo. Tornando in alto riprendono la posizione iniziale; le finestre strette mantengono il layout orizzontale adattabile. I simboli elementali e le righe della tabella richiamano i colori degli elementi, mentre le carte mantengono uno sfondo delicato.
 <!-- CURRENT-GUIDANCE:END -->
 
 ![Settings](images/settings.jpg)

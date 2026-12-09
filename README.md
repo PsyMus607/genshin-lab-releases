@@ -13,17 +13,17 @@ Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.5/Genshin-Lab-2.10.5-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.5/Genshin-Lab-2.10.5-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.6/Genshin-Lab-2.10.6-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.6/Genshin-Lab-2.10.6-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.5
+## Novità della 2.10.6
 
-**Corrette le immagini delle skin delle armi, anche quando manca la cache scaricata.**
+**Filtri di Personaggi e Armi riordinati, disponibili anche durante lo scorrimento.**
 
-- Incluse nell’app 146 immagini: tutte le 26 skin attuali e le loro 140 varianti elementali.
-- Immagine principale e varianti restano disponibili offline, anche con una cache mancante o danneggiata.
-- Versioni 4★ e 5★ mantenute separate; nessuna modifica a scanner, calcoli o impaginazione.
+- Comandi allineati e icone separate per elementi e tipi di arma.
+- Filtri in una colonna dedicata quando scorri oltre i comandi, senza coprire il catalogo.
+- Carte dai colori più delicati, simboli elementali evidenti e righe della tabella più riconoscibili.
 
 ## Sei sezioni
 
@@ -76,10 +76,10 @@ Scegli liberamente i personaggi in evidenza. Le skin si consultano e si selezion
 - **Aspetto:** Tema, Carattere dell’app e Animazioni della home si regolano nelle Impostazioni e restano salvati.
 - **Versione dell’app:** Impostazioni → Aggiornamenti → Controlla aggiornamenti dell’app. I comandi per programma, archivio e componenti sono raccolti nella stessa sezione e restano distinti.
 - **Inventario nella home:** il totale comprende tutti i manufatti del file GOOD importato, anche i +0. Tornando alla home il conteggio viene aggiornato. Su desktop le anteprime occupano sei colonne; le squadre di esempio quattro. Le colonne si riducono sui display stretti.
-- **Personaggi e beta:** Azzera filtri è evidenziato come gli altri comandi; le schede distinguono meglio gli elementi. Nelle Novità beta apri una voce per confrontare Prima e Dopo su tutta la larghezza disponibile; su schermi stretti i pannelli si dispongono in verticale.
 - **Immagini delle armi:** apri Impostazioni → Aggiornamenti → Aggiorna archivio personaggi, armi e beta per scaricare esplicitamente dati e immagini. Le varianti disponibili provengono dalla fonte: una variante mancante viene dichiarata, senza mostrare un’altra immagine al suo posto.
 - **Scanner:** i bordi verificati vengono esclusi dall’immagine prima dell’OCR. Una barra isolata dopo un marcatore completo «unactivated / non attivato» viene riconosciuta come rumore; cifre ambigue o valori impossibili restano rifiutati. Nessuna conversione automatica di parentesi o lettere in numeri.
 - **Skin delle armi:** le immagini delle 26 skin attuali sono incluse nel pacchetto. Dopo l’aggiornamento riapri la sezione Armi: non serve riscaricare l’intero archivio per queste immagini. Le versioni 4★/5★ rimangono distinte e gli aspetti elementali disponibili sono quelli della fonte.
+- **Filtri degli archivi:** usa i menu oppure le icone sottostanti: restano sincronizzati. Su schermi larghi i filtri si spostano in una colonna a sinistra del catalogo quando li superi scorrendo; tornando in alto ritrovi la riga iniziale. Su finestre strette restano sopra il catalogo.
 <!-- USAGE-TIPS:END -->
 
 ## Da dove iniziare
