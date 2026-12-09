@@ -13,17 +13,17 @@ Explore characters and weapons, follow beta changes, compare teams and make your
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.20/Genshin-Lab-2.10.20-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.20/Genshin-Lab-2.10.20-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.21/Genshin-Lab-2.10.21-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.21/Genshin-Lab-2.10.21-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.20
+## New in 2.10.21
 
-**Fixed Windows capture of an obscured game, diagnostics before OCR and weapon-type icons.**
+**Windows in-app updates use a private Python helper without running PowerShell scripts.**
 
-- Preview uses a countdown; capture is rejected when Genshin is not in the foreground.
-- Verified motion even after Windows reports success; diagnostics can be exported after an early failure.
-- Bundled five original weapon-type icons without custom SVG fallbacks.
+- The app button downloads and verifies the package, stages the installation and restarts.
+- The previous version is restored if the new version fails its startup health check.
+- Saved data and settings are preserved; temporary copies are cleaned after success or rollback.
 
 ## Six sections
 
@@ -66,6 +66,7 @@ Choose your featured characters freely. Browse and preview outfits in the Dressi
 <!-- USAGE-TIPS:START -->
 ## Useful settings and tips
 
+- **Windows updates:** Settings → Check for app updates. The helper uses a temporary copy of bundled Python outside the installation being replaced. The app closes only after the helper is ready; installation and restart are automatic. If an older updater (such as 2.10.12) cannot start at all, one initial repair is needed by installing this version in the same folder without uninstalling. This is not the normal process for subsequent updates.
 - **Windows preview:** press Check preview and switch to Genshin during the countdown. Keep Inventory → Artifacts open. Capture is rejected if the game is covered; after an error, Save diagnostic works even before the first OCR read.
 - **Weapon icons:** weapon-type symbols ship with the app. Update the program to receive this fix; updating only the archive is not enough. The icons are available without downloaded component files.
 - **Dialog space:** the sidebar is excluded from the usable content area. Calculator pickers and native dialogs adapt to expanded or collapsed navigation; team groups wrap when space is limited.
@@ -73,7 +74,6 @@ Choose your featured characters freely. Browse and preview outfits in the Dressi
 - **Personal ranking:** open a calculator in Team testing and press Save to ranking. Name the result. “My team ranking” lists four members, rotation duration and both metrics, sortable by DPS or total damage. Entries stay local and do not change when you edit the current build.
 - **Recommended version:** use 2.10.14 or newer for the new Uninstall command. Review added rejection of redirected data paths and native-uninstaller directories before removal.
 - **Windows uninstall:** Settings → Uninstall. Remove everything or keep selected categories: preferences, inventory, teams/builds, scans, exports and downloaded data. Full removal deletes saved data; a final confirmation lists what remains. The ordinary Windows uninstaller still preserves data as before.
-- **Windows updates:** installed versions use their own updater. If the 2.10.8 updater cannot start installation, close the app and install the new version once in the same folder without uninstalling. The corrected checks handle subsequent in-app updates; testing on the Windows PC is still required.
 - **Windows scanner:** use the interactive desktop with Genshin focused in Borderless window mode. If Windows rejects both normal input APIs, the app reports the Win32 code and retains the scan. It does not elevate privileges or change system protections.
 - **Weapon archive:** when an Italian source translation is absent, the verified English source text for the same weapon is used. Translations, stats, dates and refinements are never invented. This applies to every ID, not only 11506.
 - **Navigation:** Home is in the sidebar. Screens no longer repeat an inline Home button; Back appears only in character and weapon details and restores the previous view.
