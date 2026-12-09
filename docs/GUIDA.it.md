@@ -107,7 +107,7 @@ Personaggi e Armi raccolgono ricerca, selettori e Azzera filtri nella barra iniz
 
 ### Avvio, filtri e confronti
 
-Durante il ripristino della home appare un caricamento unico. La pagina viene mostrata dopo aver ripristinato il personaggio selezionato, il carattere e le immagini essenziali. Se il caricamento non si completa, usa Ricarica. Negli archivi non serve selezionare Stabile/Beta: le schede beta restano accessibili dalla sezione Novità beta. I filtri laterali sono vicini ai bordi e conservano spazio dedicato. Nei confronti, soltanto le parole rimosse e aggiunte sono evidenziate in rosso e verde.
+Durante il ripristino della home appare un caricamento unico. La pagina viene mostrata dopo aver ripristinato il personaggio selezionato, il carattere e le immagini essenziali. Se il caricamento non si completa, usa Ricarica. Negli archivi non serve selezionare Stabile/Beta: le schede beta restano accessibili dalla sezione Novità beta. I filtri laterali sono vicini ai bordi e conservano spazio dedicato. Nei confronti, soltanto le parole effettivamente cambiate sono evidenziate in blu in entrambi i testi.
 
 ### Armi di tutte le rarità
 
@@ -115,7 +115,13 @@ Il pacchetto include dati in italiano e inglese e immagini verificate per il cat
 
 ### Scorrimento automatico Linux
 
-La scansione riutilizza il dispositivo della rotella per la durata della sessione: il secondo e i successivi comandi non ripetono la registrazione iniziale. Stop chiude il dispositivo; i controlli sulla finestra e sulla selezione restano attivi. La verifica della stabilità dopo lo scorrimento e l’OCR restano invariati. Il risparmio riguarda le attese native; il tempo totale dipende anche dal computer e dalle immagini.
+La scansione riutilizza il dispositivo della rotella per la durata della sessione: il secondo e i successivi comandi non ripetono la registrazione iniziale. Stop chiude il dispositivo; i controlli sulla finestra e sulla selezione restano attivi. La verifica della stabilità dopo lo scorrimento e l’OCR restano invariati. Tutti i comandi e le ripetizioni restano attivi. Il risparmio riguarda le attese native; il tempo totale dipende anche dal computer e dalle immagini.
+
+### Leggere i valori e le modifiche
+
+Negli effetti delle armi, percentuali, durate e quantità sono verdi. Il colore viene applicato al valore originale della fonte senza modificarlo; gli affinamenti disponibili aggiornano gli stessi valori. Nei confronti beta un algoritmo esatto distingue le parole cambiate anche nei testi lunghi. I pannelli restano neutri e solo i segmenti diversi sono blu. Un eventuale limite di elaborazione è dichiarato, senza evidenziare interi blocchi come se fossero cambiati.
+
+La rotella mantiene direzione, numero di passi, ordine e comandi identici consecutivi. Il riutilizzo del dispositivo evita la registrazione ripetuta; non elimina l’azione. Restano 100 ms nativi e 450 ms di stabilizzazione visiva per comando, oltre a cattura ed elaborazione. Non viene promesso uno scorrimento istantaneo senza misure nel gioco.
 <!-- CURRENT-GUIDANCE:END -->
 
 ![Settings](images/settings.jpg)

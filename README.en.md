@@ -13,17 +13,17 @@ Explore characters and weapons, follow beta changes, compare teams and make your
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.7/Genshin-Lab-2.10.7-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.7/Genshin-Lab-2.10.7-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.8/Genshin-Lab-2.10.8-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.8/Genshin-Lab-2.10.8-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.7
+## New in 2.10.8
 
-**Offline weapons and materials, readable beta comparisons and less Linux wheel overhead.**
+**Green effect values at every refinement; beta comparisons highlight only changed words in blue.**
 
-- Completed weapon artwork and details, including 1★–3★ and ascension materials, with correct rarity colors.
-- Home appears after initialization; edge-aligned filters and changed words highlighted in beta comparisons.
-- Linux wheel input reuses its device during a scan while retaining Stop and safety checks.
+- Weapon effect percentages, durations and quantities highlighted in green, from R1 to R5 where available.
+- Accurate comparisons even in long passages: unchanged text stays neutral without entire-sentence highlights.
+- Wheel direction, steps, order and repeated commands verified: no scrolling commands removed.
 
 ## Six sections
 
@@ -81,7 +81,8 @@ Choose your featured characters freely. Browse and preview outfits in the Dressi
 - **Weapon skins:** artwork for the 26 current skins is included in the package. Reopen Weapons after updating: these images do not require a full archive download. The 4★/5★ versions remain separate and available elemental appearances follow the source.
 - **Archive filters:** Characters and Weapons no longer show Stable/Beta selectors. Dropdowns and icons stay synchronized; on wide windows the scrolling filters sit near the left edge in reserved space. Open beta profiles through Beta changes.
 - **Offline weapons:** verified artwork and details are included, including 1★, 2★ and 3★ weapons. White, green and blue identify these rarities. Weapons without a passive say so; weapons supporting only R1 do not invent R2–R5.
-- **Beta comparison:** modified previous text is red and new text is green. Unchanged text remains readable; long passages can be collapsed.
+- **Weapon effects:** numeric effect values are green at every available refinement. Select R1–R5 for the corresponding values: text and calculations remain unchanged.
+- **Beta comparison:** only genuinely changed words are blue in Before and After. If an unusually complex comparison exceeds the processing budget, text stays neutral with a notice instead of fabricated highlights.
 <!-- USAGE-TIPS:END -->
 
 ## Get started

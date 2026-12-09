@@ -13,17 +13,17 @@ Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.7/Genshin-Lab-2.10.7-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.7/Genshin-Lab-2.10.7-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.8/Genshin-Lab-2.10.8-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.8/Genshin-Lab-2.10.8-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.7
+## Novità della 2.10.8
 
-**Armi e materiali disponibili offline, confronti beta leggibili e meno attese nello scorrimento Linux.**
+**Valori degli effetti in verde su ogni affinamento; nei confronti beta, solo le parole cambiate in blu.**
 
-- Completate immagini e schede delle armi, incluse 1★–3★ e materiali di ascensione; rarità con i colori corretti.
-- Home mostrata dopo il ripristino iniziale; filtri vicini ai bordi e parole cambiate evidenziate nei confronti beta.
-- La rotella Linux riutilizza il dispositivo durante la scansione, mantenendo Stop e controlli di sicurezza.
+- Percentuali, durate e quantità degli effetti delle armi evidenziate in verde, da R1 a R5 dove disponibili.
+- Confronto preciso anche nei testi lunghi: le parti invariate restano neutre, senza colorare intere frasi.
+- Verificati direzione, passi, ordine e ripetizioni della rotella: nessun comando eliminato.
 
 ## Sei sezioni
 
@@ -81,7 +81,8 @@ Scegli liberamente i personaggi in evidenza. Le skin si consultano e si selezion
 - **Skin delle armi:** le immagini delle 26 skin attuali sono incluse nel pacchetto. Dopo l’aggiornamento riapri la sezione Armi: non serve riscaricare l’intero archivio per queste immagini. Le versioni 4★/5★ rimangono distinte e gli aspetti elementali disponibili sono quelli della fonte.
 - **Filtri degli archivi:** Personaggi e Armi non mostrano più Stabile/Beta. I menu e le icone restano sincronizzati; scorrendo su finestre larghe i filtri si sistemano vicino al bordo sinistro, in una colonna riservata. Le schede beta si aprono da Novità beta.
 - **Armi offline:** immagini e dettagli verificati sono inclusi nel pacchetto, anche per 1★, 2★ e 3★. Bianco, verde e blu ne distinguono le rarità. Le armi prive di passiva lo dichiarano; le armi con un solo affinamento non inventano R2–R5.
-- **Confronto beta:** leggi in rosso le parti precedenti modificate e in verde quelle nuove. Il testo invariato resta leggibile; i testi lunghi possono essere richiusi.
+- **Effetti delle armi:** i numeri degli effetti sono verdi su ogni affinamento disponibile. Seleziona R1–R5 per leggere i valori corrispondenti: il testo e i calcoli restano invariati.
+- **Confronto beta:** soltanto le parole effettivamente cambiate sono blu in Prima e Dopo. Se un confronto eccezionalmente complesso supera il limite di elaborazione, il testo resta neutro e appare un avviso: le differenze non vengono inventate.
 <!-- USAGE-TIPS:END -->
 
 ## Da dove iniziare

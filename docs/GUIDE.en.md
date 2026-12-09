@@ -107,7 +107,7 @@ Characters and Weapons group search, selectors and Clear filters in the initial 
 
 ### Startup, filters and comparisons
 
-A single loading view is shown while home initializes. The page appears after restoring the selected character, font and essential images. If loading cannot complete, use Reload. Archives no longer require a Stable/Beta selection: beta profiles remain accessible through Beta changes. Docked filters sit near the edges in reserved space. Comparisons highlight only removed and added words in red and green.
+A single loading view is shown while home initializes. The page appears after restoring the selected character, font and essential images. If loading cannot complete, use Reload. Archives no longer require a Stable/Beta selection: beta profiles remain accessible through Beta changes. Docked filters sit near the edges in reserved space. Comparisons highlight only genuinely changed words in blue in both texts.
 
 ### Weapons of every rarity
 
@@ -115,7 +115,13 @@ The package includes Italian and English data and verified artwork for the curre
 
 ### Automatic Linux scrolling
 
-Scanning reuses the wheel device for the session: second and later commands no longer repeat the initial device registration. Stop closes it; window and selection guards remain active. Post-scroll visual stability checks and OCR remain unchanged. The saving concerns native waits; total time still depends on the computer and images.
+Scanning reuses the wheel device for the session: second and later commands no longer repeat the initial device registration. Stop closes it; window and selection guards remain active. Post-scroll visual stability checks and OCR remain unchanged. All commands and repeated inputs remain active. The saving concerns native waits; total time still depends on the computer and images.
+
+### Read values and changes
+
+Weapon effect percentages, durations and quantities are green. Highlighting preserves the exact source value; available refinement selections update those same values. Beta comparisons use an exact algorithm to distinguish changed words even in long passages. Panels remain neutral and only differing segments are blue. A processing-budget limit is identified without marking entire blocks as changed.
+
+Wheel direction, step count, order and consecutive identical commands remain intact. Reusing the device avoids repeated registration; it does not remove scrolling actions. Each command retains 100 ms of native waiting and 450 ms of visual stabilization, plus capture and processing. Instant scrolling is not promised without in-game measurements.
 <!-- CURRENT-GUIDANCE:END -->
 
 ![Settings](images/en/settings.jpg)
