@@ -13,17 +13,17 @@ Explore characters and weapons, follow beta changes, compare teams and make your
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.4/Genshin-Lab-2.10.4-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.4/Genshin-Lab-2.10.4-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.5/Genshin-Lab-2.10.5-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.5/Genshin-Lab-2.10.5-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.4
+## New in 2.10.5
 
-**Home counts every imported artifact, with clearer screens from the first paint.**
+**Weapon skin images now work even when the downloaded cache is missing.**
 
-- Home counts all GOOD artifacts, including +0, and refreshes on return; six inventory cards and four sample teams per desktop row.
-- Appearance and fonts ready on opening, with consistent opaque bars; stronger character element colors and wide beta comparisons with distinct Before/After panels.
-- Weapon, appearance and material images verified complete; scanner crops the border that generated stray bars without guessing digits.
+- 146 images included in the app: all 26 current skins and their 140 elemental appearances.
+- Main artwork and variants remain available offline, including with a missing or damaged image cache.
+- Separate 4★ and 5★ versions retained; no scanner, calculation or layout changes.
 
 ## Six sections
 
@@ -79,6 +79,7 @@ Choose your featured characters freely. Browse and preview outfits in the Dressi
 - **Characters and beta:** Clear filters is highlighted like other controls, and cards distinguish elements more clearly. Open a beta entry for a comparison across the available content width; Before and After stack on narrow displays.
 - **Weapon images:** open Settings → Updates → Update character, weapon and beta archive to explicitly download records and images. Available appearances follow the source; a missing appearance is identified without substituting another image.
 - **Scanner:** verified panel borders are excluded before OCR. An isolated bar after a complete “unactivated / non attivato” marker is treated as edge noise; ambiguous digits and impossible values remain rejected. Brackets and letters are never automatically converted into digits.
+- **Weapon skins:** artwork for the 26 current skins is included in the package. Reopen Weapons after updating: these images do not require a full archive download. The 4★/5★ versions remain separate and available elemental appearances follow the source.
 <!-- USAGE-TIPS:END -->
 
 ## Get started

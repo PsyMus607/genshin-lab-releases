@@ -30,9 +30,9 @@ Apri **Armi** dalla barra laterale. Combina ricerca, tipo e rarità; ordina per 
 
 La scheda mostra ATT base con il livello indicato, statistica secondaria, passivo selezionabile da **R1 a R5**, materiali di ascensione e storia presenti nella fonte locale. Cambiare affinamento aggiorna il testo del passivo mostrato. Dati o immagini mancanti sono dichiarati; non vengono inventate statistiche o date.
 
-Gli aspetti cosmetici delle armi sono distinti dalle armi con statistiche di combattimento: le **26 voci Stygian** mantengono separate le versioni **4★ e 5★**. Le varianti elementali disponibili dipendono dalla singola voce della fonte; non tutte le voci sono dichiarate complete di sette immagini. Se una variante non ha ancora un’immagine locale, viene segnalata come mancante: non si mostra l’immagine di un’altra variante al suo posto.
+Gli aspetti cosmetici delle armi sono distinti dalle armi con statistiche di combattimento: le **26 skin attualmente presenti, comprese quelle Stygian,** mantengono separate le versioni **4★ e 5★**. Le varianti elementali disponibili dipendono dalla singola voce della fonte; non tutte le voci sono dichiarate complete di sette immagini. Le immagini delle skin attuali sono incluse nel pacchetto; non vengono sostituite con immagini di altri elementi.
 
-Per ottenere o aggiornare schede, aspetti e immagini apri **Impostazioni → Aggiornamenti → Aggiorna archivio personaggi, armi e beta**, anche al primo utilizzo. Non ci sono pulsanti Aggiorna nelle singole schermate. Aprire una scheda salvata non avvia download.
+Per ottenere nuove schede o aggiornare il catalogo apri **Impostazioni → Aggiornamenti → Aggiorna archivio personaggi, armi e beta**, anche al primo utilizzo. Non ci sono pulsanti Aggiorna nelle singole schermate. Aprire una scheda salvata non avvia download.
 
 ### Aggiorna i dati o annulla
 
@@ -96,6 +96,10 @@ La home conta tutti i manufatti presenti nel GOOD importato, inclusi i +0, e agg
 Le schermate caricano stili condivisi, caratteri e preferenze di aspetto prima della prima visualizzazione; la barra superiore opaca resta alta 76 pixel e riprende il colore della barra laterale. Nelle Novità beta le revisioni restano separate, senza una cornice aggiuntiva intorno alla pagina. Apri un confronto: Prima e Dopo occupano la larghezza del contenuto e si distinguono con etichette e colori, anche nel tema chiaro.
 
 Il diagnostico OCR 11 è stato riprodotto e corretto su immagini salvate: il bordo verificato viene escluso dal corpo della scheda e le cifre restano soggette a validazione rigorosa. La verifica offline non sostituisce un nuovo test nel gioco o una prova nativa Windows. Dati e immagini dell’archivio si scaricano soltanto tramite il comando esplicito in Impostazioni → Aggiornamenti.
+
+### Skin delle armi senza cache
+
+La versione 2.10.5 include le immagini delle 26 skin attuali e dei loro aspetti elementali. Le immagini scaricate valide restano prioritarie; se mancano o sono danneggiate, viene usata la copia verificata inclusa nell’app. Per vedere questa correzione aggiorna il programma e riapri Armi. Non serve avviare lo scanner o sostituire l’inventario.
 <!-- CURRENT-GUIDANCE:END -->
 
 ![Settings](images/settings.jpg)

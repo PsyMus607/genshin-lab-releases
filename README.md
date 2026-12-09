@@ -13,17 +13,17 @@ Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.4/Genshin-Lab-2.10.4-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.4/Genshin-Lab-2.10.4-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.5/Genshin-Lab-2.10.5-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.5/Genshin-Lab-2.10.5-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.4
+## Novità della 2.10.5
 
-**La home conta tutti i manufatti importati e le schermate sono più leggibili fin dall’apertura.**
+**Corrette le immagini delle skin delle armi, anche quando manca la cache scaricata.**
 
-- Tutti i manufatti GOOD, inclusi i +0, nel conteggio della home aggiornato al ritorno; sei schede inventario e quattro squadre di esempio per riga su desktop.
-- Aspetto e caratteri pronti all’apertura, barre opache uniformi; personaggi dai colori elementali più visibili e confronti beta ampi con Prima/Dopo distinti.
-- Immagini di armi, aspetti e materiali complete nelle verifiche; scanner corretto sui bordi che generavano barre spurie, senza indovinare cifre.
+- Incluse nell’app 146 immagini: tutte le 26 skin attuali e le loro 140 varianti elementali.
+- Immagine principale e varianti restano disponibili offline, anche con una cache mancante o danneggiata.
+- Versioni 4★ e 5★ mantenute separate; nessuna modifica a scanner, calcoli o impaginazione.
 
 ## Sei sezioni
 
@@ -79,6 +79,7 @@ Scegli liberamente i personaggi in evidenza. Le skin si consultano e si selezion
 - **Personaggi e beta:** Azzera filtri è evidenziato come gli altri comandi; le schede distinguono meglio gli elementi. Nelle Novità beta apri una voce per confrontare Prima e Dopo su tutta la larghezza disponibile; su schermi stretti i pannelli si dispongono in verticale.
 - **Immagini delle armi:** apri Impostazioni → Aggiornamenti → Aggiorna archivio personaggi, armi e beta per scaricare esplicitamente dati e immagini. Le varianti disponibili provengono dalla fonte: una variante mancante viene dichiarata, senza mostrare un’altra immagine al suo posto.
 - **Scanner:** i bordi verificati vengono esclusi dall’immagine prima dell’OCR. Una barra isolata dopo un marcatore completo «unactivated / non attivato» viene riconosciuta come rumore; cifre ambigue o valori impossibili restano rifiutati. Nessuna conversione automatica di parentesi o lettere in numeri.
+- **Skin delle armi:** le immagini delle 26 skin attuali sono incluse nel pacchetto. Dopo l’aggiornamento riapri la sezione Armi: non serve riscaricare l’intero archivio per queste immagini. Le versioni 4★/5★ rimangono distinte e gli aspetti elementali disponibili sono quelli della fonte.
 <!-- USAGE-TIPS:END -->
 
 ## Da dove iniziare

@@ -30,9 +30,9 @@ Open **Weapons** from the sidebar. Combine search, type and rarity; sort by name
 
 Details show base ATK with its stated level, secondary stat, a selectable passive from **R1 to R5**, ascension materials and story supplied by the saved source. Selecting a refinement updates the displayed passive. Missing data or images are identified; stats and dates are never invented.
 
-Cosmetic weapon skins are separate from weapons with combat stats: the **26 Stygian records** retain distinct **4★ and 5★ versions**. Available elemental appearances depend on the individual source record; completeness across seven images is not claimed for every record. If an appearance lacks a local image, it is identified as missing; another appearance’s image is never substituted.
+Cosmetic weapon skins are separate from weapons with combat stats: the **26 current skin records, including Stygian skins,** retain distinct **4★ and 5★ versions**. Available elemental appearances depend on the individual source record; completeness across seven images is not claimed for every record. Artwork for the current skins is included in the package; images of other elements are never substituted.
 
-To download or refresh records, skins and images, open **Settings → Updates → Update characters, weapons and beta archive**, including on first use. Individual screens have no Refresh buttons. Opening saved details does not start a download.
+To download new records or refresh the catalog, open **Settings → Updates → Update characters, weapons and beta archive**, including on first use. Individual screens have no Refresh buttons. Opening saved details does not start a download.
 
 ### Update data or cancel
 
@@ -96,6 +96,10 @@ Home counts all artifacts in the imported GOOD file, including +0, and refreshes
 Screens load shared styles, fonts and appearance preferences before their first paint; the opaque 76-pixel top bar matches the sidebar color. Beta revisions remain separate, without an extra frame around the page. Open a comparison: Before and After span the content width and use both labels and distinct colors, including in the light theme.
 
 OCR diagnostic 11 was reproduced and corrected on saved images: the verified panel edge is excluded from the card body while numeric validation remains strict. Offline validation does not replace a new in-game or native Windows runtime test. Archive data and images download only through the explicit control in Settings → Updates.
+
+### Weapon skins without an image cache
+
+Version 2.10.5 includes artwork for the 26 current skins and their elemental appearances. Valid downloaded images remain preferred; missing or damaged images use the verified packaged copy. Update the app and reopen Weapons to use the fix. No scanner run or inventory replacement is needed.
 <!-- CURRENT-GUIDANCE:END -->
 
 ![Settings](images/en/settings.jpg)
