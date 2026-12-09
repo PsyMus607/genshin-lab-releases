@@ -5,6 +5,16 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
 
+### Six-column catalogs
+
+On desktop, **Characters** and **Weapons** show six cards per row both at the top and after scrolling. Filters move to the left and cards become narrower to make room. Smaller screens retain a responsive column count.
+
+In **Weapons**, below the weapon-type icons, use **1 ★, 2 ★, 3 ★, 4 ★, 5 ★** to filter rarity. Click the selected button again to clear it. The Rarity dropdown and **Clear filters** stay synchronized.
+
+![Characters](images/en/catalog-characters.jpg)
+
+![Weapons](images/en/catalog-weapons.jpg)
+
 ### Start from home
 
 Use the sidebar to choose one of six sections. On narrow displays, open it with the menu button. Previously downloaded archive data remains available offline; the first calculation-component download requires Internet access.

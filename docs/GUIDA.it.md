@@ -5,6 +5,16 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Consigli per la versione attuale
 
+### Cataloghi a sei colonne
+
+Nella vista desktop, **Personaggi** e **Armi** mostrano sei schede per riga sia in alto sia dopo lo scorrimento. I filtri passano a sinistra e le schede si restringono per lasciare loro spazio. Su schermi piccoli il numero di colonne si adatta.
+
+In **Armi**, sotto le icone dei tipi trovi **1 ★, 2 ★, 3 ★, 4 ★, 5 ★**: premi un pulsante per filtrare la rarità e premilo ancora per toglierlo. Il menu Rarità e **Azzera filtri** restano sincronizzati.
+
+![Characters](images/catalog-characters.jpg)
+
+![Weapons](images/catalog-weapons.jpg)
+
 ### Parti dalla home
 
 Usa la barra laterale per scegliere una delle sei sezioni. Sui display stretti aprila con il pulsante menu. Archivio e dati già scaricati restano disponibili offline; il primo download dei componenti di calcolo richiede Internet.

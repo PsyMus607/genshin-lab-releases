@@ -13,17 +13,17 @@ Explore characters and weapons, follow beta changes, compare teams and make your
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.8/Genshin-Lab-2.10.8-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.8/Genshin-Lab-2.10.8-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.10/Genshin-Lab-2.10.10-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.10/Genshin-Lab-2.10.10-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.8
+## New in 2.10.10
 
-**Green effect values at every refinement; beta comparisons highlight only changed words in blue.**
+**Characters and weapons keep six cards per desktop row, including while scrolling.**
 
-- Weapon effect percentages, durations and quantities highlighted in green, from R1 to R5 where available.
-- Accurate comparisons even in long passages: unchanged text stays neutral without entire-sentence highlights.
-- Wheel direction, steps, order and repeated commands verified: no scrolling commands removed.
+- Full-width catalogs with consistent side margins and filters on the left while scrolling.
+- New 1 ★–5 ★ buttons below weapon types, synchronized with the rarity selector.
+- Cards become more compact beside the filter rail; small screens retain a responsive layout.
 
 ## Six sections
 

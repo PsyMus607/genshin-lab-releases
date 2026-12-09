@@ -13,17 +13,17 @@ Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.8/Genshin-Lab-2.10.8-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.8/Genshin-Lab-2.10.8-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.10/Genshin-Lab-2.10.10-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.10/Genshin-Lab-2.10.10-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.8
+## Novità della 2.10.10
 
-**Valori degli effetti in verde su ogni affinamento; nei confronti beta, solo le parole cambiate in blu.**
+**Personaggi e armi mantengono sei schede per riga sul desktop, anche scorrendo.**
 
-- Percentuali, durate e quantità degli effetti delle armi evidenziate in verde, da R1 a R5 dove disponibili.
-- Confronto preciso anche nei testi lunghi: le parti invariate restano neutre, senza colorare intere frasi.
-- Verificati direzione, passi, ordine e ripetizioni della rotella: nessun comando eliminato.
+- Cataloghi a tutta larghezza con margini laterali costanti e filtri a sinistra durante lo scorrimento.
+- Nuovi pulsanti 1 ★–5 ★ sotto i tipi di arma, sincronizzati con il filtro rarità.
+- Schede più compatte quando compare la colonna dei filtri; vista adattata su schermi piccoli.
 
 ## Sei sezioni
 
