@@ -13,17 +13,17 @@ Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.21/Genshin-Lab-2.10.21-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.21/Genshin-Lab-2.10.21-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.22/Genshin-Lab-2.10.22-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.22/Genshin-Lab-2.10.22-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.21
+## Novità della 2.10.22
 
-**L’aggiornamento Windows dall’app usa un helper Python privato, senza avviare script PowerShell.**
+**Scanner Windows: rilevamento dei permessi e riavvio guidato; immagini delle armi incluse nel pacchetto.**
 
-- Il pulsante dell’app scarica e verifica il pacchetto, installa in una cartella temporanea e riavvia.
-- La versione precedente viene ripristinata se la nuova non supera il controllo di avvio.
-- Conservati dati e impostazioni; pulizia delle copie temporanee dopo successo o rollback.
+- Se Genshin ha permessi superiori, lo scanner propone un riavvio con conferma UAC.
+- 516 immagini originali aggiuntive disponibili anche senza cache scaricata.
+- Diagnostica del puntatore completa; esclusi quattro vecchi record di riserva senza grafica.
 
 ## Sei sezioni
 
@@ -66,6 +66,7 @@ Scegli liberamente i personaggi in evidenza. Le skin si consultano e si selezion
 <!-- USAGE-TIPS:START -->
 ## Impostazioni e consigli utili
 
+- **Immagini armi:** il pacchetto include anche le immagini originali Gachabase, indipendenti dalla cache del PC. The Flagstaff, Quartz, Amber Bead ed Ebony Bow sono record di riserva senza grafica nella fonte e senza voce nel catalogo pubblicato Yatta: non sono mostrati come normali armi utilizzabili. Nessuna immagine sostitutiva viene inventata.
 - **Aggiornamento Windows:** Impostazioni → Controlla aggiornamenti dell’app. L’helper usa una copia temporanea del runtime Python incluso, fuori dalla cartella da sostituire. L’app si chiude solo quando l’helper è pronto; installazione e riavvio sono automatici. Se un updater precedente (come quello della 2.10.12) non riesce nemmeno ad avviarsi, serve una prima riparazione installando questa versione nella stessa cartella, senza disinstallare. Non è il percorso richiesto per ogni aggiornamento successivo.
 - **Anteprima Windows:** premi Controlla anteprima e passa a Genshin durante il conto alla rovescia. Mantieni aperto Inventario → Manufatti. La cattura viene rifiutata se il gioco è coperto; dopo un errore puoi usare Salva diagnosi anche senza una prima lettura OCR.
 - **Icone delle armi:** i simboli del tipo di arma sono inclusi nell’app. Per ricevere questa correzione aggiorna il programma; non basta aggiornare soltanto l’archivio. I simboli vengono mostrati anche senza la cartella dei componenti scaricati.
@@ -74,7 +75,7 @@ Scegli liberamente i personaggi in evidenza. Le skin si consultano e si selezion
 - **Classifica personale:** in Test squadre apri un calcolatore e premi Salva in classifica. Dai un nome al risultato. «Classifica dei miei team» mostra la lista ordinabile per DPS o danno totale, con durata e quattro membri. Le voci restano locali e non vengono modificate cambiando la build corrente.
 - **Versione consigliata:** usa 2.10.14 o successiva per il nuovo comando Disinstalla. La revisione ha aggiunto il rifiuto di cartelle reindirizzate nel percorso dei dati e nel disinstallatore nativo, prima di qualsiasi rimozione.
 - **Disinstallazione Windows:** Impostazioni → Disinstallazione. Scegli tutto oppure conserva le categorie selezionate: preferenze, inventario, squadre/build, scansioni, esportazioni e dati scaricati. La rimozione completa elimina i dati salvati; una conferma finale elenca cosa resta. Il normale disinstallatore di Windows continua a preservare i dati come prima.
-- **Scanner Windows:** usa il desktop interattivo con Genshin in primo piano e in Finestra senza bordi. Se Windows rifiuta entrambe le normali API di input, l’app indica il codice Win32 e conserva la scansione. Non avvia privilegi amministrativi né modifica protezioni di sistema.
+- **Scanner Windows:** se il gioco ha permessi superiori, la scansione si ferma prima di inviare input. Premi «Riavvia con permessi Windows» e conferma UAC: si riapre Acquisisci, mantenendo dati e letture. Se annulli UAC l’app resta aperta. Usa Finestra senza bordi, Inventario aperto e mouse/tastiera. Un puntatore non confermato non riceve clic; Salva diagnosi conserva coordinate attese/osservate, vincoli e livelli di integrità.
 - **Archivio armi:** se una traduzione italiana manca nella fonte, viene usato il testo originale inglese verificato della stessa arma. Non vengono inventate traduzioni, statistiche, date o affinamenti. Il controllo riguarda tutti gli ID, non soltanto 11506.
 - **Navigazione:** Home è nella barra laterale. Le schermate non ripetono un pulsante Home; Indietro nei dettagli ripristina la vista precedente; nei calcolatori «Torna ai team» apre la selezione iniziale.
 - **Impostazioni:** apri il pulsante in basso a sinistra, dentro la barra laterale; nella barra ridotta trovi l’icona con suggerimento. Chiudendo le impostazioni ritrovi la stessa schermata, i filtri e lo scorrimento. La lingua si cambia soltanto qui.

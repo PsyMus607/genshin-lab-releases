@@ -13,17 +13,17 @@ Explore characters and weapons, follow beta changes, compare teams and make your
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.21/Genshin-Lab-2.10.21-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.21/Genshin-Lab-2.10.21-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.22/Genshin-Lab-2.10.22-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.22/Genshin-Lab-2.10.22-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.21
+## New in 2.10.22
 
-**Windows in-app updates use a private Python helper without running PowerShell scripts.**
+**Windows scanner permission checks and guided restart; weapon artwork bundled with the app.**
 
-- The app button downloads and verifies the package, stages the installation and restarts.
-- The previous version is restored if the new version fails its startup health check.
-- Saved data and settings are preserved; temporary copies are cleaned after success or rollback.
+- If Genshin has higher permissions, the scanner offers a restart with UAC approval.
+- 516 additional original images available without downloaded caches.
+- Complete pointer diagnostics; four old artworkless reserve records excluded.
 
 ## Six sections
 
@@ -66,6 +66,7 @@ Choose your featured characters freely. Browse and preview outfits in the Dressi
 <!-- USAGE-TIPS:START -->
 ## Useful settings and tips
 
+- **Weapon images:** the package also includes original Gachabase artwork, independent of the PC cache. The Flagstaff, Quartz, Amber Bead and Ebony Bow are reserve records without source artwork or a released Yatta roster entry: they are excluded from normal usable weapons. No replacement artwork is invented.
 - **Windows updates:** Settings → Check for app updates. The helper uses a temporary copy of bundled Python outside the installation being replaced. The app closes only after the helper is ready; installation and restart are automatic. If an older updater (such as 2.10.12) cannot start at all, one initial repair is needed by installing this version in the same folder without uninstalling. This is not the normal process for subsequent updates.
 - **Windows preview:** press Check preview and switch to Genshin during the countdown. Keep Inventory → Artifacts open. Capture is rejected if the game is covered; after an error, Save diagnostic works even before the first OCR read.
 - **Weapon icons:** weapon-type symbols ship with the app. Update the program to receive this fix; updating only the archive is not enough. The icons are available without downloaded component files.
@@ -74,7 +75,7 @@ Choose your featured characters freely. Browse and preview outfits in the Dressi
 - **Personal ranking:** open a calculator in Team testing and press Save to ranking. Name the result. “My team ranking” lists four members, rotation duration and both metrics, sortable by DPS or total damage. Entries stay local and do not change when you edit the current build.
 - **Recommended version:** use 2.10.14 or newer for the new Uninstall command. Review added rejection of redirected data paths and native-uninstaller directories before removal.
 - **Windows uninstall:** Settings → Uninstall. Remove everything or keep selected categories: preferences, inventory, teams/builds, scans, exports and downloaded data. Full removal deletes saved data; a final confirmation lists what remains. The ordinary Windows uninstaller still preserves data as before.
-- **Windows scanner:** use the interactive desktop with Genshin focused in Borderless window mode. If Windows rejects both normal input APIs, the app reports the Win32 code and retains the scan. It does not elevate privileges or change system protections.
+- **Windows scanner:** if the game has higher permissions, scanning stops before sending input. Choose “Restart with Windows permissions” and approve UAC: Acquire reopens with saved data/readings preserved. Cancelling UAC keeps the app open. Use Borderless window, open Inventory and keyboard/mouse. No click is sent without confirmed cursor movement; Save diagnostic retains target/observed coordinates, clipping and integrity levels.
 - **Weapon archive:** when an Italian source translation is absent, the verified English source text for the same weapon is used. Translations, stats, dates and refinements are never invented. This applies to every ID, not only 11506.
 - **Navigation:** Home is in the sidebar. Screens no longer repeat an inline Home button; Back appears only in character and weapon details and restores the previous view.
 - **Settings:** use the button at the bottom left, inside the sidebar; the compact sidebar retains its icon and tooltip. Closing Settings restores the same screen, filters and scroll position. Change language only here.
