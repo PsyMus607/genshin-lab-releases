@@ -13,17 +13,17 @@ Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.22/Genshin-Lab-2.10.22-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.22/Genshin-Lab-2.10.22-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.23/Genshin-Lab-2.10.23-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.23/Genshin-Lab-2.10.23-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.22
+## Novità della 2.10.23
 
-**Scanner Windows: rilevamento dei permessi e riavvio guidato; immagini delle armi incluse nel pacchetto.**
+**Ripristinate tutte le armi escluse; cattura Windows dal desktop e clic allineati alla griglia rilevata.**
 
-- Se Genshin ha permessi superiori, lo scanner propone un riavvio con conferma UAC.
-- 516 immagini originali aggiuntive disponibili anche senza cache scaricata.
-- Diagnostica del puntatore completa; esclusi quattro vecchi record di riserva senza grafica.
+- Quartz, The Flagstaff, Amber Bead ed Ebony Bow tornano visibili e selezionabili.
+- La cattura usa l’area visibile del gioco; i fotogrammi neri vengono rifiutati.
+- La scansione usa la griglia attuale e la mantiene anche premendo Continua.
 
 ## Sei sezioni
 
@@ -66,7 +66,8 @@ Scegli liberamente i personaggi in evidenza. Le skin si consultano e si selezion
 <!-- USAGE-TIPS:START -->
 ## Impostazioni e consigli utili
 
-- **Immagini armi:** il pacchetto include anche le immagini originali Gachabase, indipendenti dalla cache del PC. The Flagstaff, Quartz, Amber Bead ed Ebony Bow sono record di riserva senza grafica nella fonte e senza voce nel catalogo pubblicato Yatta: non sono mostrati come normali armi utilizzabili. Nessuna immagine sostitutiva viene inventata.
+- **Anteprima e clic Windows:** passa al gioco durante il conto alla rovescia, con Inventario aperto e Finestra senza bordi. La cattura legge il desktop visibile nella posizione del client Genshin. Prima di muovere il puntatore viene riconosciuto l’inventario; le coordinate derivano dalla griglia attuale. Se la cattura è nera o la finestra si sposta, non viene inviato alcun clic. Per riprendere mantieni invariati finestra, ordine e filtri.
+- **Archivio armi:** tutte le armi presenti nella fonte restano visibili, comprese Quartz, The Flagstaff, Amber Bead ed Ebony Bow. Nessuna arma viene esclusa perché manca un’immagine. Quando la fonte non fornisce l’illustrazione, la scheda usa il simbolo autentico del tipo di arma e lo dichiara; nome, statistiche e affinamenti disponibili restano consultabili.
 - **Aggiornamento Windows:** Impostazioni → Controlla aggiornamenti dell’app. L’helper usa una copia temporanea del runtime Python incluso, fuori dalla cartella da sostituire. L’app si chiude solo quando l’helper è pronto; installazione e riavvio sono automatici. Se un updater precedente (come quello della 2.10.12) non riesce nemmeno ad avviarsi, serve una prima riparazione installando questa versione nella stessa cartella, senza disinstallare. Non è il percorso richiesto per ogni aggiornamento successivo.
 - **Anteprima Windows:** premi Controlla anteprima e passa a Genshin durante il conto alla rovescia. Mantieni aperto Inventario → Manufatti. La cattura viene rifiutata se il gioco è coperto; dopo un errore puoi usare Salva diagnosi anche senza una prima lettura OCR.
 - **Icone delle armi:** i simboli del tipo di arma sono inclusi nell’app. Per ricevere questa correzione aggiorna il programma; non basta aggiornare soltanto l’archivio. I simboli vengono mostrati anche senza la cartella dei componenti scaricati.

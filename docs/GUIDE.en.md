@@ -5,6 +5,10 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
 
+**Windows preview and clicks:** switch to the game during the countdown, with Inventory open in Borderless window mode. Capture reads the visible desktop at the Genshin client position. Inventory is recognized before moving the cursor and click coordinates come from the current grid. No click is sent if capture is black or the window moves. Keep window, sorting and filters unchanged when resuming.
+
+**Weapon archive:** every named source weapon remains visible, including Quartz, The Flagstaff, Amber Bead and Ebony Bow. Missing artwork never removes a weapon. When the source provides no artwork, the card uses the authentic weapon-type symbol and states this explicitly; available names, stats and refinements remain accessible.
+
 **Windows scanner:** if the game has higher permissions, scanning stops before sending input. Choose “Restart with Windows permissions” and approve UAC: Acquire reopens with saved data/readings preserved. Cancelling UAC keeps the app open. Use Borderless window, open Inventory and keyboard/mouse. No click is sent without confirmed cursor movement; Save diagnostic retains target/observed coordinates, clipping and integrity levels.
 
 **Windows updates:** Settings → Check for app updates. The helper uses a temporary copy of bundled Python outside the installation being replaced. The app closes only after the helper is ready; installation and restart are automatic. If an older updater (such as 2.10.12) cannot start at all, one initial repair is needed by installing this version in the same folder without uninstalling. This is not the normal process for subsequent updates.

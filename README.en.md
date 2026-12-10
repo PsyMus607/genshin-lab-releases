@@ -13,17 +13,17 @@ Explore characters and weapons, follow beta changes, compare teams and make your
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.22/Genshin-Lab-2.10.22-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.22/Genshin-Lab-2.10.22-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.23/Genshin-Lab-2.10.23-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.23/Genshin-Lab-2.10.23-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.22
+## New in 2.10.23
 
-**Windows scanner permission checks and guided restart; weapon artwork bundled with the app.**
+**All excluded weapons restored; Windows desktop capture and clicks aligned to the detected grid.**
 
-- If Genshin has higher permissions, the scanner offers a restart with UAC approval.
-- 516 additional original images available without downloaded caches.
-- Complete pointer diagnostics; four old artworkless reserve records excluded.
+- Quartz, The Flagstaff, Amber Bead and Ebony Bow are visible and selectable again.
+- Capture uses the visible game area; black frames are rejected.
+- Scanning uses the current grid and preserves it when choosing Continue.
 
 ## Six sections
 
@@ -66,7 +66,8 @@ Choose your featured characters freely. Browse and preview outfits in the Dressi
 <!-- USAGE-TIPS:START -->
 ## Useful settings and tips
 
-- **Weapon images:** the package also includes original Gachabase artwork, independent of the PC cache. The Flagstaff, Quartz, Amber Bead and Ebony Bow are reserve records without source artwork or a released Yatta roster entry: they are excluded from normal usable weapons. No replacement artwork is invented.
+- **Windows preview and clicks:** switch to the game during the countdown, with Inventory open in Borderless window mode. Capture reads the visible desktop at the Genshin client position. Inventory is recognized before moving the cursor and click coordinates come from the current grid. No click is sent if capture is black or the window moves. Keep window, sorting and filters unchanged when resuming.
+- **Weapon archive:** every named source weapon remains visible, including Quartz, The Flagstaff, Amber Bead and Ebony Bow. Missing artwork never removes a weapon. When the source provides no artwork, the card uses the authentic weapon-type symbol and states this explicitly; available names, stats and refinements remain accessible.
 - **Windows updates:** Settings → Check for app updates. The helper uses a temporary copy of bundled Python outside the installation being replaced. The app closes only after the helper is ready; installation and restart are automatic. If an older updater (such as 2.10.12) cannot start at all, one initial repair is needed by installing this version in the same folder without uninstalling. This is not the normal process for subsequent updates.
 - **Windows preview:** press Check preview and switch to Genshin during the countdown. Keep Inventory → Artifacts open. Capture is rejected if the game is covered; after an error, Save diagnostic works even before the first OCR read.
 - **Weapon icons:** weapon-type symbols ship with the app. Update the program to receive this fix; updating only the archive is not enough. The icons are available without downloaded component files.
@@ -87,7 +88,7 @@ Choose your featured characters freely. Browse and preview outfits in the Dressi
 - **Appearance:** Theme, Application font and Home animations are available in Settings and remain saved.
 - **App version:** Settings → Updates → Check for app updates. Program, archive and component controls share this section and remain separate operations.
 - **Home inventory:** the total includes every artifact in the imported GOOD file, including +0. Returning home refreshes the count. Desktop previews use six columns and sample teams use four; narrower displays reduce the column count.
-- **Weapon images:** open Settings → Updates → Update character, weapon and beta archive to explicitly download records and images. Available appearances follow the source; a missing appearance is identified without substituting another image.
+- **Weapon archive:** every named source weapon remains visible, including Quartz, The Flagstaff, Amber Bead and Ebony Bow. Missing artwork never removes a weapon. When the source provides no artwork, the card uses the authentic weapon-type symbol and states this explicitly; available names, stats and refinements remain accessible.
 - **Scanner:** verified panel borders are excluded before OCR. An isolated bar after a complete “unactivated / non attivato” marker is treated as edge noise; ambiguous digits and impossible values remain rejected. Brackets and letters are never automatically converted into digits.
 - **Weapon skins:** artwork for the 26 current skins is included in the package. Reopen Weapons after updating: these images do not require a full archive download. The 4★/5★ versions remain separate and available elemental appearances follow the source.
 - **Archive filters:** Characters and Weapons no longer show Stable/Beta selectors. Dropdowns and icons stay synchronized; on wide windows the scrolling filters sit near the left edge in reserved space. Open beta profiles through Beta changes.
