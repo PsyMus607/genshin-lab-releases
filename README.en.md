@@ -13,17 +13,17 @@ Explore characters and weapons, follow beta changes, compare teams and make your
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.23/Genshin-Lab-2.10.23-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.23/Genshin-Lab-2.10.23-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.24/Genshin-Lab-2.10.24-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.24/Genshin-Lab-2.10.24-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.23
+## New in 2.10.24
 
-**All excluded weapons restored; Windows desktop capture and clicks aligned to the detected grid.**
+**The scanner reaches the next artifact row with fewer repeated waits and captures.**
 
-- Quartz, The Flagstaff, Amber Bead and Ebony Bow are visible and selectable again.
-- Capture uses the visible game area; black frames are rejected.
-- Scanning uses the current grid and preserves it when choosing Continue.
+- After a single-step probe, wheel steps are batched automatically using confirmed visual displacement.
+- Keeps grid overlap and pauses if scrolling passes an unread row.
+- Stop controls, selection checks, saved readings and resume remain available.
 
 ## Six sections
 

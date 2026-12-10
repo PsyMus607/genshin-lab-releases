@@ -5,6 +5,12 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
 
+### Automatic artifact scrolling
+
+In **Acquire → Automatic**, the scanner first measures grid motion from one wheel step. Small steps are then batched (up to eight per command), avoiding a separate capture and wait for every single step. Predicted distance stays within one row and reserves space for the next unread row.
+
+Every displacement is still verified visually. Uncertain alignment, stationary scrolling or passing an unread row pauses the scan; this does not certify the end of the inventory. Actual speed also depends on capture and recognition of individual artifacts. No setting changes are required.
+
 **Windows preview and clicks:** switch to the game during the countdown, with Inventory open in Borderless window mode. Capture reads the visible desktop at the Genshin client position. Inventory is recognized before moving the cursor and click coordinates come from the current grid. No click is sent if capture is black or the window moves. Keep window, sorting and filters unchanged when resuming.
 
 **Weapon archive:** every named source weapon remains visible, including Quartz, The Flagstaff, Amber Bead and Ebony Bow. Missing artwork never removes a weapon. When the source provides no artwork, the card uses the authentic weapon-type symbol and states this explicitly; available names, stats and refinements remain accessible.

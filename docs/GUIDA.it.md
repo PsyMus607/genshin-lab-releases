@@ -5,6 +5,12 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Consigli per la versione attuale
 
+### Scorrimento automatico dei manufatti
+
+In **Acquisisci → Automatica**, lo scanner misura prima quanto si muove la griglia con uno scatto di rotella. Se gli scatti sono piccoli, raggruppa i successivi (massimo otto per comando), invece di ripetere cattura e attesa per ciascuno scatto. La distanza prevista rimane entro una riga e lascia spazio alla prossima riga non letta.
+
+Ogni spostamento viene ancora verificato visivamente. Se l’allineamento è incerto, la griglia non si muove o una riga da leggere viene oltrepassata, la scansione va in pausa: non certifica la fine dell’inventario. I tempi effettivi dipendono anche dalla cattura e dal riconoscimento del singolo manufatto. Non serve cambiare impostazioni.
+
 **Anteprima e clic Windows:** passa al gioco durante il conto alla rovescia, con Inventario aperto e Finestra senza bordi. La cattura legge il desktop visibile nella posizione del client Genshin. Prima di muovere il puntatore viene riconosciuto l’inventario; le coordinate derivano dalla griglia attuale. Se la cattura è nera o la finestra si sposta, non viene inviato alcun clic. Per riprendere mantieni invariati finestra, ordine e filtri.
 
 **Archivio armi:** tutte le armi presenti nella fonte restano visibili, comprese Quartz, The Flagstaff, Amber Bead ed Ebony Bow. Nessuna arma viene esclusa perché manca un’immagine. Quando la fonte non fornisce l’illustrazione, la scheda usa il simbolo autentico del tipo di arma e lo dichiara; nome, statistiche e affinamenti disponibili restano consultabili.

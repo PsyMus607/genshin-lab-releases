@@ -13,17 +13,17 @@ Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.23/Genshin-Lab-2.10.23-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.23/Genshin-Lab-2.10.23-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.24/Genshin-Lab-2.10.24-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.24/Genshin-Lab-2.10.24-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.23
+## Novità della 2.10.24
 
-**Ripristinate tutte le armi escluse; cattura Windows dal desktop e clic allineati alla griglia rilevata.**
+**Lo scanner scende alla riga successiva con meno attese e verifiche ripetute.**
 
-- Quartz, The Flagstaff, Amber Bead ed Ebony Bow tornano visibili e selezionabili.
-- La cattura usa l’area visibile del gioco; i fotogrammi neri vengono rifiutati.
-- La scansione usa la griglia attuale e la mantiene anche premendo Continua.
+- Dopo uno scatto di misura, raggruppa automaticamente gli scatti di rotella in base allo spostamento osservato.
+- Mantiene la sovrapposizione della griglia e si ferma se rischia di oltrepassare una riga non letta.
+- Arresto, controlli della selezione, salvataggio e ripresa restano disponibili.
 
 ## Sei sezioni
 
