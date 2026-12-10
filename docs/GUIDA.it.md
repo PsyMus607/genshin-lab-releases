@@ -5,17 +5,25 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Consigli per la versione attuale
 
+### Italiano automatico in Teyvat Analytics
+
+Con **Italiano** nelle Impostazioni, menu, ricerca e comandi vengono localizzati e i testi delle pagine consultate vengono tradotti automaticamente. Il modello OPUS-MT è incluso nell’app e lavora sul PC, con due thread CPU: non occorrono account, chiavi o abbonamenti. La consultazione dell’archivio originale richiede ancora Internet; la traduzione non invia il testo online.
+
+La prima lettura richiede il tempo di traduzione, indicato nella pagina; le visite successive riutilizzano la cache sull’SSD quando testo, modello e glossario non sono cambiati. **Mostra originale** ripristina la fonte; **Mostra italiano** riattiva la traduzione. Scegliendo English nelle Impostazioni ritorna la fonte inglese. Link, citazioni e valori numerici vengono preservati. Nomi senza un equivalente italiano verificato possono restare nella forma originale.
+
+È una **traduzione automatica non ufficiale**, non una revisione editoriale dei contenuti. Testo nelle immagini e contenuti protetti come codice/formule non vengono tradotti. Se un brano non supera i controlli, rimane originale e compare un avviso di traduzione parziale; **Riprova** permette un nuovo tentativo. I paragrafi con formattazione complessa possono avere una resa meno naturale.
+
+![Teyvat Analytics in italiano](images/teyvat-analytics.jpg)
+
+![Articolo con traduzione automatica e riferimenti preservati](images/teyvat-entity.jpg)
+
 ### Teyvat Analytics: ricerca e schede collegate
 
 Apri **Teyvat Analytics** nella barra laterale. L’archivio online si prepara in background all’avvio, senza aprire finestre o coprire altre sezioni. La cache isolata rimane tra un avvio e l’altro; quando la pagina è già pronta, entrare o tornare alla sezione non richiede un altro download. Una prima apertura immediata continua a dipendere dalla connessione.
 
-![Teyvat Analytics](images/teyvat-analytics.jpg)
-
-Le sei icone sono centrate e allineate alla ricerca, senza celle vuote. Il titolo è **Teyvat Analytics**. La ricerca grande centrale rimane; Search e il menu duplicato in alto a destra sono rimossi. World, Story, Lore, Database, Timeline, Graph e Useful sites restano disponibili. I link esterni aprono il browser. Le fonti e il contenuto originale non sono certificati come verità canonica universale.
+Le sei icone sono centrate e allineate alla ricerca, senza celle vuote. Il titolo è **Teyvat Analytics**. La ricerca grande centrale rimane; Search e il menu duplicato in alto a destra sono rimossi. Mondo, Storia, Approfondimenti, Archivio, Cronologia, Grafo e Siti utili restano disponibili. I link esterni aprono il browser. Le fonti e il contenuto originale non sono certificati come verità canonica universale.
 
 **Un solo accesso a Personaggi e Armi.** Usa i cataloghi dell’app. Le schede hanno **Dati e build** e **Storia e lore**: quest’ultima apre la pagina narrativa della stessa voce, mantenendo il ritorno alla scheda tecnica. Le corrispondenze verificate coprono127personaggi e253armi. Le voci senza collegamento verificato lo dichiarano e conservano le storie del gioco già presenti. Figure non giocabili e materiali senza scheda tecnica rimangono consultabili tramite ricerca, mondo e grafo dell’archivio; non vengono inventate statistiche. Le citazioni interne conservano i propri riferimenti.
-
-![Storia della stessa scheda personaggio](images/teyvat-entity.jpg)
 
 **Sfondo della versione.** La7.2 usa l’illustrazione della raccolta ufficiale Hour of Ruin, ritoccata su richiesta per eliminare scritte e loghi. Non è una miniatura a collage e non altera i dati del gioco. Gli annunci ufficiali Now Available aggiornano la versione rilevata; trailer e preinstallazioni non la anticipano. Una versione successiva senza un’illustrazione pulita verificata mantiene lo sfondo precedente e segnala l’attesa: nessuna sostituzione automatica con collage o immagini di provenienza incerta.
 

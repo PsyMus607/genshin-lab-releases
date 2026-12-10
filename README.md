@@ -13,17 +13,17 @@ Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.32/Genshin-Lab-2.10.32-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.32/Genshin-Lab-2.10.32-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.33/Genshin-Lab-2.10.33-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.33/Genshin-Lab-2.10.33-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.32
+## Novità della 2.10.33
 
-Teyvat Analytics riunisce ricerca, illustrazione panoramica e schede collegate, con icone finalmente centrate.
+Interfaccia italiana e traduzione automatica delle pagine consultate con motore locale gratuito e cache sull’SSD.
 
-- Sei icone centrate sotto la ricerca, senza lo spazio vuoto della vecchia voce Personaggi.
-- Illustrazione panoramica pulita e nuove icone a tema; Story conserva il suo simbolo.
-- Precaricamento all’avvio e schede Personaggi/Armi collegate tra Dati e build e Storia e lore.
+- Menu, ricerca e comandi di Teyvat Analytics in italiano; ripristino del testo originale sempre disponibile.
+- Articoli tradotti sul PC, senza account, chiavi API o invio del testo a servizi esterni; modello incluso.
+- Cache persistente, nomi dal glossario e controlli su numeri e riferimenti: gli errori conservano l’originale e vengono segnalati.
 
 ## Sei sezioni
 
@@ -66,6 +66,7 @@ Scegli liberamente i personaggi in evidenza. Le skin si consultano e si selezion
 <!-- USAGE-TIPS:START -->
 ## Impostazioni e consigli utili
 
+- **Traduzione:** le pagine narrative vengono tradotte sul PC. Usa Mostra originale per confrontare la fonte. La traduzione automatica non è una conferma delle affermazioni del sito.
 - **Teyvat Analytics:** richiede Internet. Si prepara in background all’avvio. Personaggi e Armi restano nei cataloghi dell’app; nelle schede passa da Dati e build a Storia e lore. Una corrispondenza mancante viene dichiarata, non indovinata.
 - La X a destra nasconde quella versione fino al prossimo avvio: navigazione e ricarica non la fanno ricomparire.
 - Una versione successiva riapre l’avviso; l’aggiornamento dalle Impostazioni resta disponibile come prima.

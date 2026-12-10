@@ -5,11 +5,19 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
 
+### Italian translation in Teyvat Analytics
+
+Select **Italiano** in Settings to localize menus, search and controls and automatically translate viewed page text. The bundled OPUS-MT model runs on the PC with two CPU threads: no accounts, keys or subscriptions. Browsing the original archive still requires Internet; translation does not send text online.
+
+The first visit takes translation time, with an on-page indicator. Later visits reuse the SSD cache when source text, model and glossary match. **Mostra originale** restores the source; **Mostra italiano** resumes translation. Selecting English restores the English source. Links, citations and numbers are retained. Names without a verified Italian equivalent can remain in their original form.
+
+This is **unofficial machine translation**, not editorial verification of the source. Text inside images and protected code/formulas are not translated. Rejected passages remain in the original with an explicit partial-translation notice and retry control. Complex inline formatting can produce less natural wording.
+
+![Teyvat Analytics in English](images/en/teyvat-analytics.jpg)
+
 ### Teyvat Analytics: search and linked details
 
 Open **Teyvat Analytics** in the sidebar. The online archive preloads at startup without opening windows or covering other sections. Its isolated cache survives restarts; a ready page opens or resumes without another download. Opening immediately on a cold startup still depends on the connection.
-
-![Teyvat Analytics](images/en/teyvat-analytics.jpg)
 
 The six icons are centered and aligned with search, without empty cells. The title is **Teyvat Analytics**. Central search remains; the duplicate top-right Search and menu controls are removed. World, Story, Lore, Database, Timeline, Graph and Useful sites remain available. External links open your browser. Original content and citations are not certified as universal canonical truth.
 

@@ -13,17 +13,17 @@ Explore characters and weapons, follow beta changes, compare teams and make your
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.32/Genshin-Lab-2.10.32-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.32/Genshin-Lab-2.10.32-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.33/Genshin-Lab-2.10.33-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.33/Genshin-Lab-2.10.33-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.32
+## New in 2.10.33
 
-Teyvat Analytics brings together search, panoramic artwork and linked details, with properly centered icons.
+Italian interface and automatic translation of viewed pages with a free local engine and SSD cache.
 
-- Six icons centered below search, without the empty space left by the former Characters entry.
-- Clean panoramic artwork and new themed icons; Story keeps its original symbol.
-- Startup preload and linked Characters/Weapons details for Data & builds and Story & lore.
+- Italian Teyvat Analytics menus, search and controls, with original text available at any time.
+- Articles translated on the PC without accounts, API keys or sending text to external services; model included.
+- Persistent cache, glossary names and number/reference guards; failures retain the original and are reported.
 
 ## Six sections
 
@@ -66,6 +66,7 @@ Choose your featured characters freely. Browse and preview outfits in the Dressi
 <!-- USAGE-TIPS:START -->
 ## Useful settings and tips
 
+- **Translation:** narrative pages are translated locally in Italian mode. Use Mostra originale to compare the source; machine translation does not verify its claims.
 - **Teyvat Analytics:** requires Internet and preloads in the background. Characters and Weapons stay in the app catalogs; switch Data & builds / Story & lore inside details. Missing identity matches are stated, never guessed.
 - The far-right X hides that version until the next app launch; navigation and reload do not reopen it.
 - A newer release reopens the notice; updating from Settings remains available as before.
