@@ -5,6 +5,28 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
 
+### Teyvat Analytics: search and linked details
+
+Open **Teyvat Analytics** in the sidebar. The online archive preloads at startup without opening windows or covering other sections. Its isolated cache survives restarts; a ready page opens or resumes without another download. Opening immediately on a cold startup still depends on the connection.
+
+![Teyvat Analytics](images/en/teyvat-analytics.jpg)
+
+The six icons are centered and aligned with search, without empty cells. The title is **Teyvat Analytics**. Central search remains; the duplicate top-right Search and menu controls are removed. World, Story, Lore, Database, Timeline, Graph and Useful sites remain available. External links open your browser. Original content and citations are not certified as universal canonical truth.
+
+**One Characters/Weapons entry point.** Use the app catalogs. Details have **Data & builds** and **Story & lore**, opening the narrative page for the same entry with a return to technical data. Verified mappings cover127characters and253weapons. Entries without a verified link say so and retain existing in-game story text. Non-playable figures and materials without technical records remain accessible through archive search, world and graph; no stats are invented. Inline citations retain their targets.
+
+**Version background.** Version7.2 uses artwork from the official Hour of Ruin collection, edited at the user’s request to remove text and logos. It is not a collage thumbnail and does not change game data. Official Now Available announcements update the detected version; trailers and preinstallation notices are ignored. If a later release lacks a verified clean illustration, the previous artwork stays with a pending notice instead of automatically displaying a collage or uncertain image.
+
+The online page remains sandboxed without inventory, scanner or local-file APIs. Settings temporarily hide it and restore the page with updated theme and font. Network failures offer **Retry**. Repeated reopening of the same entry during page initialization has been fixed.
+
+### App update notice
+
+At desktop startup the app checks signed release metadata for a newer version. If one is available, a banner offers **Download now** with an **X on the far right**. Nothing is downloaded or installed without your click. The notice reserves space rather than covering the page heading.
+
+**Download now** opens the same Settings update flow and begins the verified download; when ready it saves configuration and installs/restarts. **X** hides only that version for this application session: navigation and page reload keep it hidden, the next app launch can show it again, and a newer release reopens the notice. Dismissal does not change preferences or disable updates.
+
+Metadata is checked again every 15 minutes while the app stays open, without blocking startup or downloading catalogs/components. Offline or up-to-date installations show no blocking alert. **Settings → Check for app updates** keeps its existing controls. The home screenshots illustrate a simulated update offer with no personal data.
+
 ### Custom names and adaptive waiting
 
 The scanner rereads an unknown **Equipped** footer. If there is no exact catalog match but the stats are valid, it preserves the artifact as **Equipped — character to verify**, together with the observed name. It never assumes the artifact is free or maps a nickname to a guessed character. Such artifacts remain protected from optimization and automatic application even when exclusion filters are disabled. Missing, ambiguous or impossible numeric values still stop reading.

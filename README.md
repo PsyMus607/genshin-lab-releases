@@ -13,17 +13,17 @@ Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.27/Genshin-Lab-2.10.27-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.27/Genshin-Lab-2.10.27-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.32/Genshin-Lab-2.10.32-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.32/Genshin-Lab-2.10.32-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.27
+## Novità della 2.10.32
 
-**I nomi personalizzati non fermano più l’acquisizione; l’attesa fra le schede si adatta alla loro stabilità.**
+Teyvat Analytics riunisce ricerca, illustrazione panoramica e schede collegate, con icone finalmente centrate.
 
-- I manufatti con proprietario non riconosciuto vengono salvati come equipaggiati da verificare, senza inventare il personaggio.
-- Questi pezzi restano protetti ed esclusi dalle proposte automatiche anche disattivando i filtri di esclusione.
-- Avanzamento anticipato solo con selezione corretta e nuova scheda identica in due catture; meno copie ripetute della stessa immagine.
+- Sei icone centrate sotto la ricerca, senza lo spazio vuoto della vecchia voce Personaggi.
+- Illustrazione panoramica pulita e nuove icone a tema; Story conserva il suo simbolo.
+- Precaricamento all’avvio e schede Personaggi/Armi collegate tra Dati e build e Storia e lore.
 
 ## Sei sezioni
 
@@ -66,6 +66,9 @@ Scegli liberamente i personaggi in evidenza. Le skin si consultano e si selezion
 <!-- USAGE-TIPS:START -->
 ## Impostazioni e consigli utili
 
+- **Teyvat Analytics:** richiede Internet. Si prepara in background all’avvio. Personaggi e Armi restano nei cataloghi dell’app; nelle schede passa da Dati e build a Storia e lore. Una corrispondenza mancante viene dichiarata, non indovinata.
+- La X a destra nasconde quella versione fino al prossimo avvio: navigazione e ricarica non la fanno ricomparire.
+- Una versione successiva riapre l’avviso; l’aggiornamento dalle Impostazioni resta disponibile come prima.
 - I manufatti con proprietario non riconosciuto vengono salvati come equipaggiati da verificare, senza inventare il personaggio.
 - Questi pezzi restano protetti ed esclusi dalle proposte automatiche anche disattivando i filtri di esclusione.
 - **Partenza scanner:** Avvia scansione automatica parte dal primo pezzo della prima riga interamente visibile. Per partire dall’inizio dell’inventario, porta la lista in alto nel gioco. Riprendi usa il checkpoint salvato.

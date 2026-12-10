@@ -5,6 +5,30 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Consigli per la versione attuale
 
+### Teyvat Analytics: ricerca e schede collegate
+
+Apri **Teyvat Analytics** nella barra laterale. L’archivio online si prepara in background all’avvio, senza aprire finestre o coprire altre sezioni. La cache isolata rimane tra un avvio e l’altro; quando la pagina è già pronta, entrare o tornare alla sezione non richiede un altro download. Una prima apertura immediata continua a dipendere dalla connessione.
+
+![Teyvat Analytics](images/teyvat-analytics.jpg)
+
+Le sei icone sono centrate e allineate alla ricerca, senza celle vuote. Il titolo è **Teyvat Analytics**. La ricerca grande centrale rimane; Search e il menu duplicato in alto a destra sono rimossi. World, Story, Lore, Database, Timeline, Graph e Useful sites restano disponibili. I link esterni aprono il browser. Le fonti e il contenuto originale non sono certificati come verità canonica universale.
+
+**Un solo accesso a Personaggi e Armi.** Usa i cataloghi dell’app. Le schede hanno **Dati e build** e **Storia e lore**: quest’ultima apre la pagina narrativa della stessa voce, mantenendo il ritorno alla scheda tecnica. Le corrispondenze verificate coprono127personaggi e253armi. Le voci senza collegamento verificato lo dichiarano e conservano le storie del gioco già presenti. Figure non giocabili e materiali senza scheda tecnica rimangono consultabili tramite ricerca, mondo e grafo dell’archivio; non vengono inventate statistiche. Le citazioni interne conservano i propri riferimenti.
+
+![Storia della stessa scheda personaggio](images/teyvat-entity.jpg)
+
+**Sfondo della versione.** La7.2 usa l’illustrazione della raccolta ufficiale Hour of Ruin, ritoccata su richiesta per eliminare scritte e loghi. Non è una miniatura a collage e non altera i dati del gioco. Gli annunci ufficiali Now Available aggiornano la versione rilevata; trailer e preinstallazioni non la anticipano. Una versione successiva senza un’illustrazione pulita verificata mantiene lo sfondo precedente e segnala l’attesa: nessuna sostituzione automatica con collage o immagini di provenienza incerta.
+
+La pagina online rimane sandboxed, senza API di inventario, scanner e file locali. Le Impostazioni nascondono temporaneamente la vista online e la ripristinano con tema e font aggiornati. L’assenza di rete offre **Riprova**. Corretto il ciclo di riapertura di una stessa scheda durante l’inizializzazione della pagina.
+
+### Avviso degli aggiornamenti del programma
+
+All’avvio dell’app desktop viene controllata la disponibilità di una nuova versione attraverso i metadati firmati della release. Se c’è un aggiornamento appare un banner con **Scarica ora** e una **X a destra**. Non viene scaricato o installato nulla senza il tuo clic. Il banner riserva il suo spazio e non copre il titolo della pagina.
+
+**Scarica ora** apre il medesimo flusso delle Impostazioni e avvia il download verificato; quando pronto salva la configurazione e procede con installazione e riavvio. La **X** nasconde solo quella versione per la sessione corrente: il banner resta chiuso navigando o ricaricando la pagina, torna al prossimo avvio dell’app e riappare se viene rilevata una versione successiva. La chiusura non modifica le preferenze e non disabilita gli aggiornamenti.
+
+Il controllo dei metadati viene ripetuto ogni 15 minuti mentre l’app resta aperta; non blocca l’avvio e non scarica cataloghi o componenti. Offline o senza una versione più recente non viene mostrato un errore bloccante. **Impostazioni → Controlla aggiornamenti dell’app** rimane disponibile con gli stessi comandi. Le immagini della home illustrano un’offerta simulata di aggiornamento, senza dati personali.
+
 ### Nomi personalizzati e attesa adattiva
 
 Lo scanner rilegge la dicitura **Equipped / Equipaggiato** quando il nome non è riconosciuto. Se non trova una corrispondenza esatta, ma le statistiche sono valide, conserva il pezzo con **Equipaggiato — personaggio da verificare** e il nome osservato. Non presume che sia libero e non attribuisce il soprannome a un personaggio: rimane protetto nell’ottimizzatore e non può essere applicato automaticamente, nemmeno togliendo le esclusioni. Valori mancanti, ambigui o impossibili continuano a fermare la lettura.

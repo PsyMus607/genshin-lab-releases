@@ -13,17 +13,17 @@ Explore characters and weapons, follow beta changes, compare teams and make your
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.27/Genshin-Lab-2.10.27-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.27/Genshin-Lab-2.10.27-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.32/Genshin-Lab-2.10.32-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.32/Genshin-Lab-2.10.32-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.27
+## New in 2.10.32
 
-**Custom names no longer block acquisition; the wait between cards adapts to their visual stability.**
+Teyvat Analytics brings together search, panoramic artwork and linked details, with properly centered icons.
 
-- Artifacts with an unknown owner are saved as equipped and awaiting verification; no character is guessed.
-- These items remain protected and excluded from automatic proposals even when exclusion filters are disabled.
-- Earlier progress requires the correct selection and two identical captures of a changed card; redundant image copies are avoided.
+- Six icons centered below search, without the empty space left by the former Characters entry.
+- Clean panoramic artwork and new themed icons; Story keeps its original symbol.
+- Startup preload and linked Characters/Weapons details for Data & builds and Story & lore.
 
 ## Six sections
 
@@ -66,6 +66,9 @@ Choose your featured characters freely. Browse and preview outfits in the Dressi
 <!-- USAGE-TIPS:START -->
 ## Useful settings and tips
 
+- **Teyvat Analytics:** requires Internet and preloads in the background. Characters and Weapons stay in the app catalogs; switch Data & builds / Story & lore inside details. Missing identity matches are stated, never guessed.
+- The far-right X hides that version until the next app launch; navigation and reload do not reopen it.
+- A newer release reopens the notice; updating from Settings remains available as before.
 - Artifacts with an unknown owner are saved as equipped and awaiting verification; no character is guessed.
 - These items remain protected and excluded from automatic proposals even when exclusion filters are disabled.
 - **Scanner starting point:** Start automatic scan begins with the first artifact in the first fully visible row. Move the game list to the top first to scan from the beginning of Inventory. Resume uses the saved checkpoint.
