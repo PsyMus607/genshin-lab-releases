@@ -13,17 +13,17 @@ Explore characters and weapons, follow beta changes, compare teams and make your
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.25/Genshin-Lab-2.10.25-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.25/Genshin-Lab-2.10.25-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.26/Genshin-Lab-2.10.26-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.26/Genshin-Lab-2.10.26-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.25
+## New in 2.10.26
 
-**Start scan consistently begins at the first fully visible row; Resume keeps the saved checkpoint.**
+**An unreadable equipped-character name gets a targeted optical reread before the scan pauses.**
 
-- A new scan selects the first visible artifact instead of inheriting the selection left by the previous session.
-- The selected border is verified after the click, allowing a bounded wait when it is temporarily faint.
-- Resume, saved readings and adaptive scrolling are preserved.
+- Local OCR rereads only the equipped-character footer when its name is unknown.
+- No spelling guesses: the new optical reading must match a catalog character exactly.
+- Artifact stats, selection verification, Stop and saved readings remain protected.
 
 ## Six sections
 

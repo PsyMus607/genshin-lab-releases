@@ -5,6 +5,12 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Consigli per la versione attuale
 
+### Se il nome del personaggio è letto male
+
+Se l’unico problema è il nome nella riga **Equipped / Equipaggiato**, lo scanner rilegge quella sola zona con contrasto dedicato. Il risultato deve corrispondere esattamente a un personaggio del catalogo e l’intera scheda deve superare nuovamente tutti i controlli. Nessun numero viene corretto e non si presume che un artefatto sia libero.
+
+La rilettura si attiva automaticamente soltanto quando necessaria. Se il nome rimane sconosciuto o ambiguo, la scansione si mette ancora in pausa sul pezzo; le letture precedenti restano salvate.
+
 ### Avvia e Riprendi
 
 **Avvia scansione** in modalità **Automatica** seleziona il primo manufatto della prima riga interamente visibile, poi conferma il bordo selezionato prima della lettura. Non usa più la selezione lasciata da una scansione precedente. Non torna automaticamente in cima all’inventario: per acquisire dall’inizio, porta prima la lista in alto nel gioco.

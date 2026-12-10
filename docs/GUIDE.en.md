@@ -5,6 +5,12 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
 
+### If an equipped-character name is misread
+
+When the only problem is the name in the **Equipped** footer, the scanner rereads just that region with dedicated contrast. The fresh optical result must exactly match a catalog character, and the complete card must pass validation again. No numeric values are corrected and the artifact is never assumed to be unequipped.
+
+This retry happens automatically only when needed. Unknown or ambiguous results still pause on the artifact, preserving earlier saved readings.
+
 ### Start and Resume
 
 **Start scan** in **Automatic** mode selects the first artifact in the first fully visible row, then confirms its selected border before reading. It no longer inherits the selection left by a previous scan. It does not automatically scroll to the top of Inventory: move the game list to the top first to scan from its beginning.

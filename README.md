@@ -13,17 +13,17 @@ Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.25/Genshin-Lab-2.10.25-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.25/Genshin-Lab-2.10.25-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.26/Genshin-Lab-2.10.26-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.26/Genshin-Lab-2.10.26-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.25
+## Novità della 2.10.26
 
-**Avvia scansione parte sempre dalla prima riga interamente visibile; Riprendi conserva il punto salvato.**
+**Un nome equipaggiato letto male viene riletto dal suo ritaglio, prima di interrompere la scansione.**
 
-- Una nuova scansione seleziona il primo manufatto visibile, senza ereditare la selezione lasciata dalla sessione precedente.
-- Il bordo della selezione viene verificato dopo il clic, con attesa limitata se è momentaneamente poco visibile.
-- Ripresa, letture salvate e scorrimento adattivo conservati.
+- Rilettura locale della sola dicitura del personaggio quando il nome non è riconosciuto.
+- Nessuna correzione a intuito: serve una corrispondenza esatta con i personaggi del catalogo.
+- Statistiche, conferma della selezione, arresto e letture già salvate restano protetti.
 
 ## Sei sezioni
 
