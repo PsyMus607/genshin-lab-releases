@@ -5,11 +5,11 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Consigli per la versione attuale
 
-### Se il nome del personaggio è letto male
+### Nomi personalizzati e attesa adattiva
 
-Se l’unico problema è il nome nella riga **Equipped / Equipaggiato**, lo scanner rilegge quella sola zona con contrasto dedicato. Il risultato deve corrispondere esattamente a un personaggio del catalogo e l’intera scheda deve superare nuovamente tutti i controlli. Nessun numero viene corretto e non si presume che un artefatto sia libero.
+Lo scanner rilegge la dicitura **Equipped / Equipaggiato** quando il nome non è riconosciuto. Se non trova una corrispondenza esatta, ma le statistiche sono valide, conserva il pezzo con **Equipaggiato — personaggio da verificare** e il nome osservato. Non presume che sia libero e non attribuisce il soprannome a un personaggio: rimane protetto nell’ottimizzatore e non può essere applicato automaticamente, nemmeno togliendo le esclusioni. Valori mancanti, ambigui o impossibili continuano a fermare la lettura.
 
-La rilettura si attiva automaticamente soltanto quando necessaria. Se il nome rimane sconosciuto o ambiguo, la scansione si mette ancora in pausa sul pezzo; le letture precedenti restano salvate.
+Dopo un clic, lo scanner può iniziare prima dei 350 ms soltanto se la selezione è quella attesa, la scheda è diversa da quella precedente e due catture consecutive hanno gli stessi pixel della scheda. Se è identica alla precedente o ancora animata mantiene l’attesa prudenziale. I dati pixel della stessa cattura vengono riutilizzati, senza riutilizzare quelli di una cattura precedente. Restano conferma visiva, controlli delle statistiche, salvataggio per pezzo e arresto. La velocità effettiva dipende dal computer: non è promessa una scansione istantanea.
 
 ### Avvia e Riprendi
 

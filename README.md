@@ -13,17 +13,17 @@ Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.26/Genshin-Lab-2.10.26-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.26/Genshin-Lab-2.10.26-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.27/Genshin-Lab-2.10.27-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.27/Genshin-Lab-2.10.27-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.26
+## Novità della 2.10.27
 
-**Un nome equipaggiato letto male viene riletto dal suo ritaglio, prima di interrompere la scansione.**
+**I nomi personalizzati non fermano più l’acquisizione; l’attesa fra le schede si adatta alla loro stabilità.**
 
-- Rilettura locale della sola dicitura del personaggio quando il nome non è riconosciuto.
-- Nessuna correzione a intuito: serve una corrispondenza esatta con i personaggi del catalogo.
-- Statistiche, conferma della selezione, arresto e letture già salvate restano protetti.
+- I manufatti con proprietario non riconosciuto vengono salvati come equipaggiati da verificare, senza inventare il personaggio.
+- Questi pezzi restano protetti ed esclusi dalle proposte automatiche anche disattivando i filtri di esclusione.
+- Avanzamento anticipato solo con selezione corretta e nuova scheda identica in due catture; meno copie ripetute della stessa immagine.
 
 ## Sei sezioni
 
@@ -66,6 +66,8 @@ Scegli liberamente i personaggi in evidenza. Le skin si consultano e si selezion
 <!-- USAGE-TIPS:START -->
 ## Impostazioni e consigli utili
 
+- I manufatti con proprietario non riconosciuto vengono salvati come equipaggiati da verificare, senza inventare il personaggio.
+- Questi pezzi restano protetti ed esclusi dalle proposte automatiche anche disattivando i filtri di esclusione.
 - **Partenza scanner:** Avvia scansione automatica parte dal primo pezzo della prima riga interamente visibile. Per partire dall’inizio dell’inventario, porta la lista in alto nel gioco. Riprendi usa il checkpoint salvato.
 - **Anteprima e clic Windows:** passa al gioco durante il conto alla rovescia, con Inventario aperto e Finestra senza bordi. La cattura legge il desktop visibile nella posizione del client Genshin. Prima di muovere il puntatore viene riconosciuto l’inventario; le coordinate derivano dalla griglia attuale. Se la cattura è nera o la finestra si sposta, non viene inviato alcun clic. Per riprendere mantieni invariati finestra, ordine e filtri.
 - **Archivio armi:** tutte le armi presenti nella fonte restano visibili, comprese Quartz, The Flagstaff, Amber Bead ed Ebony Bow. Nessuna arma viene esclusa perché manca un’immagine. Quando la fonte non fornisce l’illustrazione, la scheda usa il simbolo autentico del tipo di arma e lo dichiara; nome, statistiche e affinamenti disponibili restano consultabili.

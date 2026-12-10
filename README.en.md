@@ -13,17 +13,17 @@ Explore characters and weapons, follow beta changes, compare teams and make your
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.26/Genshin-Lab-2.10.26-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.26/Genshin-Lab-2.10.26-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.27/Genshin-Lab-2.10.27-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.27/Genshin-Lab-2.10.27-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.26
+## New in 2.10.27
 
-**An unreadable equipped-character name gets a targeted optical reread before the scan pauses.**
+**Custom names no longer block acquisition; the wait between cards adapts to their visual stability.**
 
-- Local OCR rereads only the equipped-character footer when its name is unknown.
-- No spelling guesses: the new optical reading must match a catalog character exactly.
-- Artifact stats, selection verification, Stop and saved readings remain protected.
+- Artifacts with an unknown owner are saved as equipped and awaiting verification; no character is guessed.
+- These items remain protected and excluded from automatic proposals even when exclusion filters are disabled.
+- Earlier progress requires the correct selection and two identical captures of a changed card; redundant image copies are avoided.
 
 ## Six sections
 
@@ -66,6 +66,8 @@ Choose your featured characters freely. Browse and preview outfits in the Dressi
 <!-- USAGE-TIPS:START -->
 ## Useful settings and tips
 
+- Artifacts with an unknown owner are saved as equipped and awaiting verification; no character is guessed.
+- These items remain protected and excluded from automatic proposals even when exclusion filters are disabled.
 - **Scanner starting point:** Start automatic scan begins with the first artifact in the first fully visible row. Move the game list to the top first to scan from the beginning of Inventory. Resume uses the saved checkpoint.
 - **Windows preview and clicks:** switch to the game during the countdown, with Inventory open in Borderless window mode. Capture reads the visible desktop at the Genshin client position. Inventory is recognized before moving the cursor and click coordinates come from the current grid. No click is sent if capture is black or the window moves. Keep window, sorting and filters unchanged when resuming.
 - **Weapon archive:** every named source weapon remains visible, including Quartz, The Flagstaff, Amber Bead and Ebony Bow. Missing artwork never removes a weapon. When the source provides no artwork, the card uses the authentic weapon-type symbol and states this explicitly; available names, stats and refinements remain accessible.

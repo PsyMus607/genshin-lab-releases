@@ -5,11 +5,11 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
 
-### If an equipped-character name is misread
+### Custom names and adaptive waiting
 
-When the only problem is the name in the **Equipped** footer, the scanner rereads just that region with dedicated contrast. The fresh optical result must exactly match a catalog character, and the complete card must pass validation again. No numeric values are corrected and the artifact is never assumed to be unequipped.
+The scanner rereads an unknown **Equipped** footer. If there is no exact catalog match but the stats are valid, it preserves the artifact as **Equipped — character to verify**, together with the observed name. It never assumes the artifact is free or maps a nickname to a guessed character. Such artifacts remain protected from optimization and automatic application even when exclusion filters are disabled. Missing, ambiguous or impossible numeric values still stop reading.
 
-This retry happens automatically only when needed. Unknown or ambiguous results still pause on the artifact, preserving earlier saved readings.
+After a click, reading may start before 350 ms only when the expected cell is selected, the card has changed and two consecutive captures contain identical card pixels. Identical-looking or animated cards retain the conservative wait. Pixel data is reused within the same capture, never across captures. Visual selection, strict stats, per-item saving and Stop remain active. Actual speed depends on the computer; instant scanning is not promised.
 
 ### Start and Resume
 
