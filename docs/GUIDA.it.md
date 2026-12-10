@@ -5,6 +5,12 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Consigli per la versione attuale
 
+### Avvia e Riprendi
+
+**Avvia scansione** in modalità **Automatica** seleziona il primo manufatto della prima riga interamente visibile, poi conferma il bordo selezionato prima della lettura. Non usa più la selezione lasciata da una scansione precedente. Non torna automaticamente in cima all’inventario: per acquisire dall’inizio, porta prima la lista in alto nel gioco.
+
+**Riprendi** continua invece dal punto salvato, dopo i controlli su pagina, ordine e filtri. Se il bordo non viene confermato entro l’attesa prevista, lo scanner si ferma senza saltare il pezzo.
+
 ### Scorrimento automatico dei manufatti
 
 In **Acquisisci → Automatica**, lo scanner misura prima quanto si muove la griglia con uno scatto di rotella. Se gli scatti sono piccoli, raggruppa i successivi (massimo otto per comando), invece di ripetere cattura e attesa per ciascuno scatto. La distanza prevista rimane entro una riga e lascia spazio alla prossima riga non letta.

@@ -13,17 +13,17 @@ Explore characters and weapons, follow beta changes, compare teams and make your
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.24/Genshin-Lab-2.10.24-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.24/Genshin-Lab-2.10.24-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.25/Genshin-Lab-2.10.25-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.25/Genshin-Lab-2.10.25-x64-Setup.exe) |
 
 Already installed? **Settings → Check for app updates**. Your saved data stays on your device.
 
-## New in 2.10.24
+## New in 2.10.25
 
-**The scanner reaches the next artifact row with fewer repeated waits and captures.**
+**Start scan consistently begins at the first fully visible row; Resume keeps the saved checkpoint.**
 
-- After a single-step probe, wheel steps are batched automatically using confirmed visual displacement.
-- Keeps grid overlap and pauses if scrolling passes an unread row.
-- Stop controls, selection checks, saved readings and resume remain available.
+- A new scan selects the first visible artifact instead of inheriting the selection left by the previous session.
+- The selected border is verified after the click, allowing a bounded wait when it is temporarily faint.
+- Resume, saved readings and adaptive scrolling are preserved.
 
 ## Six sections
 
@@ -66,6 +66,7 @@ Choose your featured characters freely. Browse and preview outfits in the Dressi
 <!-- USAGE-TIPS:START -->
 ## Useful settings and tips
 
+- **Scanner starting point:** Start automatic scan begins with the first artifact in the first fully visible row. Move the game list to the top first to scan from the beginning of Inventory. Resume uses the saved checkpoint.
 - **Windows preview and clicks:** switch to the game during the countdown, with Inventory open in Borderless window mode. Capture reads the visible desktop at the Genshin client position. Inventory is recognized before moving the cursor and click coordinates come from the current grid. No click is sent if capture is black or the window moves. Keep window, sorting and filters unchanged when resuming.
 - **Weapon archive:** every named source weapon remains visible, including Quartz, The Flagstaff, Amber Bead and Ebony Bow. Missing artwork never removes a weapon. When the source provides no artwork, the card uses the authentic weapon-type symbol and states this explicitly; available names, stats and refinements remain accessible.
 - **Windows updates:** Settings → Check for app updates. The helper uses a temporary copy of bundled Python outside the installation being replaced. The app closes only after the helper is ready; installation and restart are automatic. If an older updater (such as 2.10.12) cannot start at all, one initial repair is needed by installing this version in the same folder without uninstalling. This is not the normal process for subsequent updates.

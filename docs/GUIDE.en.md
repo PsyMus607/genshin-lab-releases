@@ -5,6 +5,12 @@
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
 
+### Start and Resume
+
+**Start scan** in **Automatic** mode selects the first artifact in the first fully visible row, then confirms its selected border before reading. It no longer inherits the selection left by a previous scan. It does not automatically scroll to the top of Inventory: move the game list to the top first to scan from its beginning.
+
+**Resume** continues from the saved checkpoint after checking the page, sorting and filters. If selection cannot be confirmed within the bounded wait, scanning stops without skipping the artifact.
+
 ### Automatic artifact scrolling
 
 In **Acquire → Automatic**, the scanner first measures grid motion from one wheel step. Small steps are then batched (up to eight per command), avoiding a separate capture and wait for every single step. Predicted distance stays within one row and reserves space for the next unread row.

@@ -13,17 +13,17 @@ Esplora personaggi e armi, segui le novità beta, confronta squadre e usa i tuoi
 
 | Linux x86_64 | Windows 10 / 11 x64 |
 | :---: | :---: |
-| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.24/Genshin-Lab-2.10.24-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.24/Genshin-Lab-2.10.24-x64-Setup.exe) |
+| [AppImage](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.25/Genshin-Lab-2.10.25-x86_64.AppImage) | [Installer .exe](https://github.com/PsyMus607/genshin-lab-releases/releases/download/v2.10.25/Genshin-Lab-2.10.25-x64-Setup.exe) |
 
 Hai già l’app? **Impostazioni → Controlla aggiornamenti dell’app**. I dati salvati restano sul tuo dispositivo.
 
-## Novità della 2.10.24
+## Novità della 2.10.25
 
-**Lo scanner scende alla riga successiva con meno attese e verifiche ripetute.**
+**Avvia scansione parte sempre dalla prima riga interamente visibile; Riprendi conserva il punto salvato.**
 
-- Dopo uno scatto di misura, raggruppa automaticamente gli scatti di rotella in base allo spostamento osservato.
-- Mantiene la sovrapposizione della griglia e si ferma se rischia di oltrepassare una riga non letta.
-- Arresto, controlli della selezione, salvataggio e ripresa restano disponibili.
+- Una nuova scansione seleziona il primo manufatto visibile, senza ereditare la selezione lasciata dalla sessione precedente.
+- Il bordo della selezione viene verificato dopo il clic, con attesa limitata se è momentaneamente poco visibile.
+- Ripresa, letture salvate e scorrimento adattivo conservati.
 
 ## Sei sezioni
 
@@ -66,6 +66,7 @@ Scegli liberamente i personaggi in evidenza. Le skin si consultano e si selezion
 <!-- USAGE-TIPS:START -->
 ## Impostazioni e consigli utili
 
+- **Partenza scanner:** Avvia scansione automatica parte dal primo pezzo della prima riga interamente visibile. Per partire dall’inizio dell’inventario, porta la lista in alto nel gioco. Riprendi usa il checkpoint salvato.
 - **Anteprima e clic Windows:** passa al gioco durante il conto alla rovescia, con Inventario aperto e Finestra senza bordi. La cattura legge il desktop visibile nella posizione del client Genshin. Prima di muovere il puntatore viene riconosciuto l’inventario; le coordinate derivano dalla griglia attuale. Se la cattura è nera o la finestra si sposta, non viene inviato alcun clic. Per riprendere mantieni invariati finestra, ordine e filtri.
 - **Archivio armi:** tutte le armi presenti nella fonte restano visibili, comprese Quartz, The Flagstaff, Amber Bead ed Ebony Bow. Nessuna arma viene esclusa perché manca un’immagine. Quando la fonte non fornisce l’illustrazione, la scheda usa il simbolo autentico del tipo di arma e lo dichiara; nome, statistiche e affinamenti disponibili restano consultabili.
 - **Aggiornamento Windows:** Impostazioni → Controlla aggiornamenti dell’app. L’helper usa una copia temporanea del runtime Python incluso, fuori dalla cartella da sostituire. L’app si chiude solo quando l’helper è pronto; installazione e riavvio sono automatici. Se un updater precedente (come quello della 2.10.12) non riesce nemmeno ad avviarsi, serve una prima riparazione installando questa versione nella stessa cartella, senza disinstallare. Non è il percorso richiesto per ogni aggiornamento successivo.
