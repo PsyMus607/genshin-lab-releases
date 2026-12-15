@@ -1,233 +1,323 @@
-# Genshin Lab — User guide
+# Genshin Lab — Illustrated guide 2.10.75
 
-[English](GUIDE.en.md) · [Italiano](GUIDA.it.md)
+[Italiano](GUIDA.it.md) · [Overview](../README.en.md)
 
 <!-- CURRENT-GUIDANCE:START -->
 ## Current usage tips
 
-### Italian translation in Teyvat Analytics
+## Start here
 
-Select **Italiano** in Settings to localize menus, search and controls and automatically translate viewed page text. The bundled OPUS-MT model runs on the PC with two CPU threads: no accounts, keys or subscriptions. Browsing the original archive still requires Internet; translation does not send text online.
+Version 2.10.75 brings together the archive, acquisitions, calculations, advice, materials and Teyvat Analytics. Screenshots with accounts, inventories and goals use demonstration data, not a published user's account.
 
-The first visit takes translation time, with an on-page indicator. Later visits reuse the SSD cache when source text, model and glossary match. **Mostra originale** restores the source; **Mostra italiano** resumes translation. Selecting English restores the English source. Links, citations and numbers are retained. Names without a verified Italian equivalent can remain in their original form.
+**First run:** open the app → browse Characters and Weapons → acquire or review your data → open Helpful advice → choose a team and plan materials. Recommendations never equip items or spend in-game resources.
 
-This is **unofficial machine translation**, not editorial verification of the source. Text inside images and protected code/formulas are not translated. Rejected passages remain in the original with an explicit partial-translation notice and retry control. Complex inline formatting can produce less natural wording.
-
-![Teyvat Analytics in English](images/en/teyvat-analytics.jpg)
-
-### Teyvat Analytics: search and linked details
-
-Open **Teyvat Analytics** in the sidebar. The online archive preloads at startup without opening windows or covering other sections. Its isolated cache survives restarts; a ready page opens or resumes without another download. Opening immediately on a cold startup still depends on the connection.
-
-The six icons are centered and aligned with search, without empty cells. The title is **Teyvat Analytics**. Central search remains; the duplicate top-right Search and menu controls are removed. World, Story, Lore, Database, Timeline, Graph and Useful sites remain available. External links open your browser. Original content and citations are not certified as universal canonical truth.
-
-**One Characters/Weapons entry point.** Use the app catalogs. Details have **Data & builds** and **Story & lore**, opening the narrative page for the same entry with a return to technical data. Verified mappings cover127characters and253weapons. Entries without a verified link say so and retain existing in-game story text. Non-playable figures and materials without technical records remain accessible through archive search, world and graph; no stats are invented. Inline citations retain their targets.
-
-**Version background.** Version7.2 uses artwork from the official Hour of Ruin collection, edited at the user’s request to remove text and logos. It is not a collage thumbnail and does not change game data. Official Now Available announcements update the detected version; trailers and preinstallation notices are ignored. If a later release lacks a verified clean illustration, the previous artwork stays with a pending notice instead of automatically displaying a collage or uncertain image.
-
-The online page remains sandboxed without inventory, scanner or local-file APIs. Settings temporarily hide it and restore the page with updated theme and font. Network failures offer **Retry**. Repeated reopening of the same entry during page initialization has been fixed.
-
-### App update notice
-
-At desktop startup the app checks signed release metadata for a newer version. If one is available, a banner offers **Download now** with an **X on the far right**. Nothing is downloaded or installed without your click. The notice reserves space rather than covering the page heading.
-
-**Download now** opens the same Settings update flow and begins the verified download; when ready it saves configuration and installs/restarts. **X** hides only that version for this application session: navigation and page reload keep it hidden, the next app launch can show it again, and a newer release reopens the notice. Dismissal does not change preferences or disable updates.
-
-Metadata is checked again every 15 minutes while the app stays open, without blocking startup or downloading catalogs/components. Offline or up-to-date installations show no blocking alert. **Settings → Check for app updates** keeps its existing controls. The home screenshots illustrate a simulated update offer with no personal data.
-
-### Custom names and adaptive waiting
-
-The scanner rereads an unknown **Equipped** footer. If there is no exact catalog match but the stats are valid, it preserves the artifact as **Equipped — character to verify**, together with the observed name. It never assumes the artifact is free or maps a nickname to a guessed character. Such artifacts remain protected from optimization and automatic application even when exclusion filters are disabled. Missing, ambiguous or impossible numeric values still stop reading.
-
-After a click, reading may start before 350 ms only when the expected cell is selected, the card has changed and two consecutive captures contain identical card pixels. Identical-looking or animated cards retain the conservative wait. Pixel data is reused within the same capture, never across captures. Visual selection, strict stats, per-item saving and Stop remain active. Actual speed depends on the computer; instant scanning is not promised.
-
-### Start and Resume
-
-**Start scan** in **Automatic** mode selects the first artifact in the first fully visible row, then confirms its selected border before reading. It no longer inherits the selection left by a previous scan. It does not automatically scroll to the top of Inventory: move the game list to the top first to scan from its beginning.
-
-**Resume** continues from the saved checkpoint after checking the page, sorting and filters. If selection cannot be confirmed within the bounded wait, scanning stops without skipping the artifact.
-
-### Automatic artifact scrolling
-
-In **Acquire → Automatic**, the scanner first measures grid motion from one wheel step. Small steps are then batched (up to eight per command), avoiding a separate capture and wait for every single step. Predicted distance stays within one row and reserves space for the next unread row.
-
-Every displacement is still verified visually. Uncertain alignment, stationary scrolling or passing an unread row pauses the scan; this does not certify the end of the inventory. Actual speed also depends on capture and recognition of individual artifacts. No setting changes are required.
-
-**Windows preview and clicks:** switch to the game during the countdown, with Inventory open in Borderless window mode. Capture reads the visible desktop at the Genshin client position. Inventory is recognized before moving the cursor and click coordinates come from the current grid. No click is sent if capture is black or the window moves. Keep window, sorting and filters unchanged when resuming.
-
-**Weapon archive:** every named source weapon remains visible, including Quartz, The Flagstaff, Amber Bead and Ebony Bow. Missing artwork never removes a weapon. When the source provides no artwork, the card uses the authentic weapon-type symbol and states this explicitly; available names, stats and refinements remain accessible.
-
-**Windows scanner:** if the game has higher permissions, scanning stops before sending input. Choose “Restart with Windows permissions” and approve UAC: Acquire reopens with saved data/readings preserved. Cancelling UAC keeps the app open. Use Borderless window, open Inventory and keyboard/mouse. No click is sent without confirmed cursor movement; Save diagnostic retains target/observed coordinates, clipping and integrity levels.
-
-**Windows updates:** Settings → Check for app updates. The helper uses a temporary copy of bundled Python outside the installation being replaced. The app closes only after the helper is ready; installation and restart are automatic. If an older updater (such as 2.10.12) cannot start at all, one initial repair is needed by installing this version in the same folder without uninstalling. This is not the normal process for subsequent updates.
-
-**Windows preview:** press Check preview and switch to Genshin during the countdown. Keep Inventory → Artifacts open. Capture is rejected if the game is covered; after an error, Save diagnostic works even before the first OCR read.
-
-**Weapon icons:** weapon-type symbols ship with the app. Update the program to receive this fix; updating only the archive is not enough. The icons are available without downloaded component files.
-
-**Dialog space:** the sidebar is excluded from the usable content area. Calculator pickers and native dialogs adapt to expanded or collapsed navigation; team groups wrap when space is limited.
-
-**Team testing:** the title is in the top band; Save build, Load build, Export report and Optimize character sit below, directly in the page. Back to teams opens the initial selection. My artifacts is no longer duplicated in the command bar.
-
-### Your personal team ranking
-
-1. Open **Team testing**, select a team and configure characters, weapons, constellations, artifacts and rotation options.
-2. Press **Save to ranking**, check the result and give it a name. The current configuration and result are saved as a separate snapshot.
-3. Open **My team ranking**, also available from the Team testing landing page. **Sort by** switches between **DPS** and **Total damage**. Both values and rotation duration remain visible. Gold, silver and bronze crowns mark the first three positions for the selected metric.
-4. **Open team** restores the configuration in the calculator. **Delete** removes only that entry after confirmation, preserving your inventory, existing builds and saved teams.
-
-Ranked scores are saved results: they do not change when you edit a team and are not automatically recalculated after formula updates. Opening an entry recalculates through the currently installed model. Entry details include calculation conditions, date and model version. Different enemies, critical-hit modes or versions can produce different results; this ranking compares the results you chose to save. Data stays on the device.
-
-The ranking file is included in **Teams and builds** when using selective data retention during Windows uninstall.
-
-### Uninstall on Windows
-
-Open **Settings → Uninstall**. The initial mode retains every selected category: preferences, inventory and history, teams/builds, scans/calibration, exports, downloaded archives and components. Uncheck only the data you want removed. **Uninstall everything** also deletes Genshin Lab saved data. Both modes remove the program and cache. A native confirmation lists what will be kept; Cancel starts nothing.
-
-The command uses the included Windows uninstaller and only operates on Genshin Lab directories, without following links to other folders. Selected data stays in place and is found again when reinstalling with the same data location. Do not start updates simultaneously. This new command is not available in the AppImage edition. Native Windows removal remains to be verified; retention tests use isolated copies.
-
-Windows updates distinguish process startup from installer preflight verification. Early exit is reported immediately with its code and log path. A launch trace is written before starting PowerShell and preflight errors are reported even before acquiring installation ownership. Expired sessions stop without closing the app.
-
-Home includes splash art for Skirk, Yae Miko and Furina and verified catalog portraits. They do not require a previously downloaded archive. Replaced characters retain their own identity and never receive another character’s artwork.
-
-A single whitespace-separated bar after the % terminator of a complete substat is recognized as border noise. The observed value remains unchanged and rolls must validate.
-
-The Windows scanner can move through SendInput when SetCursorPos fails. Actual pointer position, focus, session authorization and stop state are checked before a click; blocked input produces a specific error instead of blind clicking. Independent header OCR may confirm the main stat if the numeric crop loses a digit. Expected values are never inserted as observed readings.
-
-This version fixes weapon refreshes when the Italian record returns an empty name or other localized text. Recovery uses only the English record from the same branch, ID and content hash; existing Italian text stays unchanged. Windows and Linux ship the same reader.
-
-### Six-column catalogs
-
-On desktop, **Characters** and **Weapons** show six cards per row both at the top and after scrolling. Filters move to the left and cards become narrower to make room. Smaller screens retain a responsive column count.
-
-In **Weapons**, below the weapon-type icons, use **1 ★, 2 ★, 3 ★, 4 ★, 5 ★** to filter rarity. Click the selected button again to clear it. The Rarity dropdown and **Clear filters** stay synchronized.
-
-![Characters](images/en/catalog-characters.jpg)
-
-![Weapons](images/en/catalog-weapons.jpg)
-
-### Start from home
-
-Use the sidebar to choose one of six sections. On narrow displays, open it with the menu button. Previously downloaded archive data remains available offline; the first calculation-component download requires Internet access.
-
-| Section | What you can do |
+| I want to… | Go to |
 | --- | --- |
-| **Characters** | Search by name, element, weapon and rarity. Sort by release date or 4★/5★. Open talents, constellations, materials and stats. |
-| **Weapons** | Search by name or ID; filter with weapon-type icons and rarity. Sort by name, rarity or available release date. Open stats, refinements and materials supplied by the saved source. |
-| **Beta updates** | Open a revision, compare before/after and select a portrait for character details. Beta data may change. |
-| **Team testing** | Open a supported laboratory, select a team and compare equipment and damage. If components are missing, open Settings → Updates. |
-| **Acquire** | Choose scope, mode, window and countdown. Check the preview before starting. |
-| **Inventory** | Search saved artifacts. Scroll down to load more: there are no pages to switch. |
+| Read stats and material requirements | Characters / Weapons |
+| Compare saved beta data | Beta changes |
+| Explore stories and places | Teyvat Analytics |
+| Try a build or team | Team testing |
+| Decide what to improve or wish for | Helpful advice |
+| Import what I own | Acquire |
+| Find saved artifacts | Inventory |
+| Change language, appearance or update | Settings |
 
-### Home, Back and Settings
+## 1. Installation and updates
 
-**Home** is in the sidebar and opens the starting screen. Screens do not repeat an inline Home button. **Back** appears only in character and weapon details and restores the previous view, filters and scroll position. Use the sidebar for rosters, inventory, acquisition and team screens. Character and weapon filters use element and weapon-type icons; accessible labels and tooltips retain their names.
+Download **one installer for your operating system** from [release 2.10.75](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.10.75). You do not need to download the technical `update.json` or `.sig` files manually.
 
-**Settings** sits at the bottom left inside the sidebar, including on detail pages. Its icon and tooltip remain reachable on narrow displays. It opens above the current screen: closing it restores the details, filters and position. Change language only in Settings.
+- **Linux x86_64:** save the AppImage, allow execution in file properties and launch it. Existing users should prefer the in-app update and keep using their usual shortcut.
+- **Windows x64:** run the `.exe` installer and follow its steps. Do not remove personal data folders to update. Automatic weapon and character acquisition remains a Linux preview, not a verified Windows scanner.
 
-### Browse and refresh weapons
+### Updating from the app, step by step
 
-Open **Weapons** from the sidebar. Combine search, type and rarity; sort by name, oldest/newest release or rarity. Release dates are shown only when supplied by the source: undated entries stay at the end in both date orders.
+1. Open **Settings** in the sidebar.
+2. Under **App updates**, choose **Check for app updates**.
+3. When a new version appears, choose **Download and restart**. Wait for the download, signature verification and restart; do not shut down during installation.
+4. If a previously interrupted download is already verified, choose **Install and restart**.
+5. After restarting, check the installed version and your builds, teams, inventory and settings. The startup banner offers the same update; dismissing it does not remove updates from Settings.
 
-Details show base ATK with its stated level, secondary stat, a selectable passive from **R1 to R5**, ascension materials and story supplied by the saved source. Selecting a refinement updates the displayed passive. Missing data or images are identified; stats and dates are never invented.
+![Current settings, captured from Linux 2.10.75 without account data](images/settings-2.10.75-en.jpg)
 
-Cosmetic weapon skins are separate from weapons with combat stats: the **26 current skin records, including Stygian skins,** retain distinct **4★ and 5★ versions**. Available elemental appearances depend on the individual source record; completeness across seven images is not claimed for every record. Artwork for the current skins is included in the package; images of other elements are never substituted.
+**Program updates and data updates are different.** The former updates the app; **Update character, weapon and beta archive** refreshes catalog data. **Manage components and catalog** handles calculation components, not your personal acquisitions.
 
-To download new records or refresh the catalog, open **Settings → Updates → Update characters, weapons and beta archive**, including on first use. Individual screens have no Refresh buttons. Opening saved details does not start a download.
+### Why the download is smaller
 
-### Update data or cancel
+The Linux core is **436.7 MiB**, the Windows core **303.0 MiB**. The Italian translation model is a separate **212.1 MiB** component retained across app updates. A fresh machine also needs that download: first-install traffic is greater than the core installer alone.
 
-All update controls are in **Settings → Updates**: the character, weapon and beta archive, Yatta catalog, calculation components and app updates. Data updates open a progress window that blocks other controls. **Cancel** requests a stop: the window remains open until the worker has finished and new temporary files have been removed. Previous data is retained. Cancellation becomes unavailable during final application; wait until it completes. These updates do not have a Pause feature. A canceled notice disappears after **five seconds**; use **X** to dismiss it sooner, including in Settings. This timeout only applies to cancellation notices; it does not hide active progress or errors.
+An existing model is verified and recovered from the previous installation. When missing, the app downloads it from GitHub. Once prepared, **translation works offline**. No text is sent to a translation service. Online Teyvat Analytics pages still require a network connection to load. Do not delete the components folder as if it were disposable cache.
 
-If the service cannot be reached, the window stays blocking and lets you retry reading its status. Errors are shown before closing. On startup, the app may resume displaying an existing local operation; that status check never starts a new download.
+## 2. Characters, weapons and beta changes
 
-### Personalize home and preview outfits
+**Characters:** use search, filters and portraits to open a page and browse available stats, talents, constellations and materials. A catalog entry does not establish account ownership.
 
-Select one of the three featured portraits and press **Choose character**. Search for the character to display: the choice is saved and only changes home, not your team. **Characters to explore** opens a character directly; **Latest changes** opens its beta comparison already expanded.
+**Weapons:** filter by type and rarity and inspect stats and refinements. Account recommendations use acquired copies, including unequipped ones, retaining level and refinement. 1★ and 2★ weapons are not recommended equipment.
 
-On a character page, **Dressing room** previews the selected outfit in that lower section. The main splash artwork stays unchanged. **Outfit story** opens the complete text.
+![Weapon archive](images/weapons-en.jpg)
 
-### Personalize Settings
+**Beta changes:** choose Characters, Weapons or Artifacts, then open an entry and compare **Before / After**. Section navigation jumps to changed content. Removed text alone does not establish a nerf; beta data is not an official release confirmation.
 
-- **Theme:** Dark, Light or System.
-- **Application font:** Outfit, Fraunces or Space Grotesk; immediate preview and automatic persistence throughout the app.
-- **Home animations:** Active, Reduced or Follow system.
-- **Language:** available only here under Appearance: Italian or English, including available translated content.
-- **Updates → Check for app updates:** downloads the signed version and restarts. Builds, teams, inventory and settings are preserved.
-- **Updates:** groups controls for the character, weapon and beta archive, Yatta catalog, calculation components and program. Open Manage components and catalog for calculation data. Each control starts only the selected operation.
+![Beta change comparison](images/en/beta-weapons-2.10.59.png)
 
-Scrollbars are hidden. Use the wheel or touchpad; normal keyboard navigation remains available.
+## 3. Acquire: four separate workflows
 
-### Acquire artifacts while preserving readings
+Open **Acquire**, then choose **Artifacts**, **Weapons**, **Characters** or **Materials**. **Back** returns to the chooser; active acquisition must actually stop before returning.
 
-**Read only** is the default: you select each item. **Automatic** selects and scrolls in the game. Select the first artifact to start from and choose:
+![The four acquisition workflows](images/acquire-workspace-en.png)
 
-| Scope | Includes |
+Before scanning, open the required game screen and follow the app's instructions. Automation uses mouse and keyboard: leave the controls free during acquisition. **Stop** or **Ctrl+Shift+X** interrupts. If an error appears, choose **Save diagnostics** and share it privately, not as a public GitHub attachment.
+
+- **Artifacts:** acquires pieces for Inventory. This release does not replace the existing artifact scanner or its checks.
+- **Weapons:** reads copies with level and refinement; the ordered scan stops when it encounters a 2★ weapon. An equipped weapon's name alone does not represent every owned copy.
+- **Characters:** reads level, constellations and three talents from overview pages. A new scan uses the account visible at startup; resuming remains bound to that session's account. Do not switch accounts during a scan.
+
+![Acquired characters, demonstration data](images/acquire-characters-en.png)
+
+Use **Edit data without a new scan** for manual corrections. Enter base talent levels 1–10; constellation bonuses are handled internally. Original readings remain preserved, and uncertainty must not be turned into certainty. **Plan materials** opens the character's planner.
+
+## 4. Inventory and build testing
+
+In **Inventory**, search and filter saved artifacts to find pieces. In **Team testing**, open an available model and configure characters, constellations, talents, weapons, sets and stats. Compare results with consistent rotations.
+
+![Inventory with demonstration data](images/en/inventory.jpg)
+
+Calculations run locally and depend on the available model. A character in the catalog does not imply a complete damage formula. Bounded searches offer useful alternatives, not a proof of the global optimum. Nothing is automatically applied to the game.
+
+## 5. Helpful advice: from your account to teams
+
+Open **Helpful advice → My account**. Review portraits, levels, constellations, talents and weapon copies. Choose **Analyze my account** or **Recalculate account** after data changes. Progress shows the actual calculation stage; **Stop** ends it.
+
+![Account advice with demonstration data](images/account-workspace-en.jpg)
+
+Owned-equipment teams require distinct valid weapon copies and artifacts; one copy cannot be assigned to two teammates. Theoretical references are separate from inventory-supported results. **View upgrades** compares supported investments; **Plan materials** reuses the planner. Percentages require compatible assumptions and rotations.
+
+## 6. Current and future banners; constellation or R1
+
+In **Helpful advice → Banners**, choose the correct official server, then **Current banners** or **Future banners**. **Refresh banners** checks announcements; errors preserve an older copy with an outdated-source label. Shared 4★ characters in the same period are not needlessly repeated.
+
+![Banners and account advice](images/account-banners-en.jpg)
+
+Choose **Calculate priorities** to read priorities, available teammates and account-specific reasons. Saving wishes can also be a valid result. The alternatives comparison and considered weapon-copy details explain the context.
+
+**Constellation or weapon?** compares the next constellation with the proposed R1 weapon when compatible modeled scenarios exist. You can also open it for an off-banner character under **Rotations and videos**. It does not confirm current weapon availability, guarantee results or estimate a guaranteed wish cost. C6 never becomes a proposed C7. Unconfirmed announcements and unmodeled mechanics remain explicitly uncertain.
+
+## 7. Rotations and videos
+
+Open **Helpful advice → Rotations and videos**, select a **Character**, and choose **All recommended teams** or **With my characters**. The latter requires four acquired identities; it does not by itself establish weapons, sets or other variant conditions.
+
+![Numbered rotations and video references](images/account-guides-en.jpg)
+
+Numbered cards show character and action order. Read **Variant requirements** before using a sequence, then open videos to view the source example. Instructions are documented references, not automated gameplay or a guaranteed rotation for every build.
+
+## 8. Materials and farming: create a goal
+
+1. Open **Acquire → Materials**, or **Plan materials** from a character.
+2. Select a character portrait and target levels and talents.
+3. Create a goal from local data and enter existing stock. Check uncertain quantities in the game.
+4. Under **Characters and materials shown in HUD**, activate goals and select only the materials you want displayed.
+
+![Material planner](images/materials-en.png)
+
+Multiple characters share actual stock: your quantity is not duplicated for each goal. **Saved goal** selects the goal to edit without automatically deactivating others. Checkboxes control visibility; the trash button deletes a goal after confirmation while preserving stock and history.
+
+### Alchemy: actual stock and craftable quantities
+
+With **Alchemy bonus**, a counter may include stock plus craftable quantities from lower-rarity surplus. A label distinguishes the potential total. Progress bars and actual stock do not become crafted items: three green pieces do not mean a blue item has already been crafted. Disable Alchemy bonus to show actual stock alone. No in-game crafting is performed.
+
+## 9. In-game HUD: position, size and reading
+
+In **HUD position and size**, drag the HUD over the example Genshin gameplay screen. Side handles change width or height separately; corner handles change both. Choose **Save position**. **Center at top** restores automatic layout. You can prepare it with the game closed.
+
+![HUD editor using a gameplay screen](images/hud-editor-en.png)
+
+Set **Show names**, **Progress bars**, **Alchemy bonus** and **Show completed**. Under **While playing**, select the Genshin window and desired visibility; **Keep HUD visible** enables continuous display. Start reading **before** collecting and check that the correct window is detected.
+
+The local reader observes on-screen notifications; it does not read game memory or files. It is not an omniscient inventory: spent materials, missed notifications and ambiguous digits may need manual corrections. A saved goal alone does not start reading. **Refresh list** searches again; restore a minimized game window. Advanced options and **Save diagnostics** remain collapsible.
+
+On Linux, free positioning uses X11/XWayland. Windows material reading also requires Microsoft Visual C++ x64 Runtime. Goals, stock and settings persist across restarts.
+
+## 10. Teyvat Analytics and panoramas
+
+Open **Teyvat Analytics** for search, stories, lore, timeline and graph. Online content requires a connection; Italian translation uses the previously prepared local model. Translation is automatic: check important names and passages and consult the original when needed.
+
+![Teyvat Analytics](images/en/teyvat-analytics.jpg)
+
+In the tour, select a region and then a location from its list. 360° points allow looking around; a location with one still image does not become a complete panorama. **Fullscreen** hides controls and leaves the view; **Esc** returns to the window. Keyboard arrows move between places. This is not a continuous navigable reconstruction of the entire world.
+
+![Local tour](images/en/local-tour.jpg)
+
+## 11. Appearance, data and troubleshooting
+
+In **Settings**, choose language, theme, font and animations. Home lets you change featured characters and browse the Dressing room. These preferences are saved.
+
+| Problem | What to do |
 | --- | --- |
-| **Maximum level** | 5★ +20 and 4★ +16. Enable the game’s Max Level filter too. |
-| **Unleveled** | +0 items. |
-| **All levels** | Every level, starting at the selected artifact. |
+| Game not detected | Restore it, refresh the list and check the selected window |
+| Scan stopped or uncertain data | Stop, save diagnostics and review the data instead of repeating random inputs |
+| HUD missing | Check active goals, visible materials, visibility mode and detected window |
+| Calculation unavailable | Check model support; catalog data and formulas are separate |
+| Translation not ready | Let the first model download finish; translation needs no network after setup |
+| Update failed | Preserve data and diagnostics; do not delete personal folders manually |
 
-Verify the window and preview, set Start in, and switch to the game before the countdown ends. Leave mouse, keyboard and RustDesk alone during automation. **Ctrl+Shift+X** or **Stop** interrupts. An unverified-reading pause does not mean the inventory is complete. If an error occurs, **Save diagnostic** now retains a grid crop and selection details alongside the last card. New labels are handled only when the border and overlap can be verified; ambiguous selections remain blocked.
+## 12. Verification for this release
 
-Substats explicitly marked **unactivated**, including a marker wrapped onto the next line, are previews and are not added to active stats. The parser requires explicit, compatible values: it does not repair missing numbers or accept orphan or duplicate markers.
+Linux: installed AppImage startup, 13 screens, local data loading, one bounded calculation, settings and local translation. Signatures, hashes and the update path were checked in an isolated environment. No private account data is included in this release. The artifact scanner is unchanged.
 
-In the verified **DEF 21 → 2]** case, the border entered the OCR crop. The crop now excludes that border. This fix adds no OCR passes or retries and never reconstructs missing stats. Verification used saved screenshots; it was not a new live scan.
+**Windows:** the installer was built and extracted and its payload and metadata verified. Native Windows installation, update and gameplay have not been tested. Publication is authorized with that limitation disclosed; it does not substitute for testing on a Windows PC. Linux checks do not certify every team, video or live scan.
 
-**Discard current readings** only discards the current trial. Imported inventory and previously saved scans remain intact. **Import these readings** replaces the app inventory and retains its previous copy. It does not change artifacts in the game.
+<details>
+<summary>Technical details and acquisition corrections</summary>
 
-On Windows use **Borderless window**. On Linux the current capture mode uses **X11/XWayland**. Recognition supports English and Italian. Automatic mode sends input to the game: no guarantee of zero account risk is made.
+### Persistent translation model
 
-### Saved teams, examples and exports
+Translation uses the same local model. An existing matching model is verified and imported from the previous installation. On a new installation, first use downloads the signed model from GitHub; translation then works offline. The archive can be retained in the dedicated cache for offline reinstallation. App updates do not delete the model. No account or subscription is required.
 
-Opening **Team testing** normally restores saved configuration and variants. Sample teams open a temporary trial separate from ordinary autosave; a page message identifies this mode. Use **Save build** to keep a variant and **Open build** to load it again. If components are missing, install them from Settings → Updates; the lab requires successful activation. Canceling is never treated as completed setup.
+## Acquisition and materials
 
-In the desktop app, downloaded reports, JSON and diagnostics are collected in the app’s **esportazioni** export folder; check the path shown when the export finishes. An external browser uses its own download folder. Exporting does not replace saved inventory or builds.
+**Acquire** provides four illustrated choices: **Artifacts**, **Weapons**, **Characters**, **Materials**. Every section has **Back**. Returning waits for an active or starting scan to stop.
 
-### Use artifacts in your teams
+![Acquire](images/acquire-workspace-en.png)
 
-Open **Optimize with my artifacts** for the intended team. Each physical piece appears once inside a team; alternative teams can reuse it and retain separate builds. Search considers sets, scaling and 2+2 alternatives. Review protections for locked items and artifacts equipped outside the team or with unverified ownership.
+**Characters** shows portraits, levels, constellations and three talents. **Edit without rescanning** preserves original readings; enter invested base talent levels 1–10 when editing. Constellation bonuses are calculated internally. **Plan materials** opens the planner with acquired values.
 
-**Recalculate from scratch** removes preference for the previous proposal. Only Apply changes the local build; nothing is equipped in the game. **Find in game** shows the set, slot, main stat and substats to compare. Akasha averages are references for a specific category, not mandatory targets or a guaranteed rank.
+**Materials & farming:** find a character by portrait and choose target levels and talents. Material cards use genuine images, requirements and editable stock. Shared stock is never duplicated between characters. Hiding an item in the HUD neither deletes nor stops tracking it.
 
-### Read the refreshed overview and compare changes
+![Materials](images/materials-en.png)
 
-Home counts all artifacts in the imported GOOD file, including +0, and refreshes the total when you return. Desktop inventory previews show six cards per row and sample teams show four. Narrower screens adapt the layout.
+**Overlay position and size** uses a genuine locally saved Genshin gameplay screenshot with its minimap, party and controls visible. Drag the HUD, resize width or height with its sides, or both with the corners and select **Save position**. It works with the game closed and uses the same renderer as the actual HUD. Choose **Show names**, **Progress bars**, **Alchemy bonus** and **Show completed**. Alchemy indicates what surplus materials could craft, not actual owned stock.
 
-Screens load shared styles, fonts and appearance preferences before their first paint; the opaque 76-pixel top bar matches the sidebar color. Beta revisions remain separate, without an extra frame around the page. Open a comparison: Before and After span the content width and use both labels and distinct colors, including in the light theme.
+![HUD editor](images/hud-editor-en.png)
 
-OCR diagnostic 11 was reproduced and corrected on saved images: the verified panel edge is excluded from the card body while numeric validation remains strict. Offline validation does not replace a new in-game or native Windows runtime test. Archive data and images download only through the explicit control in Settings → Updates.
+**While playing:** select Genshin and start reading before collecting. **Refresh list** enumerates available windows again. An empty list is retried every three seconds, only while this page is open and reading is stopped. Restore the game if minimized. Detection errors are shown, never replaced with invented windows. Selection is locked while enumerating or reading to avoid unintended target changes. The local reader observes notifications without inspecting game memory or files. **Stop** or **Ctrl+Shift+X** ends reading. The last reading area, history and **Save diagnostic** are in **Diagnostics and advanced settings**. Spent materials and ambiguous amounts require manual review.
 
-### Weapon skins without an image cache
+Stock, goals and layout persist across restarts. This release verifies UI and isolated local persistence; it does not claim a new full-roster trial or a native Windows run. Automatic weapon/character acquisition remains a Linux preview. Windows material reading also requires Microsoft Visual C++ x64 Runtime.
 
-Version 2.10.5 includes artwork for the 26 current skins and their elemental appearances. Valid downloaded images remain preferred; missing or damaged images use the verified packaged copy. Update the app and reopen Weapons to use the fix. No scanner run or inventory replacement is needed.
 
-### Catalog filters and colors
+### Visible goal and HUD shape
 
-Characters and Weapons group search, selectors and Clear filters in the initial toolbar. Element and weapon-type icons are separate from dropdowns and apply the same filters. On wide windows, once the entire toolbar has scrolled out of view, controls move into a reserved column between the main sidebar and catalog. Scrolling back restores their original position; narrow windows retain a wrapping horizontal layout. Elemental symbols and table rows use element colors while cards retain subtle backgrounds.
+**Saved goal** chooses the plan to view or edit without disabling other characters. The command directly below displays **Not in HUD · show…** for an inactive plan. Characters can remain active together and share stock.
 
-### Startup, filters and comparisons
+**While playing** displays the visibility mode. **Keep HUD visible** explicitly switches to continuous visibility. After-pickup visibility remains available.
 
-A single loading view is shown while home initializes. The page appears after restoring the selected character, font and essential images. If loading cannot complete, use Reload. Archives no longer require a Stable/Beta selection: beta profiles remain accessible through Beta changes. Docked filters sit near the edges in reserved space. Comparisons highlight only genuinely changed words in blue in both texts.
+The editor has eight handles: N/S change height, E/W change width, and corners change both. Content fits without stretching icons. **Save position** preserves both dimensions. Old layouts remain valid; **Center at top** restores automatic sizing.
 
-### Weapons of every rarity
+On Linux with DISPLAY, the AppImage uses X11/XWayland for freely positioned overlays. It does not change the desktop session or game files.
 
-The package includes Italian and English data and verified artwork for the current catalog: weapons, appearances and materials. One through five-star weapons use white, green, blue, purple and gold. Basic weapons without a secondary stat or passive say so. Sword of Descension, Kagotsurube Isshin and Predator only show R1 as supplied by the source; Exaiphanes Blade lists no ascension costs in the source. Refinements and materials are never invented.
 
-### Automatic Linux scrolling
+- **Acquired filters:** search by name or ID, element, weapon type and rarity; adjust sorting, view or reset filters.
+- **Beta changes:** Show separates Characters, Weapons and Artifacts. Unverified rarity stays neutral; removed text is not automatically a nerf.
 
-Scanning reuses the wheel device for the session: second and later commands no longer repeat the initial device registration. Stop closes it; window and selection guards remain active. Post-scroll visual stability checks and OCR remain unchanged. All commands and repeated inputs remain active. The saving concerns native waits; total time still depends on the computer and images.
+## Beta changes
 
-### Read values and changes
+Open an entry to compare Before and After. Section navigation jumps to changed content; parameters and original fields stay collapsible. This view shows saved changes: a missing field does not establish that an ability is absent.
 
-Weapon effect percentages, durations and quantities are green. Highlighting preserves the exact source value; available refinement selections update those same values. Beta comparisons use an exact algorithm to distinguish changed words even in long passages. Panels remain neutral and only differing segments are blue. A processing-budget limit is identified without marking entire blocks as changed.
+![Beta changes](images/en/beta-weapons-2.10.59.png)
 
-Wheel direction, step count, order and consecutive identical commands remain intact. Reusing the device avoids repeated registration; it does not remove scrolling actions. Each command retains 100 ms of native waiting and 450 ms of visual stabilization, plus capture and processing. Instant scrolling is not promised without in-game measurements.
+
+**HUD alchemy bonus:** the counter shows owned plus craftable quantities and labels alchemy totals. Progress bars and saved inventory still represent actual owned materials. Disable Alchemy bonus to display only real stock.
+
+
+### Delete a material plan
+
+In **Characters and materials shown in HUD**, the trash button beside each plan turns red on hover. Choose **Delete** to confirm or **Cancel**. The checkbox only controls visibility. Deleting a plan removes that collection’s requirements while keeping shared stock, history and acquired data. All test plans can be removed; after the final plan, the page remains ready to create another. Save or reload pending quantity edits before deleting a plan.
+
+![Delete material plan](images/material-plan-delete-en.png)
+
+
+
+## Advice for your account
+
+Open **Helpful advice → My account**. The workspace contains **My account**, **Banners**, and **Rotations and videos**, and works without an open calculator.
+
+![Account advice](images/account-workspace-en.jpg)
+
+**Analyze my account** reads saved characters, weapons, artifacts and teams. Installed models run sequentially in isolated contexts without changing the open team or its saves. **Stop** or **Close** terminates calculation. Every acquired character remains visible even when no supported formula exists.
+
+Owned-equipment rankings require four distinct weapon copies and twenty distinct valid artifacts. All qualified3/4/5★ copies are considered, including unequipped weapons, retaining refinement, level and ascension:80/80 differs from80/90. A teammate’s weapon is never duplicated; swaps must be compatible. Proposals are never automatically applied to the game.
+
+Theoretical references and beta/future models are separate from current-version recommendations. Joint artifact searches have a1000-evaluation budget per team and are bounded, not a global-optimum guarantee. Unsupported characters or mechanics remain explicitly unmodeled.
+
+**View upgrades** compares characters at level90 and base talents10/10/10 while preserving selected weapons and artifacts. Priorities separate character and individual-talent contributions. **Plan materials** reuses the planner. Percentages require comparable rotations/durations; Energy recovery, survival and execution are not fully simulated.
+
+## Refreshable banners
+
+![Banners](images/account-banners-en.jpg)
+
+The official service is queried without accounts or UIDs. Choose Europe, America, Asia orTW/HK/MO. Opening the tab refreshes a cache older than one hour; **Refresh banners** checks explicitly. Errors preserve an older copy with an outdated-source label. Times use the indicated official server’s explicitUTC offset.
+
+Active banners appear before future announcements. Weapon banners, Chronicled Wish and unconfirmed start dates are separated. Official availability does not establish Yuuki banners.
+
+5★/4★ cards distinguish ownership, uncertain readings and absence established only from complete coverage. They show available teammates, modeled roster opportunities and source-backed conditional synergies. Completing a hypothetical roster does not establish owned equipment or a damage gain.
+
+**Constellation or weapon?** uses supported modeled scenarios, normalizing weapons to90 and the proposed weaponR1. This differs from maximum farming, which preserves current weapons. C6 never becomesC7; changed rotations receive no like-for-like percentage. Server/announcement changes invalidate old comparisons. No spending, pull probability or specific4★ guarantee is inferred.
+
+## Rotations and videos
+
+![Rotations and videos](images/account-guides-en.jpg)
+
+Choose an analyzed team or a documented variant. Requirements check four character IDs, the lead, constellations, weapons, sets and axes when the source needs them. Opaque model versions are not automatically equated to official patches.
+
+The catalog contains13 documented variants. Every one of34 preset entries receives an explicit beta/external/related status; not every entry has complete verified instructions. Sequences come from original sources, never simulated hit times or video titles. Videos retain author, coverage and requirements; metadata was checked, videos were not watched.
+
+Recalculate after editing acquired data or components. Calculations remain limited to supported models: this update does not add a verified formula for every game character. Native Windows gameplay tests remain separate work.
+
+
+### Helpful advice, in the sidebar
+
+Open **Helpful advice** directly from the sidebar. **My account** shows portraits, saved levels, constellations and talents. **Analyze my account** uses the same local models without changing equipment. Calculation progress shows the actual stage, completed models and elapsed time.
+
+**Banners** displays official announcement artwork with character roles and conditions. Shared4★ characters in banners with the same period appear once; different featured characters remain with their banners. **Rotations and videos** provides team search, illustrated selection and numbered steps. Requirements stay visible; sources and technical details can be expanded.
+
+
+### Priorities for your wishes
+
+In **Helpful advice → Banners**, choose **Current banners** or **Future banners**, then **Calculate priorities**. The result explains who to prioritize, the reference team and why; saving wishes can also be the recommendation. A missing model is not evidence that a character is weak. **Compare other characters and weapons** contains alternatives; **Weapon copies considered** shows separate copies and real refinements.
+
+Upgrade comparisons start from the best supported owned alternative at hypothetical level90 with its actual refinement; the new weapon is simulatedR1. Current levels remain visible. Numeric results require four distinct physical weapons and twenty artifacts; acquisitions without verified damage remain composition judgments. Percentages are contextual to available models, not universal rankings or wish-cost estimates.4★ characters are secondary benefits, not guaranteed targets.
+
+![Future banners](images/account-future-en.jpg)
+
+Additional public sources include HoyoBuild and gacha.fyi; projections from other sources remain labeled. Forecast refresh preserves the earlier copy as stale if a site changes format or the lineup cannot be corroborated. A fresh source cannot make a different stale source fresh. Unannounced4★ lineups and weapons are not invented.
+
+### Find teams for a character
+
+In **Rotations and videos**, use the **Character** selector: it also finds teams where the chosen character is a support. **All recommended teams** combines existing presets, guide variants and computed account teams; it does not enumerate every theoretical combination. **With my characters** keeps rosters with four verified acquired identities and excludes future/beta teams. Missing or unverified teammates are indicated; constellations, weapons, sets and variant conditions remain a separate check.
+
+
+### Constellation or weaponR1, even off-banner
+
+In **Rotations and videos**, select a character/team and choose **Compare constellation and R1**. Both cards compare the next constellation and proposed weaponR1 with the same owned baseline; level90 is a weapon-potential projection with the acquired refinements. C6 never produces a proposedC7. The proposed weapon is the model reference, not a banner-availability confirmation or a wish-cost guarantee. Results remain conditional on the build.
+
+An actual action-rotation change or unavailable alternative prevents a direct winner. In the verified SkirkC0→C1 case, the five added automatic hits are not new player inputs: a source-pinned model check establishes unchanged actions. Unknown effects do not inherit this exception. C0–C1 guide requirements describe applicability only.
+
+
+### Account identity for a new character scan
+
+A new scan uses the account visible at startup, without binding it to Yuuki or the preceding scan. Official UID glyphs are separated on the native frame before image reduction and require two agreeing complete readings. Ambiguous digits are never repaired using the preceding account. A real in-scan account switch remains blocked; resume remains bound to its original session and account.
+
+This fix is verified against locally saved frames from the interrupted scan and account-transition tests, without controlling the game. It is not a new complete live scan. The artifact scanner is unchanged.
+
+
+### Constellations and advanced levels
+
+Acquisition distinguishes padlocks from active nodes without opening each constellation. An empty panel is not proof ofC0. Levels up to100 and caps95/100 are supported; uncertain digits are never replaced with an expected value. Manual edits preserve original scan evidence.
+
+Renamed profiles are bound only when visible profile text and the frozen local source identify exactly one character. Textually indistinguishable profiles remain separate and are not matched by resemblance. One uncertain talent no longer erases verified results for the other two. Colored normal attacks may include external bonuses: invested levels remain unknown when the overview cannot establish them.
+
+
+### Saving levels95/100
+
+The acquisition journal also accepts character levels up to100. After a prior **Invalid level** error, reopen Genshin Lab and start a new scan. Weapon level90 remains unchanged. Local verification covers observations, disk journal, reopening, prefix replay and results returned to the Characters page without modifying the account or original sessions.
+
+
+### UID obscured by visual effects
+
+When a UID reading differs from the initial identity, input is held while fresh frames are checked. Recovery requires two consecutive readings matching the initially bound account. At most18 samples are checked and cancellation remains active; digits are not repaired and the bound account is never replaced. A persistent different or unverifiable identity stops scanning. Normal matching checks retain one capture with no added per-character wait.
+
+
+### First weapon row
+
+Thin pale footers could exclude the first and fourth rows despite the scrollbar being at the top. Eight-column spacing, measured row pitch, initial position, account and cancellation checks remain required. Verified on saved frames, not a new live game trial.
+
+</details>
 <!-- CURRENT-GUIDANCE:END -->
-
-![Settings](images/en/settings.jpg)
-
-![Acquire](images/en/scanner.jpg)
-
-
-![Weapons](images/weapons-en.jpg)

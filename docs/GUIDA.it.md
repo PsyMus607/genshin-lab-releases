@@ -1,235 +1,323 @@
-# Genshin Lab — Guida all’uso
+# Genshin Lab — Guida illustrata 2.10.75
 
-[English](GUIDE.en.md) · [Italiano](GUIDA.it.md)
+[English](GUIDE.en.md) · [Presentazione](../README.md)
 
 <!-- CURRENT-GUIDANCE:START -->
 ## Consigli per la versione attuale
 
-### Italiano automatico in Teyvat Analytics
+## Inizia qui
 
-Con **Italiano** nelle Impostazioni, menu, ricerca e comandi vengono localizzati e i testi delle pagine consultate vengono tradotti automaticamente. Il modello OPUS-MT è incluso nell’app e lavora sul PC, con due thread CPU: non occorrono account, chiavi o abbonamenti. La consultazione dell’archivio originale richiede ancora Internet; la traduzione non invia il testo online.
+La 2.10.75 riunisce archivio, acquisizioni, calcoli, consigli, materiali e Teyvat Analytics. Le immagini con account, inventari e obiettivi sono esempi dimostrativi, non dati pubblicati di un utente.
 
-La prima lettura richiede il tempo di traduzione, indicato nella pagina; le visite successive riutilizzano la cache sull’SSD quando testo, modello e glossario non sono cambiati. **Mostra originale** ripristina la fonte; **Mostra italiano** riattiva la traduzione. Scegliendo English nelle Impostazioni ritorna la fonte inglese. Link, citazioni e valori numerici vengono preservati. Nomi senza un equivalente italiano verificato possono restare nella forma originale.
+**Primo utilizzo:** apri l’app → consulta Personaggi e Armi → acquisisci o controlla i tuoi dati → apri Consigli utili → scegli una squadra e pianifica i materiali. Le proposte non equipaggiano oggetti e non spendono risorse nel gioco.
 
-È una **traduzione automatica non ufficiale**, non una revisione editoriale dei contenuti. Testo nelle immagini e contenuti protetti come codice/formule non vengono tradotti. Se un brano non supera i controlli, rimane originale e compare un avviso di traduzione parziale; **Riprova** permette un nuovo tentativo. I paragrafi con formattazione complessa possono avere una resa meno naturale.
-
-![Teyvat Analytics in italiano](images/teyvat-analytics.jpg)
-
-![Articolo con traduzione automatica e riferimenti preservati](images/teyvat-entity.jpg)
-
-### Teyvat Analytics: ricerca e schede collegate
-
-Apri **Teyvat Analytics** nella barra laterale. L’archivio online si prepara in background all’avvio, senza aprire finestre o coprire altre sezioni. La cache isolata rimane tra un avvio e l’altro; quando la pagina è già pronta, entrare o tornare alla sezione non richiede un altro download. Una prima apertura immediata continua a dipendere dalla connessione.
-
-Le sei icone sono centrate e allineate alla ricerca, senza celle vuote. Il titolo è **Teyvat Analytics**. La ricerca grande centrale rimane; Search e il menu duplicato in alto a destra sono rimossi. Mondo, Storia, Approfondimenti, Archivio, Cronologia, Grafo e Siti utili restano disponibili. I link esterni aprono il browser. Le fonti e il contenuto originale non sono certificati come verità canonica universale.
-
-**Un solo accesso a Personaggi e Armi.** Usa i cataloghi dell’app. Le schede hanno **Dati e build** e **Storia e lore**: quest’ultima apre la pagina narrativa della stessa voce, mantenendo il ritorno alla scheda tecnica. Le corrispondenze verificate coprono127personaggi e253armi. Le voci senza collegamento verificato lo dichiarano e conservano le storie del gioco già presenti. Figure non giocabili e materiali senza scheda tecnica rimangono consultabili tramite ricerca, mondo e grafo dell’archivio; non vengono inventate statistiche. Le citazioni interne conservano i propri riferimenti.
-
-**Sfondo della versione.** La7.2 usa l’illustrazione della raccolta ufficiale Hour of Ruin, ritoccata su richiesta per eliminare scritte e loghi. Non è una miniatura a collage e non altera i dati del gioco. Gli annunci ufficiali Now Available aggiornano la versione rilevata; trailer e preinstallazioni non la anticipano. Una versione successiva senza un’illustrazione pulita verificata mantiene lo sfondo precedente e segnala l’attesa: nessuna sostituzione automatica con collage o immagini di provenienza incerta.
-
-La pagina online rimane sandboxed, senza API di inventario, scanner e file locali. Le Impostazioni nascondono temporaneamente la vista online e la ripristinano con tema e font aggiornati. L’assenza di rete offre **Riprova**. Corretto il ciclo di riapertura di una stessa scheda durante l’inizializzazione della pagina.
-
-### Avviso degli aggiornamenti del programma
-
-All’avvio dell’app desktop viene controllata la disponibilità di una nuova versione attraverso i metadati firmati della release. Se c’è un aggiornamento appare un banner con **Scarica ora** e una **X a destra**. Non viene scaricato o installato nulla senza il tuo clic. Il banner riserva il suo spazio e non copre il titolo della pagina.
-
-**Scarica ora** apre il medesimo flusso delle Impostazioni e avvia il download verificato; quando pronto salva la configurazione e procede con installazione e riavvio. La **X** nasconde solo quella versione per la sessione corrente: il banner resta chiuso navigando o ricaricando la pagina, torna al prossimo avvio dell’app e riappare se viene rilevata una versione successiva. La chiusura non modifica le preferenze e non disabilita gli aggiornamenti.
-
-Il controllo dei metadati viene ripetuto ogni 15 minuti mentre l’app resta aperta; non blocca l’avvio e non scarica cataloghi o componenti. Offline o senza una versione più recente non viene mostrato un errore bloccante. **Impostazioni → Controlla aggiornamenti dell’app** rimane disponibile con gli stessi comandi. Le immagini della home illustrano un’offerta simulata di aggiornamento, senza dati personali.
-
-### Nomi personalizzati e attesa adattiva
-
-Lo scanner rilegge la dicitura **Equipped / Equipaggiato** quando il nome non è riconosciuto. Se non trova una corrispondenza esatta, ma le statistiche sono valide, conserva il pezzo con **Equipaggiato — personaggio da verificare** e il nome osservato. Non presume che sia libero e non attribuisce il soprannome a un personaggio: rimane protetto nell’ottimizzatore e non può essere applicato automaticamente, nemmeno togliendo le esclusioni. Valori mancanti, ambigui o impossibili continuano a fermare la lettura.
-
-Dopo un clic, lo scanner può iniziare prima dei 350 ms soltanto se la selezione è quella attesa, la scheda è diversa da quella precedente e due catture consecutive hanno gli stessi pixel della scheda. Se è identica alla precedente o ancora animata mantiene l’attesa prudenziale. I dati pixel della stessa cattura vengono riutilizzati, senza riutilizzare quelli di una cattura precedente. Restano conferma visiva, controlli delle statistiche, salvataggio per pezzo e arresto. La velocità effettiva dipende dal computer: non è promessa una scansione istantanea.
-
-### Avvia e Riprendi
-
-**Avvia scansione** in modalità **Automatica** seleziona il primo manufatto della prima riga interamente visibile, poi conferma il bordo selezionato prima della lettura. Non usa più la selezione lasciata da una scansione precedente. Non torna automaticamente in cima all’inventario: per acquisire dall’inizio, porta prima la lista in alto nel gioco.
-
-**Riprendi** continua invece dal punto salvato, dopo i controlli su pagina, ordine e filtri. Se il bordo non viene confermato entro l’attesa prevista, lo scanner si ferma senza saltare il pezzo.
-
-### Scorrimento automatico dei manufatti
-
-In **Acquisisci → Automatica**, lo scanner misura prima quanto si muove la griglia con uno scatto di rotella. Se gli scatti sono piccoli, raggruppa i successivi (massimo otto per comando), invece di ripetere cattura e attesa per ciascuno scatto. La distanza prevista rimane entro una riga e lascia spazio alla prossima riga non letta.
-
-Ogni spostamento viene ancora verificato visivamente. Se l’allineamento è incerto, la griglia non si muove o una riga da leggere viene oltrepassata, la scansione va in pausa: non certifica la fine dell’inventario. I tempi effettivi dipendono anche dalla cattura e dal riconoscimento del singolo manufatto. Non serve cambiare impostazioni.
-
-**Anteprima e clic Windows:** passa al gioco durante il conto alla rovescia, con Inventario aperto e Finestra senza bordi. La cattura legge il desktop visibile nella posizione del client Genshin. Prima di muovere il puntatore viene riconosciuto l’inventario; le coordinate derivano dalla griglia attuale. Se la cattura è nera o la finestra si sposta, non viene inviato alcun clic. Per riprendere mantieni invariati finestra, ordine e filtri.
-
-**Archivio armi:** tutte le armi presenti nella fonte restano visibili, comprese Quartz, The Flagstaff, Amber Bead ed Ebony Bow. Nessuna arma viene esclusa perché manca un’immagine. Quando la fonte non fornisce l’illustrazione, la scheda usa il simbolo autentico del tipo di arma e lo dichiara; nome, statistiche e affinamenti disponibili restano consultabili.
-
-**Scanner Windows:** se il gioco ha permessi superiori, la scansione si ferma prima di inviare input. Premi «Riavvia con permessi Windows» e conferma UAC: si riapre Acquisisci, mantenendo dati e letture. Se annulli UAC l’app resta aperta. Usa Finestra senza bordi, Inventario aperto e mouse/tastiera. Un puntatore non confermato non riceve clic; Salva diagnosi conserva coordinate attese/osservate, vincoli e livelli di integrità.
-
-**Aggiornamento Windows:** Impostazioni → Controlla aggiornamenti dell’app. L’helper usa una copia temporanea del runtime Python incluso, fuori dalla cartella da sostituire. L’app si chiude solo quando l’helper è pronto; installazione e riavvio sono automatici. Se un updater precedente (come quello della 2.10.12) non riesce nemmeno ad avviarsi, serve una prima riparazione installando questa versione nella stessa cartella, senza disinstallare. Non è il percorso richiesto per ogni aggiornamento successivo.
-
-**Anteprima Windows:** premi Controlla anteprima e passa a Genshin durante il conto alla rovescia. Mantieni aperto Inventario → Manufatti. La cattura viene rifiutata se il gioco è coperto; dopo un errore puoi usare Salva diagnosi anche senza una prima lettura OCR.
-
-**Icone delle armi:** i simboli del tipo di arma sono inclusi nell’app. Per ricevere questa correzione aggiorna il programma; non basta aggiornare soltanto l’archivio. I simboli vengono mostrati anche senza la cartella dei componenti scaricati.
-
-**Spazio delle finestre:** la barra laterale è esclusa dall’area utilizzabile. I selettori del calcolatore e le finestre native si adattano alla barra aperta o ridotta; i gruppi dei team passano su più righe quando lo spazio diminuisce.
-
-**Test squadre:** il titolo è nella barra superiore; Salva build, Apri build, Esporta report e Ottimizza personaggio sono sotto, direttamente nella pagina. «Torna ai team» riapre la selezione iniziale. «I miei manufatti» non è più duplicato nella barra dei comandi.
-
-### La classifica dei tuoi team
-
-1. Apri **Test squadre**, scegli una squadra e imposta personaggi, armi, costellazioni, manufatti e opzioni della rotazione.
-2. Premi **Salva in classifica**, controlla il risultato e assegna un nome. Viene conservata una copia della configurazione e del risultato corrente.
-3. Apri **Classifica dei miei team**, disponibile anche dalla pagina iniziale di Test squadre. Il menu **Ordina per** alterna **DPS** e **Danno totale**. Entrambi i valori e la durata restano visibili. Le prime tre posizioni del criterio selezionato ricevono una corona oro, argento e bronzo.
-4. **Apri team** ripristina la configurazione nel calcolatore. **Elimina** rimuove soltanto quella voce, dopo conferma: inventario, build e squadre già salvati restano intatti.
-
-I punteggi in classifica sono risultati salvati: non cambiano modificando il team e non vengono aggiornati automaticamente dopo un aggiornamento delle formule. Aprendo una voce, il calcolatore ricalcola con il modello attualmente installato. Nei dettagli della voce trovi condizioni, data e versione del modello. Nemici, modalità critici o versioni diverse possono dare risultati diversi: la classifica confronta i risultati che hai scelto di salvare. I dati restano sul dispositivo.
-
-Il salvataggio della classifica è incluso nella categoria **Squadre e build** della disinstallazione Windows con conservazione selezionata.
-
-### Disinstallare su Windows
-
-Apri **Impostazioni → Disinstallazione**. La modalità iniziale conserva tutte le categorie selezionate: preferenze, inventario e copie precedenti, squadre/build, scansioni/calibrazione, esportazioni, archivi e componenti scaricati. Deseleziona soltanto ciò che vuoi eliminare. **Disinstalla tutto** elimina anche i dati salvati di Genshin Lab. In entrambi i casi programma e cache sono rimossi. Una conferma nativa mostra cosa verrà conservato; Annulla non avvia nulla.
-
-Il comando usa il disinstallatore Windows incluso e opera soltanto sulle cartelle di Genshin Lab, senza seguire collegamenti verso altre cartelle. I dati selezionati rimangono nella stessa posizione e vengono ritrovati reinstallando con la stessa posizione dei dati. Non avviare operazioni di aggiornamento contemporaneamente. Il nuovo comando non è disponibile nell’edizione AppImage. La rimozione reale nativa Windows resta da verificare: i test di conservazione sono eseguiti su copie isolate.
-
-L’aggiornamento Windows distingue l’avvio del processo dalla verifica preliminare dell’installer. Un’uscita anticipata viene riportata subito, con codice e percorso del log. La traccia di avvio è scritta prima di lanciare PowerShell; gli errori preliminari sono segnalati anche prima di acquisire il blocco dell’installazione. Una sessione scaduta viene fermata senza chiudere l’app.
-
-La Home include le splash art di Skirk, Yae Miko e Furina e i ritratti verificati del catalogo. Non richiedono un archivio già scaricato. I personaggi sostituiti conservano la propria identità: non vengono mostrati con l’immagine di un altro personaggio.
-
-Una barra isolata e separata da spazi dopo il simbolo % di una substat completa viene riconosciuta come rumore di bordo. Il valore letto resta invariato; i roll devono essere validi.
-
-Lo scanner Windows dispone di un movimento alternativo SendInput quando SetCursorPos fallisce. La posizione reale, il focus, l’autorizzazione della sessione e l’arresto vengono verificati prima del clic; se Windows blocca l’input, compare un errore specifico invece di procedere alla cieca. La lettura OCR indipendente dell’intestazione può confermare la statistica principale quando il ritaglio numerico perde una cifra. I valori attesi non vengono inseriti come letture.
-
-Questa versione corregge l’aggiornamento armi quando la scheda italiana restituisce un nome o altro testo vuoto. Il recupero usa esclusivamente la scheda inglese dello stesso ramo, ID e hash dei contenuti; i testi italiani presenti restano invariati. Windows e Linux includono lo stesso codice di lettura.
-
-### Cataloghi a sei colonne
-
-Nella vista desktop, **Personaggi** e **Armi** mostrano sei schede per riga sia in alto sia dopo lo scorrimento. I filtri passano a sinistra e le schede si restringono per lasciare loro spazio. Su schermi piccoli il numero di colonne si adatta.
-
-In **Armi**, sotto le icone dei tipi trovi **1 ★, 2 ★, 3 ★, 4 ★, 5 ★**: premi un pulsante per filtrare la rarità e premilo ancora per toglierlo. Il menu Rarità e **Azzera filtri** restano sincronizzati.
-
-![Characters](images/catalog-characters.jpg)
-
-![Weapons](images/catalog-weapons.jpg)
-
-### Parti dalla home
-
-Usa la barra laterale per scegliere una delle sei sezioni. Sui display stretti aprila con il pulsante menu. Archivio e dati già scaricati restano disponibili offline; il primo download dei componenti di calcolo richiede Internet.
-
-| Sezione | Cosa puoi fare |
+| Voglio… | Dove andare |
 | --- | --- |
-| **Personaggi** | Cerca per nome, elemento, arma e rarità. Ordina per uscita crescente/decrescente o 4★/5★. Apri talenti, costellazioni, materiali e statistiche. |
-| **Armi** | Cerca per nome o ID; filtra per tipo con le icone e per rarità. Ordina per nome, rarità o data disponibile. Apri statistiche, affinamenti e materiali presenti nella fonte locale. |
-| **Novità beta** | Apri una revisione, confronta prima/dopo e seleziona il ritratto per la scheda del personaggio. I dati beta possono cambiare. |
-| **Test squadre** | Apri un laboratorio supportato, scegli la squadra e confronta equipaggiamento e danni. Se mancano i componenti, apri Impostazioni → Aggiornamenti. |
-| **Acquisisci** | Scegli ambito, modalità, finestra e conto alla rovescia. Controlla l’anteprima prima di iniziare. |
-| **Inventario** | Cerca tra i manufatti salvati. Scorri verso il basso per caricare altri pezzi: non ci sono pagine da cambiare. |
+| Consultare statistiche e materiali | Personaggi / Armi |
+| Leggere le differenze dei dati beta | Novità beta |
+| Esplorare storia e luoghi | Teyvat Analytics |
+| Provare una build o una squadra | Test squadre |
+| Capire cosa migliorare o per chi pullare | Consigli utili |
+| Importare ciò che possiedo | Acquisisci |
+| Cercare i manufatti salvati | Inventario |
+| Cambiare lingua, aspetto o aggiornare | Impostazioni |
 
-### Home, Indietro e Impostazioni
+## 1. Installazione e aggiornamento
 
-**Home** si trova nella barra laterale e torna alla schermata iniziale. Le schermate non ripetono il pulsante Home. **Indietro** compare soltanto nei dettagli di personaggi e armi: torna alla vista precedente conservandone filtri e scorrimento. Gli elenchi, l’inventario, l’acquisizione e le pagine delle squadre si raggiungono dalla barra laterale. Le icone nei filtri di Personaggi e Armi indicano elemento o tipo di arma; il nome rimane disponibile nell’etichetta accessibile e nel suggerimento.
+Scarica **un solo installer per il tuo sistema** dalla [release 2.10.75](https://github.com/PsyMus607/genshin-lab-releases/releases/tag/v2.10.75). Non serve scaricare manualmente i file tecnici `update.json` e `.sig`.
 
-**Impostazioni** si trova in basso a sinistra, dentro la barra laterale, anche nelle schede. Sui display stretti resta raggiungibile con la sua icona e il suggerimento. Si apre sopra la schermata corrente: chiudendola ritrovi scheda, filtri e posizione. La lingua si sceglie solo nelle Impostazioni.
+- **Linux x86_64:** salva l’AppImage, abilita l’esecuzione nelle proprietà del file e avviala. Se hai già Genshin Lab, preferisci l’aggiornamento dall’app e continua a usare il collegamento abituale.
+- **Windows x64:** apri l’installer `.exe` e segui la procedura. Non eliminare le cartelle dei dati per aggiornare. L’acquisizione automatica di armi e personaggi rimane un’anteprima Linux; non viene presentata come scanner Windows verificato.
 
-### Consulta e aggiorna le armi
+### Aggiornare dall’app, passo per passo
 
-Apri **Armi** dalla barra laterale. Combina ricerca, tipo e rarità; ordina per nome, uscita crescente/decrescente o rarità. Una data di uscita compare solo se fornita dalla fonte: le voci senza data restano in fondo a entrambi gli ordinamenti cronologici.
+1. Apri **Impostazioni** dal menu laterale.
+2. In **Aggiornamenti dell’app**, premi **Controlla aggiornamenti dell’app**.
+3. Se compare una nuova versione, premi **Scarica e riavvia** e attendi download, verifica della firma e riavvio. Non chiudere il computer durante l’installazione.
+4. Se trovi un download già pronto dopo una precedente interruzione, premi **Installa e riavvia**.
+5. Dopo il riavvio controlla la versione e ritrova build, squadre, inventario e impostazioni. Il banner di avvio offre lo stesso aggiornamento; chiuderlo non elimina la possibilità di aggiornare dalle Impostazioni.
 
-La scheda mostra ATT base con il livello indicato, statistica secondaria, passivo selezionabile da **R1 a R5**, materiali di ascensione e storia presenti nella fonte locale. Cambiare affinamento aggiorna il testo del passivo mostrato. Dati o immagini mancanti sono dichiarati; non vengono inventate statistiche o date.
+![Impostazioni attuali, catturate dalla 2.10.75 Linux senza dati account](images/settings-2.10.75-it.jpg)
 
-Gli aspetti cosmetici delle armi sono distinti dalle armi con statistiche di combattimento: le **26 skin attualmente presenti, comprese quelle Stygian,** mantengono separate le versioni **4★ e 5★**. Le varianti elementali disponibili dipendono dalla singola voce della fonte; non tutte le voci sono dichiarate complete di sette immagini. Le immagini delle skin attuali sono incluse nel pacchetto; non vengono sostituite con immagini di altri elementi.
+**Aggiornare l’app e aggiornare i dati sono due cose diverse.** Il primo aggiorna il programma; **Aggiorna archivio personaggi, armi e beta** aggiorna i cataloghi. **Gestisci componenti e catalogo** riguarda i componenti dei calcoli, non le tue acquisizioni personali.
 
-Per ottenere nuove schede o aggiornare il catalogo apri **Impostazioni → Aggiornamenti → Aggiorna archivio personaggi, armi e beta**, anche al primo utilizzo. Non ci sono pulsanti Aggiorna nelle singole schermate. Aprire una scheda salvata non avvia download.
+### Perché il download è più piccolo
 
-### Aggiorna i dati o annulla
+Il core Linux pesa **436,7 MiB**, quello Windows **303,0 MiB**. Il modello italiano è un componente separato di **212,1 MiB**, conservato tra gli aggiornamenti. Il primo utilizzo su una macchina senza modello richiede anche questo download: il totale iniziale non coincide con il solo installer.
 
-Tutti i comandi sono raccolti in **Impostazioni → Aggiornamenti**: archivio personaggi, armi e beta, catalogo Yatta, componenti di calcolo e aggiornamenti dell’app. Gli aggiornamenti dei dati aprono una finestra con avanzamento che blocca gli altri comandi. **Annulla** richiede l’arresto: la finestra rimane aperta finché il lavoro è terminato e i nuovi file temporanei sono stati rimossi. I dati precedenti restano conservati. Durante l’applicazione finale l’annullamento non è più disponibile; attendi il completamento. Non è prevista una funzione Pausa per questi aggiornamenti. L’avviso di annullamento si chiude automaticamente dopo **5 secondi**; premi **X** per chiuderlo prima, anche nelle Impostazioni. La scadenza riguarda soltanto l’avviso di annullamento: avanzamento attivo ed errori non vengono nascosti da questo timer.
+Il modello già presente viene verificato e recuperato dall’installazione precedente. Quando manca, l’app lo scarica da GitHub; una volta preparato, **la traduzione funziona offline**. Nessun testo viene inviato a un servizio di traduzione. Le pagine online di Teyvat Analytics richiedono comunque Internet per essere caricate. Non eliminare la cartella dei componenti pensando che sia una cache inutile.
 
-Se il servizio non risponde, la finestra conserva il blocco e permette di riprovare la lettura dello stato. Un errore viene mostrato prima della chiusura. All’avvio l’app può ritrovare un’operazione locale già in corso; questo controllo non avvia un nuovo download.
+## 2. Personaggi, armi e novità beta
 
-### Personalizza la home e consulta gli abiti
+**Personaggi:** usa ricerca, filtri e ritratti per aprire una scheda; consulta statistiche, talenti, costellazioni e materiali disponibili. Il catalogo descrive il gioco: non prova che tu possieda il personaggio.
 
-Seleziona uno dei tre ritratti in evidenza e premi **Scegli personaggio**. Cerca il personaggio da mostrare: la scelta è salvata e cambia solo la home, non la squadra. Le schede in **Personaggi da esplorare** aprono direttamente il personaggio; **Ultime modifiche** apre il suo confronto beta già espanso.
+**Armi:** filtra tipo e rarità, poi consulta statistiche e rifiniture. I consigli basati sul tuo account usano le copie acquisite, comprese quelle non equipaggiate, mantenendo livello e rifinitura. Le armi 1★ e 2★ non sono proposte come equipaggiamento consigliato.
 
-Nella scheda, **Camerino** mostra l’abito selezionato nella parte inferiore. La splash art principale resta invariata. **Storia dell’abito** apre i testi completi.
+![Archivio armi](images/weapons-it.jpg)
 
-### Personalizza le Impostazioni
+**Novità beta:** scegli Personaggi, Armi o Manufatti; apri una voce e confronta **Prima / Dopo**. L’indice porta alla parte modificata. Un testo rimosso non dimostra da solo un nerf, e dati beta non equivalgono a una conferma ufficiale.
 
-- **Tema:** Scuro, Chiaro o Sistema.
-- **Carattere dell’app:** Outfit, Fraunces o Space Grotesk; anteprima immediata e salvataggio automatico per tutta l’app.
-- **Animazioni della home:** Attive, Ridotte o Segui il sistema.
-- **Lingua:** disponibile solo qui, nella sezione Aspetto: italiano o inglese. Cambia interfaccia e contenuti tradotti disponibili.
-- **Aggiornamenti → Controlla aggiornamenti dell’app:** scarica la versione firmata e riavvia. Build, squadre, inventario e impostazioni vengono conservati.
-- **Aggiornamenti:** raccoglie i comandi per archivio personaggi, armi e beta, catalogo Yatta, componenti di calcolo e programma. Apri Gestisci componenti e catalogo per le operazioni sui dati di calcolo. Ogni comando avvia soltanto l’operazione scelta.
+![Confronto delle novità beta](images/it/beta-weapons-2.10.59.png)
 
-Le barre di scorrimento sono nascoste. Usa rotellina o touchpad; rimangono disponibili anche i normali comandi da tastiera.
+## 3. Acquisisci: quattro percorsi separati
 
-### Acquisisci senza perdere le letture
+Apri **Acquisisci**, poi scegli **Artefatti**, **Armi**, **Personaggi** oppure **Materiali**. **Indietro** torna alla scelta; con un’acquisizione attiva, attendi prima l’arresto reale.
 
-**Solo lettura** è la modalità iniziale: selezioni tu i pezzi. **Automatica** seleziona e scorre nel gioco. Seleziona il primo manufatto da cui partire e scegli:
+![Le quattro scelte di Acquisisci](images/acquire-workspace-it.png)
 
-| Ambito | Cosa include |
+Prima di una scansione apri la schermata richiesta nel gioco e segui le indicazioni dell’app. L’automazione usa mouse e tastiera: lasciali liberi durante la prova. **Ferma** o **Ctrl+Maiusc+X** interrompe l’acquisizione. Se compare un errore, usa **Salva diagnostica**: inviala privatamente, non come allegato pubblico di GitHub.
+
+- **Artefatti:** acquisisce i pezzi per l’Inventario. I controlli e lo scanner esistenti non vengono sostituiti da questa release.
+- **Armi:** legge le copie con livelli e rifiniture; la scansione ordinata si ferma incontrando un’arma 2★. Non basta il nome dell’arma equipaggiata per rappresentare tutte le copie possedute.
+- **Personaggi:** legge livello, costellazioni e i tre talenti dai riepiloghi. Una nuova scansione usa l’account visibile all’avvio; riprendere una sessione resta legato all’account di quella sessione. Non cambiare account durante la scansione.
+
+![Dati dei personaggi acquisiti, esempio dimostrativo](images/acquire-characters-it.png)
+
+Per correggere un dato usa **Modifica dati senza nuova scansione**. Inserisci il livello base dei talenti 1–10: i bonus delle costellazioni sono gestiti internamente. Le letture originali restano conservate; un dato incerto non deve essere trasformato in una certezza. **Pianifica materiali** apre il planner del personaggio.
+
+## 4. Inventario e prove delle build
+
+In **Inventario** cerca e filtra i manufatti salvati per trovare i pezzi. In **Test squadre** apri un modello disponibile, configura personaggi, costellazioni, talenti, armi, set e statistiche; confronta i risultati mantenendo coerente la rotazione.
+
+![Inventario con dati dimostrativi](images/inventory.jpg)
+
+I calcoli sono locali e dipendono dal modello disponibile. Un personaggio nel catalogo non implica una formula di danno completa. Una ricerca delimitata propone alternative utili, ma non dimostra il miglior equipaggiamento fra ogni combinazione possibile. Nessuna modifica viene applicata automaticamente al gioco.
+
+## 5. Consigli utili: dal tuo account alle squadre
+
+Apri **Consigli utili → Il mio account**. Controlla ritratti, livelli, costellazioni, talenti e copie delle armi; premi **Analizza il mio account** o **Ricalcola account** quando i dati cambiano. Il calcolo mostra fase e avanzamento reale; **Interrompi** termina il lavoro.
+
+![Consigli utili con dati dimostrativi](images/account-workspace-it.jpg)
+
+Le squadre con equipaggiamento posseduto richiedono copie arma e manufatti distinti validi: una stessa copia non può essere assegnata a due compagni. I riferimenti teorici sono distinti dai risultati sostenuti dall’inventario. **Vedi miglioramenti** confronta gli investimenti supportati; **Pianifica materiali** riusa il planner. Le percentuali sono confrontabili soltanto con ipotesi e rotazioni compatibili.
+
+## 6. Banner attuali, futuri e costellazione oppure R1
+
+In **Consigli utili → Banner**, scegli il server ufficiale corretto, poi **Banner attuali** oppure **Banner futuri**. **Aggiorna banner** controlla gli annunci; in caso di errore la copia precedente rimane segnalata come non aggiornata. I 4★ condivisi nello stesso periodo non vengono ripetuti inutilmente.
+
+![Banner e consigli](images/account-banners-it.jpg)
+
+Premi **Calcola chi conviene** per leggere priorità, compagni disponibili e ragioni legate al tuo account. Anche conservare i desideri può essere un risultato sensato. **Confronto con gli altri personaggi e armi** e **Copie arma considerate** permettono di capire il contesto.
+
+**Costellazione o arma?** confronta la prossima costellazione con l’arma proposta R1 quando esistono scenari modellati confrontabili. Puoi aprirlo anche da un personaggio in **Rotazioni e video**, fuori dai banner. Non significa che l’arma sia ora disponibile, né garantisce un risultato o un costo dei desideri. C6 non genera una proposta C7. Annunci non confermati e meccaniche non calcolabili restano tali.
+
+## 7. Rotazioni e video
+
+Apri **Consigli utili → Rotazioni e video**, seleziona un **Personaggio** e scegli **Tutti i team consigliati** oppure **Con i miei personaggi**. Il secondo filtro richiede le quattro identità acquisite: non certifica da solo armi, set o altre condizioni della variante.
+
+![Rotazioni numerate e riferimenti video](images/account-guides-it.jpg)
+
+Le schede numerate indicano l’ordine dei personaggi e delle azioni. Leggi i **Requisiti della variante** prima di usare la sequenza; apri i video per vedere l’esempio della fonte. Le istruzioni sono riferimenti documentati, non una riproduzione automatica nel gioco o una rotazione garantita per ogni build.
+
+## 8. Materiali e farming: creare un obiettivo
+
+1. Apri **Acquisisci → Materiali** oppure **Pianifica materiali** da un personaggio.
+2. Scegli il personaggio tramite ritratto e imposta livello e talenti desiderati.
+3. Crea l’obiettivo dai dati locali e inserisci le scorte già possedute. Se il valore è incerto, controllalo nel gioco.
+4. In **Personaggi e materiali da mostrare nell’HUD**, attiva i piani e spunta soltanto i materiali che vuoi vedere.
+
+![Planner materiali](images/materials-it.png)
+
+Più personaggi condividono le stesse scorte: non vengono create copie separate della tua quantità per ogni piano. **Obiettivo salvato** sceglie cosa modificare, senza disattivare automaticamente gli altri. La spunta gestisce la visibilità; il cestino elimina un piano dopo conferma, conservando scorte e storico.
+
+### Alchimia: scorte e materiali creabili
+
+Il numero con **Bonus alchimia** può mostrare posseduti più creabili dalle eccedenze delle rarità inferiori. La dicitura distingue il potenziale. La barra e le scorte reali non diventano materiali creati: averne tre verdi non significa aver già fabbricato un blu. Disattiva Bonus alchimia per leggere soltanto il posseduto. Non vengono eseguite conversioni nel gioco.
+
+## 9. Barra nel gioco: posizione, dimensioni e lettura
+
+Nell’editor **Posizione e dimensione della barra**, trascina la barra sulla schermata di esempio Genshin. I lati cambiano larghezza o altezza separatamente; gli angoli entrambe. Premi **Salva posizione**. **Centra in alto** ripristina il formato automatico. Puoi preparare il layout anche a gioco chiuso.
+
+![Editor della barra su una schermata di gioco](images/hud-editor-it.png)
+
+Scegli **Mostra nomi**, **Barre di avanzamento**, **Bonus alchimia** e **Mostra completati**. In **Durante il gioco** seleziona la finestra Genshin e la visibilità desiderata; **Tieni visibile la barra** abilita la presenza continua. Avvia la lettura **prima** di raccogliere e verifica che la finestra sia rilevata.
+
+Il lettore locale osserva le notifiche sullo schermo: non legge memoria o file del gioco. Non è un inventario onnisciente: materiali spesi, notifiche mancate o cifre ambigue possono richiedere una correzione manuale. Un obiettivo salvato, da solo, non avvia il lettore. **Aggiorna elenco** riprova la ricerca delle finestre; se il gioco è minimizzato ripristinalo. Le opzioni avanzate e **Salva diagnostica** sono richiudibili.
+
+Su Linux il posizionamento libero usa X11/XWayland. Su Windows la lettura materiali richiede anche Microsoft Visual C++ x64 Runtime. Piani, scorte e impostazioni sono salvati per i riavvii.
+
+## 10. Teyvat Analytics e panorami
+
+Apri **Teyvat Analytics** per ricerca, storia, approfondimenti, cronologia e grafo. I contenuti online richiedono rete; la traduzione italiana usa il modello locale preparato in precedenza. La traduzione è automatica: controlla nomi e passaggi importanti, e usa l’originale quando necessario.
+
+![Teyvat Analytics](images/teyvat-analytics.jpg)
+
+Nel tour scegli una regione, poi un luogo nel relativo elenco. I punti 360° permettono di ruotare la visuale; una località con una sola immagine non diventa un panorama completo. **Schermo intero** nasconde i comandi e lascia la visuale; **Esc** torna alla finestra. Le frecce della tastiera passano fra i luoghi. Non è una ricostruzione navigabile continua dell’intero mondo.
+
+![Tour locale](images/local-tour.jpg)
+
+## 11. Aspetto, dati e piccoli problemi
+
+In **Impostazioni** scegli lingua, tema, carattere e animazioni. La home permette di cambiare i personaggi in evidenza e consultare il Camerino. Queste preferenze restano salvate.
+
+| Problema | Cosa fare |
 | --- | --- |
-| **Livello massimo** | 5★ +20 e 4★ +16. Attiva il filtro Livello massimo anche nel gioco. |
-| **Non livellati** | Pezzi +0. |
-| **Tutti i livelli** | Tutti i livelli, dall’artefatto selezionato. |
+| Gioco non rilevato | Ripristina la finestra, premi Aggiorna elenco e controlla la finestra selezionata |
+| Scansione ferma o dato incerto | Ferma, salva la diagnostica e controlla il dato; non ripetere comandi a caso |
+| Barra assente | Controlla piani attivi, materiali visibili, modalità di visibilità e finestra rilevata |
+| Calcolo non disponibile | Verifica se esiste un modello compatibile; catalogo e formule sono distinti |
+| Traduzione non pronta | Lascia completare il primo download del modello; dopo la preparazione non serve rete per tradurre |
+| Aggiornamento fallito | Conserva dati e diagnostica; non cancellare manualmente le cartelle personali |
 
-Verifica finestra e anteprima, imposta Partenza tra e passa al gioco prima della fine del conto alla rovescia. Non usare mouse, tastiera o RustDesk durante l’automazione. **Ctrl+Maiusc+X** oppure **Ferma** interrompono. Una pausa per lettura non confermata non significa che l’inventario sia finito. Se si verifica un errore, **Salva diagnosi** conserva ora anche il ritaglio della griglia e i dettagli della selezione, oltre all’ultima scheda letta. La targhetta New viene gestita soltanto quando il bordo e la sovrapposizione sono verificabili; selezioni ambigue restano bloccate.
+## 12. Cosa è stato verificato per questa release
 
-Le secondarie indicate come **non attivate**, anche con l’indicatore a capo, sono anteprime e non vengono aggiunte alle statistiche attive. Il parser richiede valori espliciti e compatibili: non corregge numeri mancanti né accetta indicatori isolati o duplicati.
+Linux: avvio dell’AppImage installata, 13 schermate, lettura dei dati locali, un calcolo delimitato, impostazioni e traduzione locale. Verificati firma, hash e percorso di aggiornamento in ambiente isolato. Nessun dato account viene incluso nella release. Lo scanner degli artefatti rimane intatto.
 
-Nel caso verificato **DIF 21 → 2]**, il bordo entrava nel ritaglio destinato all’OCR. Il ritaglio ora esclude quel bordo. Questa correzione non aggiunge passaggi OCR o tentativi di lettura e non ricostruisce statistiche mancanti. La verifica riguarda schermate già salvate: non è una nuova scansione live.
+**Windows:** installer compilato ed estratto, integrità del contenuto e metadati verificati. Non è stata eseguita una prova nativa Windows di installazione, aggiornamento o gioco. La pubblicazione è autorizzata con questo limite dichiarato; non sostituisce il test sul PC Windows. Le prove Linux non certificano ogni squadra, video o scansione dal vivo.
 
-**Scarta letture correnti** elimina soltanto la prova corrente. Inventario importato e scansioni già salvate restano conservati. **Importa queste letture** sostituisce l’inventario dell’app, mantenendo la copia precedente. Non modifica gli artefatti nel gioco.
+<details>
+<summary>Approfondimenti tecnici e correzioni delle acquisizioni</summary>
 
-Su Windows usa **Finestra senza bordi**. Su Linux la cattura attuale usa **X11/XWayland**. Lo scanner legge italiano e inglese. La modalità automatica invia input al gioco: non viene promessa assenza di rischio per l’account.
+### Modello di traduzione permanente
 
-### Squadre salvate, esempi ed esportazioni
+La traduzione usa lo stesso modello locale. Se il modello è già presente nella vecchia installazione viene verificato e recuperato. In una nuova installazione, il primo utilizzo della traduzione scarica il modello firmato da GitHub; una volta installato non serve una connessione per tradurre. L’archivio può essere conservato nella cache dedicata per una reinstallazione senza rete. Gli aggiornamenti dell’app non cancellano il modello. Nessun account o abbonamento è richiesto.
 
-Il normale accesso a **Test squadre** ripristina configurazione e varianti salvate. Le squadre di esempio aprono una prova temporanea separata dal salvataggio automatico ordinario: il messaggio nella pagina lo segnala. Usa **Salva build** per conservare una variante e **Apri build** per ricaricarla. Se mancano i componenti, installali da Impostazioni → Aggiornamenti; il laboratorio richiede un’attivazione riuscita. Annullare non viene trattato come un’installazione completata.
+## Acquisisci e materiali
 
-Nell’app desktop, report, JSON e diagnosi scaricati vengono raccolti nella cartella **esportazioni** dell’app; controlla il percorso mostrato al termine. In un browser esterno vale la sua cartella di download. Esportare non sostituisce inventario o build salvate.
+La pagina **Acquisisci** contiene quattro scelte illustrate: **Artefatti**, **Armi**, **Personaggi**, **Materiali**. Ogni sezione dispone di **Indietro**. Con una scansione in avvio o attiva, il ritorno attende l’arresto reale.
 
-### Usa i manufatti nelle squadre
+![Acquisisci](images/acquire-workspace-it.png)
 
-Apri **Ottimizza con i miei manufatti** nella squadra desiderata. Ogni pezzo fisico compare una sola volta nella squadra; squadre alternative possono riutilizzarlo e conservano build separate. La ricerca considera set, scaling e alternative 2+2. Controlla le protezioni per pezzi bloccati, equipaggiati fuori squadra o con proprietario non verificato.
+**Personaggi** mostra ritratto, livello, costellazioni e tre talenti. **Modifica dati senza nuova scansione** conserva le letture originali; per modificare l’investimento nei talenti inserisci il livello base 1–10. Il bonus delle costellazioni viene calcolato internamente. **Pianifica materiali** apre il planner con i dati acquisiti.
 
-**Ricalcola da zero** toglie la preferenza per la precedente proposta. Una proposta cambia la build locale solo dopo Applica; non equipaggia oggetti nel gioco. **Trovalo nel gioco** mostra set, slot, principale e secondarie da confrontare. Le medie Akasha sono riferimenti di una categoria specifica, non requisiti obbligatori o una classifica garantita.
+**Materiali e farming:** cerca il personaggio fra i ritratti, scegli livelli e talenti obiettivo. Le schede mostrano le immagini reali, il fabbisogno e le quantità modificabili. Le quantità condivise non vengono duplicate fra personaggi. Nascondere un materiale nell’HUD non lo elimina e non ferma il tracking.
 
-### Leggi il riepilogo aggiornato e confronta le novità
+![Materiali](images/materials-it.png)
 
-La home conta tutti i manufatti presenti nel GOOD importato, inclusi i +0, e aggiorna il totale quando vi ritorni. Le anteprime inventario mostrano sei schede per riga su desktop; le squadre di esempio quattro. Su schermi più stretti la disposizione si adatta.
+**Posizione e dimensione della barra** usa una vera schermata di gioco Genshin salvata in locale, con minimappa, squadra e comandi visibili. Trascina l’HUD, usa i lati per cambiare larghezza o altezza separatamente, oppure gli angoli per entrambe e premi **Salva posizione**. Funziona anche a gioco chiuso; la barra di esempio usa lo stesso renderer dell’HUD. Mantieni **Mostra nomi**, **Barre di avanzamento**, **Bonus alchimia**, **Mostra completati** secondo necessità. Il bonus alchimia indica materiali creabili da scorte eccedenti, non quantità già possedute.
 
-Le schermate caricano stili condivisi, caratteri e preferenze di aspetto prima della prima visualizzazione; la barra superiore opaca resta alta 76 pixel e riprende il colore della barra laterale. Nelle Novità beta le revisioni restano separate, senza una cornice aggiuntiva intorno alla pagina. Apri un confronto: Prima e Dopo occupano la larghezza del contenuto e si distinguono con etichette e colori, anche nel tema chiaro.
+![Editor HUD](images/hud-editor-it.png)
 
-Il diagnostico OCR 11 è stato riprodotto e corretto su immagini salvate: il bordo verificato viene escluso dal corpo della scheda e le cifre restano soggette a validazione rigorosa. La verifica offline non sostituisce un nuovo test nel gioco o una prova nativa Windows. Dati e immagini dell’archivio si scaricano soltanto tramite il comando esplicito in Impostazioni → Aggiornamenti.
+**Durante il gioco:** seleziona la finestra Genshin e avvia la lettura prima di raccogliere. **Aggiorna elenco** cerca di nuovo le finestre disponibili. Se l’elenco è vuoto, la ricerca riparte automaticamente ogni tre secondi, soltanto con lettore fermo e pagina aperta. Ripristina il gioco se ridotto a icona. Errori di rilevamento sono visibili; non vengono inventate finestre. Durante aggiornamento o lettura il selettore è bloccato per non cambiare destinazione per errore. Il lettore locale osserva le notifiche; non legge la memoria del gioco o i suoi file. **Ferma** o **Ctrl+Maiusc+X** interrompe la lettura. Riquadro letto, storico e **Salva diagnostica** si trovano in **Diagnostica e impostazioni avanzate**. Materiali spesi e quantità ambigue richiedono controllo manuale.
 
-### Skin delle armi senza cache
+Quantità, piani e posizione rimangono al riavvio. La verifica di questa versione riguarda UI, persistenza e dati locali isolati; non introduce una nuova prova completa su tutti i personaggi o una prova nativa Windows. L’acquisizione automatica armi/personaggi rimane un’anteprima Linux. Su Windows il lettore materiali richiede anche Microsoft Visual C++ x64 Runtime.
 
-La versione 2.10.5 include le immagini delle 26 skin attuali e dei loro aspetti elementali. Le immagini scaricate valide restano prioritarie; se mancano o sono danneggiate, viene usata la copia verificata inclusa nell’app. Per vedere questa correzione aggiorna il programma e riapri Armi. Non serve avviare lo scanner o sostituire l’inventario.
 
-### Filtri e colori del catalogo
+### Piano visibile e forma della barra
 
-Personaggi e Armi raccolgono ricerca, selettori e Azzera filtri nella barra iniziale. Le icone degli elementi e dei tipi di arma sono separate dai menu e applicano gli stessi filtri. Su finestre larghe, dopo aver superato tutta la barra scorrendo, i comandi passano in una colonna riservata tra il menu principale e il catalogo. Tornando in alto riprendono la posizione iniziale; le finestre strette mantengono il layout orizzontale adattabile. I simboli elementali e le righe della tabella richiamano i colori degli elementi, mentre le carte mantengono uno sfondo delicato.
+**Obiettivo salvato** seleziona il piano da consultare o modificare; non disattiva gli altri personaggi. Il comando subito sotto indica **Non è nell’HUD · mostra…** per un piano inattivo: premilo per mostrarlo. I personaggi possono rimanere attivi insieme e condividono le scorte.
 
-### Avvio, filtri e confronti
+**Durante il gioco** indica anche la modalità di visibilità. **Tieni visibile la barra** passa esplicitamente alla visibilità continua. La modalità dopo una raccolta resta disponibile.
 
-Durante il ripristino della home appare un caricamento unico. La pagina viene mostrata dopo aver ripristinato il personaggio selezionato, il carattere e le immagini essenziali. Se il caricamento non si completa, usa Ricarica. Negli archivi non serve selezionare Stabile/Beta: le schede beta restano accessibili dalla sezione Novità beta. I filtri laterali sono vicini ai bordi e conservano spazio dedicato. Nei confronti, soltanto le parole effettivamente cambiate sono evidenziate in blu in entrambi i testi.
+Nell’editor usa le otto maniglie: N/S modificano l’altezza, E/O la larghezza e gli angoli entrambe. Contenuto e icone si adattano senza deformazioni. **Salva posizione** conserva entrambe le dimensioni. Le vecchie impostazioni restano valide; **Centra in alto** ripristina il formato automatico.
 
-### Armi di tutte le rarità
+Su Linux con DISPLAY l’AppImage utilizza X11/XWayland, necessario per il posizionamento libero dell’HUD. Nessuna modifica alla sessione grafica o ai file di Genshin.
 
-Il pacchetto include dati in italiano e inglese e immagini verificate per il catalogo attuale: armi, aspetti e materiali. Le armi da una a cinque stelle usano bianco, verde, blu, viola e oro. Le armi di base senza statistica secondaria o passiva lo dichiarano. Sword of Descension, Kagotsurube Isshin e Predator riportano soltanto R1 come nella fonte; Exaiphanes Blade non elenca costi di ascensione nella fonte. Non vengono inventati affinamenti o materiali.
 
-### Scorrimento automatico Linux
+- **Filtri acquisiti:** cerca per nome o ID, elemento, tipo di arma e rarità; puoi cambiare ordinamento, vista o azzerare i filtri.
+- **Novità beta:** Mostra separa Personaggi, Armi e Manufatti. I dati senza rarità verificata restano neutri; una descrizione rimossa non equivale automaticamente a un nerf.
 
-La scansione riutilizza il dispositivo della rotella per la durata della sessione: il secondo e i successivi comandi non ripetono la registrazione iniziale. Stop chiude il dispositivo; i controlli sulla finestra e sulla selezione restano attivi. La verifica della stabilità dopo lo scorrimento e l’OCR restano invariati. Tutti i comandi e le ripetizioni restano attivi. Il risparmio riguarda le attese native; il tempo totale dipende anche dal computer e dalle immagini.
+## Novità beta
 
-### Leggere i valori e le modifiche
+Apri una voce per confrontare Prima e Dopo. L’indice porta alle sezioni interessate; i parametri e i campi originali restano richiudibili. Sono mostrate le modifiche salvate: un campo mancante non dimostra l’assenza di un’abilità.
 
-Negli effetti delle armi, percentuali, durate e quantità sono verdi. Il colore viene applicato al valore originale della fonte senza modificarlo; gli affinamenti disponibili aggiornano gli stessi valori. Nei confronti beta un algoritmo esatto distingue le parole cambiate anche nei testi lunghi. I pannelli restano neutri e solo i segmenti diversi sono blu. Un eventuale limite di elaborazione è dichiarato, senza evidenziare interi blocchi come se fossero cambiati.
+![Novità beta](images/it/beta-weapons-2.10.59.png)
 
-La rotella mantiene direzione, numero di passi, ordine e comandi identici consecutivi. Il riutilizzo del dispositivo evita la registrazione ripetuta; non elimina l’azione. Restano 100 ms nativi e 450 ms di stabilizzazione visiva per comando, oltre a cattura ed elaborazione. Non viene promesso uno scorrimento istantaneo senza misure nel gioco.
+
+**Bonus alchimia nell’HUD:** il numero mostra posseduti più creabili, con la dicitura **con alchimia**. La barra e le scorte salvate restano riferite ai materiali realmente posseduti. Disattivando Bonus alchimia il numero mostra solo le scorte reali.
+
+
+### Eliminare un piano materiali
+
+In **Personaggi e materiali da mostrare nell’HUD**, il cestino accanto a ogni piano diventa rosso al passaggio del mouse. Premi **Elimina** per confermare oppure **Annulla**. La spunta gestisce solo la visibilità. Eliminare un piano rimuove i requisiti di quella raccolta, conservando scorte condivise, storico e acquisizioni. Puoi eliminare anche tutte le prove: dopo l’ultimo piano la pagina resta pronta per crearne uno nuovo. Salva o ricarica eventuali quantità modificate prima di eliminare un piano.
+
+![Eliminazione piano](images/material-plan-delete-it.png)
+
+
+
+## Consigli per il tuo account
+
+Apri **Consigli utili → Il mio account**. La schermata contiene **Il mio account**, **Banner**, **Rotazioni e video** e funziona anche senza una squadra già aperta.
+
+![Consigli account](images/account-workspace-it.jpg)
+
+**Analizza il mio account** legge personaggi, armi, inventario e squadre salvate. I modelli installati vengono elaborati uno alla volta in contesti separati; la squadra aperta e i suoi salvataggi non cambiano. **Interrompi** o **Chiudi** termina il calcolo. Ogni personaggio acquisito resta consultabile, anche se non dispone di una formula supportata.
+
+La classifica basata sull’equipaggiamento posseduto richiede quattro copie arma e venti manufatti distinti validi. Sono considerate le copie qualificate3/4/5★, anche non equipaggiate, mantenendo raffinamento, livello e ascensione:80/80 e80/90 sono distinti. Le copie occupate da un compagno non vengono duplicate; uno scambio deve essere compatibile. Le proposte non si applicano automaticamente al gioco.
+
+I riferimenti teorici e i modelli beta/futuri sono separati dai consigli per la versione attuale. Le ricerche congiunte dei manufatti hanno un massimo di1000 valutazioni per squadra e sono delimitate; non garantiscono l’ottimo globale. Personaggi o meccaniche non modellati restano esplicitamente non calcolabili.
+
+**Vedi miglioramenti** confronta i personaggi al livello90 e i talenti base10/10/10, conservando armi e manufatti selezionati. Le priorità separano contributi del personaggio e talenti. **Pianifica materiali** riusa il planner. Le percentuali richiedono rotazione e durata confrontabili; recupero energia, sopravvivenza ed esecuzione non sono completamente simulati.
+
+## Banner aggiornabili
+
+![Banner](images/account-banners-it.jpg)
+
+Il servizio ufficiale viene consultato senza account o UID. Puoi scegliere Europa, America, Asia oTW/HK/MO. La scheda controlla una cache più vecchia di un’ora; **Aggiorna banner** esegue un controllo esplicito. Un errore conserva la copia precedente, etichettata come non aggiornata. Gli orari sono quelli del server ufficiale indicato, con offsetUTC esplicito.
+
+I banner attivi compaiono prima degli annunci futuri. Armi, Desiderio delle cronache e annunci con date ancora non numeriche sono consultabili separatamente. La fonte ufficiale non conferma i banner di Yuuki.
+
+Le schede5★/4★ distinguono posseduto, lettura incerta e assenza verificabile soltanto con copertura completa. Indicano compagni disponibili, opportunità nei template modellati e sinergie condizionali basate su fonti. Una squadra teoricamente completata non dimostra l’equipaggiamento posseduto o un guadagno di danno.
+
+**Costellazione o arma?** usa soltanto gli scenari modellati disponibili, normalizzando le armi a90 e l’arma propostaR1. Non è lo stesso scenario del farming massimo: qui la normalizzazione è dichiarata. C6 non produceC7; nessuna percentuale a rotazione cambiata. Se server o annunci cambiano, i vecchi confronti vengono invalidati. Non vengono stimate spese, probabilità o garanzie di ottenere uno specifico4★.
+
+## Rotazioni e video
+
+![Rotazioni e video](images/account-guides-it.jpg)
+
+Scegli una squadra analizzata oppure consulta le varianti documentate. I requisiti controllano i quattro personaggi, il protagonista, costellazioni, armi, set e assi quando richiesti dalla fonte. La versione opaca del modello non viene equiparata automaticamente alla patch ufficiale.
+
+Il catalogo comprende13 varianti documentate. Le34 voci preset ricevono uno stato esplicito: beta, riferimento esterno o guida correlata. Non tutte hanno un ordine completo verificato. Le sequenze vengono da fonti originali, non dai tempi dei colpi simulati o dal titolo di un video. I collegamenti video conservano autore, copertura e requisiti; i metadati sono stati verificati, i video non visionati.
+
+Ricalcola dopo avere modificato i dati acquisiti o i componenti. I risultati numerici sono limitati ai modelli disponibili: questo aggiornamento non aggiunge una formula verificata per ogni personaggio del gioco. Le correzioni dei12 casi dello scanner personaggi e le prove nativeWindows restano interventi distinti.
+
+
+### Consigli utili, nel menu laterale
+
+Apri **Consigli utili** direttamente dal menu. **Il mio account** presenta ritratti, livelli, costellazioni e talenti salvati. **Analizza il mio account** usa gli stessi modelli locali e non cambia equipaggiamenti. Durante il calcolo sono visibili fase, modelli completati e tempo trascorso.
+
+**Banner** mostra le immagini degli annunci ufficiali con ruolo e condizioni dei personaggi. I4★ condivisi fra banner con lo stesso periodo compaiono una volta sola; quelli diversi restano nel rispettivo banner. **Rotazioni e video** contiene ricerca squadra, selezione illustrata e passaggi numerati. Requisiti restano visibili; fonti e dettagli tecnici sono richiudibili.
+
+
+### Priorità per i tuoi desideri
+
+In **Consigli utili → Banner**, scegli **Banner attuali** o **Banner futuri**, poi premi **Calcola chi conviene**. Il risultato spiega a chi dare priorità, in quale squadra e perché; può anche consigliare di conservare i desideri. Non scambia l’assenza di un modello per una dimostrazione che un personaggio sia scarso. **Confronto con gli altri personaggi e armi** contiene le altre opzioni; **Copie arma considerate** mostra anche rifiniture e copie distinte.
+
+Il confronto dei potenziamenti parte dalla migliore alternativa posseduta supportata al potenziale livello90, con il suo vero raffinamento; la nuova arma è simulataR1. Il livello corrente rimane indicato. I risultati numerici richiedono quattro armi reali distinte e venti manufatti; le nuove acquisizioni senza un danno verificato restano valutazioni di composizione. Le percentuali sono contestuali ai modelli disponibili, non una classifica universale o una stima del costo dei desideri. I4★ sono vantaggi secondari, non bersagli garantiti.
+
+![Banner futuri](images/account-future-it.jpg)
+
+Le fonti pubbliche aggiuntive sono HoyoBuild e gacha.fyi; le proiezioni riportate da altre fonti restano etichettate. L’aggiornamento delle previsioni conserva la copia precedente come obsoleta se il sito cambia formato o la lista non è corroborata. Una fonte fresca non rende fresca un’altra fonte scaduta. Le formazioni4★ o le armi non annunciate non vengono inventate.
+
+### Trova i team di un personaggio
+
+In **Rotazioni e video**, scegli un nome nel selettore **Personaggio**: trovi anche le squadre in cui quel personaggio è un supporto. **Tutti i team consigliati** unisce i preset esistenti, le varianti guida e le analisi del tuo account; non enumera tutte le combinazioni teoriche del gioco. **Con i miei personaggi** mantiene le squadre con quattro identità acquisite e verificate, escludendo quelle future/beta. I compagni mancanti o non verificati sono indicati; costellazioni, arma, set e condizioni della variante restano un controllo distinto.
+
+
+### Costellazione oppure arma R1, anche fuori banner
+
+Scegli il personaggio in **Rotazioni e video**, seleziona la composizione e premi **Confronta costellazione e R1**. Le due schede confrontano la costellazione successiva e l’arma propostaR1 con la stessa alternativa posseduta di riferimento; livello90 è una proiezione delle armi con le rifiniture realmente acquisite. Se sei giàC6, non viene proposta una C7. L’arma proposta è quella di riferimento del modello, non una conferma di disponibilità nel banner né una garanzia di costo in desideri. I risultati restano stime condizionali alla build.
+
+Un cambio effettivo della rotazione o un’alternativa non calcolabile impediscono un vincitore diretto. Nel caso specifico verificato di Skirk C0→C1, i cinque colpi automatici aggiunti non sono nuovi comandi: una verifica del sorgente del modello attesta le azioni invariate. Altri effetti sconosciuti non ereditano questa eccezione. I requisiti C0–C1 delle guide descrivono soltanto la loro applicabilità.
+
+
+### Identità della nuova scansione personaggi
+
+Una nuova scansione usa l’account visibile all’avvio, senza vincolarlo a Yuuki o alla scansione precedente. La lettura dell’UID ufficiale separa le cifre sul fotogramma nativo prima di ridurre l’immagine e richiede due letture complete concordi. Cifre ambigue non vengono corrette usando l’account precedente. Un vero cambio account durante la scansione resta bloccato; la ripresa resta vincolata alla sessione e all’account originali.
+
+La verifica della correzione usa i fotogrammi locali della scansione interrotta e test delle transizioni di account, senza controllare il gioco. Non equivale a una nuova scansione completa dal vivo. Nessuna modifica allo scanner degli artefatti.
+
+
+### Costellazioni e livelli avanzati
+
+La scansione distingue i lucchetti dai nodi accesi senza aprire ogni costellazione. Un riquadro vuoto non provaC0. Sono supportati livelli fino a100 e limiti95/100; una cifra dubbia non viene sostituita con il valore atteso. Le modifiche manuali conservano la scansione originale.
+
+I profili rinominati sono associati al catalogo soltanto quando il testo del profilo e la fonte locale identificano un unico personaggio. Profili testualmente indistinguibili restano separati e non vengono assegnati per somiglianza. La lettura di un talento incerto non cancella i risultati verificati degli altri due. Un attacco normale colorato può includere bonus esterni: il livello base resta sconosciuto quando il riepilogo non basta.
+
+
+### Salvataggio dei livelli95/100
+
+Anche il registro della scansione accetta i livelli dei personaggi fino a100. Dopo un precedente errore **Invalid level**, riapri Genshin Lab e scegli una nuova scansione. Il limite90 delle armi rimane invariato. La verifica locale passa dai dati letti al registro su disco, dalla riapertura alla rilettura del prefisso e infine ai risultati restituiti alla pagina Personaggi. Non modifica l’account o le sessioni originali.
+
+
+### UID disturbato da effetti luminosi
+
+Se una lettura dell’UID differisce da quella iniziale, il controllo sospende gli input e acquisisce soltanto nuovi fotogrammi. Riparte dopo due letture consecutive concordi con l’identità iniziale. Il tentativo è limitato a18 campioni e rimane interrompibile; non corregge cifre e non cambia l’account di riferimento. Se l’identità resta diversa o non verificabile, la scansione si ferma. Il percorso ordinario con UID concorde mantiene una sola acquisizione, senza nuove attese per ogni personaggio.
+
+
+### Prima riga delle armi
+
+Corretto il rilevamento dei footer chiari sottili, che poteva scartare prima e quarta riga anche con la barra in cima. Le distanze delle otto colonne e delle righe, la posizione iniziale, i controlli di account e annullamento restano richiesti. Verifica sui fotogrammi salvati, non una nuova prova nel gioco.
+
+</details>
 <!-- CURRENT-GUIDANCE:END -->
-
-![Settings](images/settings.jpg)
-
-![Acquire](images/scanner.jpg)
-
-
-![Armi](images/weapons-it.jpg)
